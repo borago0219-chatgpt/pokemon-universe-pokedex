@@ -45,6 +45,52 @@
           "total": 318
         }
       ]
+    },
+    {
+      "national_id": 2,
+      "guide_key": "2:main:profile",
+      "guide_checked_at": "2026-11-28",
+      "display_status": "selected_fields_verified",
+      "fields": [
+        "height_m",
+        "weight_kg",
+        "abilities",
+        "base_stats_from_generation_2"
+      ],
+      "evolution_ids": [
+        1,
+        2,
+        3
+      ],
+      "verified_at": "2026-11-28",
+      "source_urls": [
+        "https://sg.portal-pokemon.com/play/pokedex/2/",
+        "https://pokemondb.net/pokedex/ivysaur",
+        "https://www.serebii.net/pokedex-swsh/ivysaur/"
+      ],
+      "note": "2026-11-28 獨立審核通過；數值與來源快照按固定 key/fingerprint 接入，不改建設原稿。",
+      "verified_values": [
+        1,
+        13,
+        {
+          "regular": [
+            "Overgrow（茂盛）"
+          ],
+          "hidden": [
+            "Chlorophyll（葉綠素）"
+          ],
+          "mechanics_note": "第 1／2 代及 Let's Go 等不使用現代特性機制；不能把特性欄套到這些作品。"
+        },
+        {
+          "hp": 60,
+          "attack": 62,
+          "defense": 63,
+          "special_attack": 80,
+          "special_defense": 80,
+          "speed": 60,
+          "total": 405
+        }
+      ]
     }
   ],
   "facts": [],
@@ -228,6 +274,39 @@
       "review_blob_sha": "3e50568c6fb87df38ed9dd0dfecc864d38590f15",
       "guide_blob_sha": "00faf1f53dd7cf72775f7222da1b21988a3c7b65",
       "fingerprint": "7adb4f90:3638"
+    },
+    {
+      "national_id": 2,
+      "key": "2:main:profile",
+      "decision": "passed",
+      "reviewed_at": "2026-11-28",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/7abb7f7546b30b63fcdf568101d94f6b71d3f7ee/reviews/2026-11-28.md",
+      "review_blob_sha": "c43a36dc58c509b4744503fd7adfee19b7468b30",
+      "guide_blob_sha": "cf5edf53e3cd2fc8c3d259ba4b6e14dc65103a35",
+      "unchanged_in_blob_sha": "e3cf02f2db539cda5dd0597492e157d39490144e",
+      "fingerprint": "8b54cc77:1409"
+    },
+    {
+      "national_id": 2,
+      "key": "2:pokemon-go:capture",
+      "decision": "passed",
+      "reviewed_at": "2026-11-28",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/7abb7f7546b30b63fcdf568101d94f6b71d3f7ee/reviews/2026-11-28.md",
+      "review_blob_sha": "c43a36dc58c509b4744503fd7adfee19b7468b30",
+      "guide_blob_sha": "cf5edf53e3cd2fc8c3d259ba4b6e14dc65103a35",
+      "unchanged_in_blob_sha": "e3cf02f2db539cda5dd0597492e157d39490144e",
+      "fingerprint": "abfeba49:1401"
+    },
+    {
+      "national_id": 2,
+      "key": "2:pokemon-go:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-11-28",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/7abb7f7546b30b63fcdf568101d94f6b71d3f7ee/reviews/2026-11-28.md",
+      "review_blob_sha": "c43a36dc58c509b4744503fd7adfee19b7468b30",
+      "guide_blob_sha": "cf5edf53e3cd2fc8c3d259ba4b6e14dc65103a35",
+      "unchanged_in_blob_sha": "e3cf02f2db539cda5dd0597492e157d39490144e",
+      "fingerprint": "d95eaf1a:1331"
     }
   ],
   "artworks": [
@@ -2054,6 +2133,195 @@
           "type": "community_game_database",
           "version": "Generation 8",
           "checked_at": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "key": "2:main:profile",
+      "national_id": 2,
+      "game": "main",
+      "topic": "profile",
+      "checked_at": "2026-11-28",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙草 Ivysaur",
+        "national_id": 2,
+        "name_zh": "妙蛙草",
+        "name_en": "Ivysaur",
+        "name_ja": "フシギソウ",
+        "category": "種子寶可夢",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "height_m": 1,
+        "weight_kg": 13,
+        "abilities": {
+          "regular": [
+            "Overgrow（茂盛）"
+          ],
+          "hidden": [
+            "Chlorophyll（葉綠素）"
+          ],
+          "mechanics_note": "第 1／2 代及 Let's Go 等不使用現代特性機制；不能把特性欄套到這些作品。"
+        },
+        "base_stats_from_generation_2": {
+          "hp": 60,
+          "attack": 62,
+          "defense": 63,
+          "special_attack": 80,
+          "special_defense": 80,
+          "speed": 60,
+          "total": 405
+        },
+        "generation_1_stat_note": "第 1 代單一特殊種族值 80，尚未分特攻／特防。",
+        "evolution": "妙蛙種子達 Lv.16 進化為妙蛙草；妙蛙草達 Lv.32 進化為妙蛙花（具體進化操作依作品機制）。",
+        "form_note": "官方一般圖鑑將妙蛙草列為無不同形態；Pokémon GO 限時服裝外觀與進化後妙蛙花的超級／極巨型態不可冒稱 #002 本體常駐型態。",
+        "data_discrepancy": "GitHub Actions 專管的 data/pokemon.json 目前 #2 name_zh 為 Ivysaur，與官方中文名妙蛙草不符；本建設任務不修改該檔，交其管理流程修正。"
+      },
+      "sources": [
+        {
+          "url": "https://sg.portal-pokemon.com/play/pokedex/2/",
+          "title": "官方圖鑑 #0002 屬性、身高、體重、分類、普通特性與形態",
+          "type": "official_pokedex",
+          "version": "current main profile",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur",
+          "title": "Pokémon Database 多語名稱、隱藏特性、種族值與進化等級",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-swsh/ivysaur/",
+          "title": "Serebii 妙蛙草特性與形態交叉核對",
+          "type": "community_game_database",
+          "version": "Generation VIII",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "key": "2:pokemon-go:capture",
+      "national_id": 2,
+      "game": "pokemon-go",
+      "topic": "capture",
+      "checked_at": "2026-11-28",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙草 Ivysaur",
+        "region": "Taiwan",
+        "current_availability": "截至 2026-11-28，已核實遊戲機制可將妙蛙種子用 25 顆妙蛙種子糖果進化為妙蛙草；當季台灣野外、團體戰、田野調查、極巨戰是否直接提供妙蛙草，尚無足夠當期官方證據，不保證。",
+        "normal_channels": [
+          "社群圖鑑列一般野生妙蛙草可能出現，但未核實本週台灣地區／季節輪替。",
+          "由當前持有且可進化的妙蛙種子消耗 25 顆同系糖果取得；再以 100 顆同系糖果進化為妙蛙花。"
+        ],
+        "historical_confirmed": [
+          "官方 2025-07-01 至 2025-07-06 九週年活動曾介紹戴派對帽的妙蛙草登場；該活動已結束，不能當 2026-11-28 現況。",
+          "社群資料庫記錄妙蛙草在過往團體戰／特殊調查／限時調查出現；未逐一核對所有活動的時間、地區及服裝進化限制，作歷史線索而非現行保證。"
+        ],
+        "egg_note": "Serebii 一般資料列妙蛙草不在蛋池；當季蛋池仍需依當期官方清單核對，不以此推定永久不可能。",
+        "costumes_and_variants": "普通、派對帽與皮卡丘遮陽帽等外觀需按個別活動及能否進化核實；不將限時服裝視為常駐來源。",
+        "verification_required": [
+          "當季台灣野外、團體戰、田野調查、極巨與暗影個別取得池未由當期官方清單證實；只標未知。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/002.shtml",
+          "title": "Serebii GO 妙蛙草取得機制、服裝與蛋池資料",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "Taiwan availability unverified",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/pokemongo/evolution.shtml",
+          "title": "Serebii GO 25／100 顆糖果進化表",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.pokemon.com/uk/news/ivysaur-wearing-a-party-hat-debuts-in-pokemon-gos-ninth-anniversary-event",
+          "title": "官方 2025 九週年戴派對帽妙蛙草歷史活動",
+          "type": "official_event",
+          "version": "Pokémon GO 2025 event",
+          "region": "global local-time historical",
+          "checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "key": "2:pokemon-go:moveset",
+      "national_id": 2,
+      "game": "pokemon-go",
+      "topic": "moveset",
+      "checked_at": "2026-11-28",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙草 Ivysaur",
+        "scope": "2026-11-28 社群資料庫核對的普通形態；非官方公布永久排名，賽季調整後需重查。",
+        "fast_attacks": [
+          "Vine Whip（藤鞭）",
+          "Razor Leaf（飛葉快刀）"
+        ],
+        "charged_attacks": [
+          "Power Whip（強力鞭打）",
+          "Sludge Bomb（污泥炸彈）",
+          "Solar Beam（日光束）"
+        ],
+        "limited_move_note": "本次兩個社群資料庫未把普通妙蛙草的上述招式標為限時專屬；暗影形態的 Frustration 與淨化後 Return 屬個別形態限制，不能當普通招式池。若有新活動限定招式需另核。",
+        "pve": {
+          "recommended": [
+            "Vine Whip",
+            "Power Whip"
+          ],
+          "use": "草系團體戰／道館的可用過渡配招；社群資料評估火力與最終進化妙蛙花相比有限，不宣稱頂級輸出。"
+        },
+        "pvp": {
+          "great_league": [
+            "Vine Whip",
+            "Power Whip",
+            "Sludge Bomb"
+          ],
+          "use": "社群建議的超級聯盟草／毒型牽制；第二蓄力招式需另解鎖。高級聯盟與大師聯盟未取得足夠當期證據，不給排名。"
+        },
+        "dynamax_note": "社群圖鑑列極巨化妙蛙草可用 Max Overgrowth；極巨能力取決於是否為可極巨個體，不可把普通個體直接視為可極巨。",
+        "verification_required": [
+          "當期賽季 PvP 實戰評級與極巨戰最優用途未由官方逐項確認；本篇只提供有來源的基礎用途。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://db.pokemongohub.net/pokemon/2/moves",
+          "title": "GO Hub 妙蛙草普通／特殊招式池與配招比較",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/2",
+          "title": "GO Hub PvE／PvP 用途社群建議",
+          "type": "community_strategy",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/002.shtml",
+          "title": "Serebii GO 招式池、暗影與極巨形態限制交叉核對",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-11-28"
         }
       ]
     }
@@ -11782,6 +12050,26 @@
         "scope": "從 #0002 起使用下載 AI 保存的官方圖接入網站",
         "evidence": "使用者：從002開始 都用生圖AI下載的官方圖 你把圖加上去就好"
       }
+    }
+  ],
+  "guide_snapshot_batches": [
+    {
+      "national_id": 2,
+      "keys": [
+        "2:main:profile",
+        "2:pokemon-go:capture",
+        "2:pokemon-go:moveset"
+      ],
+      "reviewed_guide_blob_sha": "cf5edf53e3cd2fc8c3d259ba4b6e14dc65103a35",
+      "unchanged_in_blob_sha": "e3cf02f2db539cda5dd0597492e157d39490144e",
+      "selected_at": "2026-11-28",
+      "review_blob_sha": "c43a36dc58c509b4744503fd7adfee19b7468b30",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/7abb7f7546b30b63fcdf568101d94f6b71d3f7ee/reviews/2026-11-28.md",
+      "excluded_keys": [
+        "2:main-series:availability",
+        "2:main-series:moveset"
+      ],
+      "note": "僅選 3 篇已通過內容；主系列 C3 修正與 C4 新稿待複核，不隨快照發布。"
     }
   ]
 }
