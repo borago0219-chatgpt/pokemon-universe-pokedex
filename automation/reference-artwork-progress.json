@@ -72,8 +72,78 @@
       "file": "assets/reference/011-metapod-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/11.png",
       "sha": "2294193865563479d6245064d3b765c801c4b919"
+    },
+    {
+      "national_id": 12,
+      "name": "巴大蝶",
+      "file": "assets/reference/012-butterfree-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/12.png",
+      "sha": "ea0dfeaf0332dfc840dfdd04815f712bdd080bd8"
+    },
+    {
+      "national_id": 13,
+      "name": "獨角蟲",
+      "file": "assets/reference/013-weedle-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/13.png",
+      "sha": "b3ffa323760b86d016930e2ccf8df90a22b59158"
+    },
+    {
+      "national_id": 14,
+      "name": "鐵殼蛹",
+      "file": "assets/reference/014-kakuna-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/14.png",
+      "sha": "97d030488089dc845189d4f71618e4de435bb27f"
+    },
+    {
+      "national_id": 15,
+      "name": "大針蜂",
+      "file": "assets/reference/015-beedrill-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/15.png",
+      "sha": "c37bd2e6379fa14432db518d05d6fc888970af42"
+    },
+    {
+      "national_id": 16,
+      "name": "波波",
+      "file": "assets/reference/016-pidgey-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/16.png",
+      "sha": "1fcdebb60aa35131281e7bac5b02d2b423fb1ed2"
+    },
+    {
+      "national_id": 17,
+      "name": "比比鳥",
+      "file": "assets/reference/017-pidgeotto-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/17.png",
+      "sha": "9c5e9bf5bcaa279a3f474c0fbbab328804928703"
+    },
+    {
+      "national_id": 18,
+      "name": "大比鳥",
+      "file": "assets/reference/018-pidgeot-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/18.png",
+      "sha": "e3ae6c0233e26f78243fa8c0d85c3b71e6eb6894"
+    },
+    {
+      "national_id": 19,
+      "name": "小拉達",
+      "file": "assets/reference/019-rattata-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/19.png",
+      "sha": "cbf1fb9bb7f9fc729a61c3248976dc6f7781dd51"
+    },
+    {
+      "national_id": 20,
+      "name": "拉達",
+      "file": "assets/reference/020-raticate-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/20.png",
+      "sha": "c7ae6f2cc9e335fe94b3fe68c3215f957fd991fa"
+    },
+    {
+      "national_id": 21,
+      "name": "烈雀",
+      "file": "assets/reference/021-spearow-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/21.png",
+      "sha": "ace1270b12419b1d738fa02a9ea754f0d8ab289c"
     }
   ],
-  "next_national_id": 12,
+  "next_national_id": 22,
   "per_run": 10
 }

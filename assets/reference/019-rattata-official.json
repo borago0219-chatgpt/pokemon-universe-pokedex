@@ -1,0 +1,19 @@
+{
+  "national_id": 19,
+  "name": "小拉達",
+  "english_name": "rattata",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/019-rattata-official.png",
+  "format": "PNG",
+  "size_bytes": 125067,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/19.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "cbf1fb9bb7f9fc729a61c3248976dc6f7781dd51",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護，未確認取得個別授權；不可宣稱適用 CC0",
+  "rights_status": "非商業圖鑑用途；合理使用須視具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-11-28",
+  "generated_by_ai": false
+}
