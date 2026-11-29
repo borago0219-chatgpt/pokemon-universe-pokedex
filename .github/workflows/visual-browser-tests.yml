@@ -28,7 +28,7 @@ jobs:
       - name: Check quiz logic and controller
         run: |
           node tests/artwork-loader.cjs
-          node --test tests/type-quiz.test.cjs tests/type-quiz-ui.test.cjs
+          node --test tests/type-quiz.test.cjs tests/type-quiz-ui.test.cjs tests/visualization-content-002.test.cjs
       - name: Check search, filter, detail and layout
         run: |
           python - <<'PY'
@@ -61,7 +61,7 @@ jobs:
                   assert len(catalog) == 1025 and set(ids) == set(range(1,1026)), "All verified national card IDs should remain present"
                   assert len(ids) == len(set(ids)), "No duplicate cards"
                   assert page.locator("#total").inner_text() == "1025"
-                  assert page.locator(".card-stage").count() == len(card_index["catalog_cards"]) == 993, "Supplemental cards need a basic-only label"
+                  assert page.locator(".card-stage").count() == sum(record["id"] not in {p["id"] for p in base_catalog} for record in card_index["catalog_cards"]), "Supplemental cards need a basic-only label"
                   page.locator("#q").fill("穿山鼠")
                   assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="27"]').count() == 1
                   assert "地面" in page.locator(".poke .tags").inner_text()
@@ -87,7 +87,7 @@ jobs:
                   import hashlib, struct
                   art_entries = [a for a in card_index["artworks"] if a.get("kind") == "official_reference"]
                   official_ids = {a["national_id"] for a in art_entries}
-                  assert official_ids == set(range(2,max(official_ids)+1))
+                  assert official_ids == set(range(2,12)) - {10}, "The failed #0010 image must not be displayed"
                   for art in art_entries:
                       image_bytes = Path(art["asset"]).read_bytes()
                       assert image_bytes[:8] == b"\x89PNG\r\n\x1a\n"
@@ -248,7 +248,22 @@ jobs:
                   assert "等級 16" in page.locator(".profile-section").inner_text() and "等級 32" in page.locator(".profile-section").inner_text()
                   page.locator(".evo-stage[data-evo='2']").click()
                   assert "#0002" in page.locator("#detailbody").inner_text()
+                  assert page.locator(".profile-facts").is_visible(), "Reviewed Ivysaur profile should display"
+                  assert "13 kg" in page.locator(".profile-facts").inner_text()
+                  assert "405" in page.locator(".profile-section").inner_text()
+                  page.locator("#game-select").select_option("main-series")
+                  assert page.locator("#guide-content .approved-guide").count() == 2
+                  assert page.locator("#guide-content .version-entry").count() == 19
+                  assert "147" in page.locator("#guide-content").inner_text() and "鎧之孤島" in page.locator("#guide-content").inner_text()
+                  assert "寄生種子" in page.locator("#guide-content .moveset-groups").inner_text()
+                  page.locator("#game-select").select_option("pokemon-go")
+                  assert page.locator("#guide-content .approved-guide").count() == 2
+                  assert "25 顆" in page.locator("#guide-content").inner_text()
+                  page.screenshot(path=str(evidence / f"ivysaur-reviewed-{width}.png"))
                   page.locator("#close").click()
+                  page.locator("#q").fill("綠毛蟲")
+                  assert page.locator('.poke[data-id="10"] .poke-artwork').count() == 0, "Rescinded #0010 image must be a placeholder"
+                  page.locator("#q").fill("")
                   assert not page.locator("#detail").is_visible(), "Details should close"
                   page.locator("#q").fill("")
                   page.locator("#type").select_option("grass")
