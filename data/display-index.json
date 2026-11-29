@@ -757,6 +757,246 @@
         "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
         "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
+    },
+    {
+      "national_id": 22,
+      "kind": "official_reference",
+      "asset": "assets/reference/022-fearow-official.png",
+      "blob_sha": "95be62ddc9b26039821966323e2e277fc9e1af5b",
+      "metadata_blob_sha": "5c60f7c19762bf1999935c19b901ca684e39dd0b",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/22.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
+    },
+    {
+      "national_id": 23,
+      "kind": "official_reference",
+      "asset": "assets/reference/023-ekans-official.png",
+      "blob_sha": "ad79a4249d46c6f19095d6eb4b971ed8bb8d8991",
+      "metadata_blob_sha": "11f675e7370dd50c28d1e9ba8a9697c67c7302b9",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/23.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
+    },
+    {
+      "national_id": 24,
+      "kind": "official_reference",
+      "asset": "assets/reference/024-arbok-official.png",
+      "blob_sha": "e30c8f5afc6d0e6e739cc9f5f14d477ab6f23e40",
+      "metadata_blob_sha": "43e3a84e87b9da7af77096b6cdf2d6d08dfb3f6b",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/24.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
+    },
+    {
+      "national_id": 25,
+      "kind": "official_reference",
+      "asset": "assets/reference/025-pikachu-official.png",
+      "blob_sha": "16c1182c3747785aab301d6e801fba111ff759e2",
+      "metadata_blob_sha": "3c8172848796e261a0d7146cd33e50c31b71ad08",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/25.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
+    },
+    {
+      "national_id": 26,
+      "kind": "official_reference",
+      "asset": "assets/reference/026-raichu-official.png",
+      "blob_sha": "d13b2184bc9443dbc845542ed681524262cca629",
+      "metadata_blob_sha": "06eeda8b76efa146dc91da555944e5f111896f48",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/26.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
+    },
+    {
+      "national_id": 27,
+      "kind": "official_reference",
+      "asset": "assets/reference/027-sandshrew-official.png",
+      "blob_sha": "793a327cb4b7eb82b3aef9c23fc911d0595bf238",
+      "metadata_blob_sha": "33a2040b395a32afdd135fa36d185ceb11a01c46",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/27.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
+    },
+    {
+      "national_id": 28,
+      "kind": "official_reference",
+      "asset": "assets/reference/028-sandslash-official.png",
+      "blob_sha": "e227e2669dcddb98ebac1668ea7511efccae772c",
+      "metadata_blob_sha": "0d20f2a6878aa4d5ad7888cdfd62f5ecf9992f93",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/28.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
+    },
+    {
+      "national_id": 29,
+      "kind": "official_reference",
+      "asset": "assets/reference/029-nidoran-f-official.png",
+      "blob_sha": "752c0333d20ed80c374fbaefbc86494dfa92618d",
+      "metadata_blob_sha": "525ba5e0e19a4ef38fdf0469e80844ba33325462",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/29.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
+    },
+    {
+      "national_id": 30,
+      "kind": "official_reference",
+      "asset": "assets/reference/030-nidorina-official.png",
+      "blob_sha": "593a9149c46b4f364b6b6f52efd6ba4ecd7d46d5",
+      "metadata_blob_sha": "b418093d595909687fa0da06c8b70316e8f7fd7c",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/30.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
+    },
+    {
+      "national_id": 31,
+      "kind": "official_reference",
+      "asset": "assets/reference/031-nidoqueen-official.png",
+      "blob_sha": "558b6c707252eb5112a499a222c17ce7d9e5e0ce",
+      "metadata_blob_sha": "246e08d44c12e0d7fd59bef88b69466cc21c667f",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/31.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "使用者同意從 #0002 起接入下載的官方圖；本檔固定 SHA 的品質尚待獨立審核"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; not displayed until quality decision and visible browser test"
+      }
     }
   ],
   "guide_snapshots": [

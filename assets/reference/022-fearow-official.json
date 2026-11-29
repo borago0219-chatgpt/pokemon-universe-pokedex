@@ -1,0 +1,19 @@
+{
+  "national_id": 22,
+  "name": "大嘴雀",
+  "english_name": "fearow",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/022-fearow-official.png",
+  "format": "PNG",
+  "size_bytes": 149452,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/22.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "95be62ddc9b26039821966323e2e277fc9e1af5b",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-11-29",
+  "generated_by_ai": false
+}

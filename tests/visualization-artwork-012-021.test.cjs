@@ -31,3 +31,19 @@ test('reviewed reference entries display only the exact approved versions',()=>{
  }
  assert.equal(index.artworks.some(a=>a.national_id===10),false);
 });
+
+test('ten next reference PNGs are intact, matched and hidden while quality is pending',()=>{
+ for(let id=22;id<=31;id++){
+  const prefix=String(id).padStart(3,'0')+'-',names=fs.readdirSync(dir).filter(x=>x.startsWith(prefix)&&x.endsWith('-official.json'));
+  assert.equal(names.length,1);
+  const meta=JSON.parse(fs.readFileSync(path.join(dir,names[0]))),bytes=fs.readFileSync(path.join(root,meta.file));
+  assert.equal(meta.national_id,id);assert.equal(meta.category,'official_artwork_reference');
+  assert.equal(meta.file,'assets/reference/'+names[0].replace(/\.json$/,'.png'));
+  assert.equal(blobHash(bytes),meta.source_git_blob_sha);assert.equal(bytes.length,meta.size_bytes);
+  assert.equal(bytes.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
+  assert.equal(bytes.readUInt32BE(16),475);assert.equal(bytes.readUInt32BE(20),475);
+  const art=index.artworks.filter(a=>a.national_id===id);assert.equal(art.length,1);
+  assert.equal(art[0].asset,meta.file);assert.equal(art[0].blob_sha,meta.source_git_blob_sha);
+  assert.equal(art[0].display_decision,'pending_quality_review');assert.equal(art[0].project_approval.quality,'pending');
+ }
+});
