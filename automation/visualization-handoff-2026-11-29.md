@@ -22,3 +22,10 @@
 - 本輪 Work 雲端瀏覽器開正式網址，被導到「Sign in ・ Cloudflare Access」且只提供 Cloudflare 身分登入。此為正式根路徑未登入保護仍生效的實測；未登入未親眼見新版 Visit 畫面或直接素材 URL，不能將 GitHub/Build 成功冒充畫面驗證。待授權登入後核對正式畫面。
 - #0002 官方圖原已在 main；本輪沒有新增圖片。#0010 的已撤回圖僅從展示索引移除，原素材與審核紀錄保留。未審攻略與圖片未接入。
 - 後續：正式登入後確認 #0002 詳情的基本資料、主系列版本切換、GO 兩篇與圖片；審核 AI 分開驗收網站功能發布與 #0002 完整度。主系列各版本仍有未核細節，由建設 AI 的獨立資料流程補；不因網站技術驗收阻止內容流程。
+
+## 18:41 圖片接線延伸（與每日內容焦點分開）
+
+- 正式 main 仍為 `52c7a4a41d8a54aab2926f0908f5b6b3b9d33786`，可展示圖片維持 #0002–#0009、#0011；#0010 有可見橫線的舊圖繼續排除。
+- 依使用者跨編號圖片接線授權，安全測試分支 `work/visual-bulbasaur-art-release-20261125` 已保存 #0012–#0021 原始 PNG、同名 metadata 和逐編號候選索引；固定索引 blob `fb38aa9398f0423df7f5b2bfc82222093291614b`，提交 [e31cda0](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/commit/e31cda0b051339c2af55cea365e48c646d40f6a5)，[專用交接](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/7cb38cd9ddc93ee1c292be84325880e05be5f760/automation/visualization-artwork-handoff-2026-11-29.md)。十圖仍是 `pending_quality_review`，沒有在網站顯示或進 main。
+- [GitHub Actions Chromium run 46253377912](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/actions/runs/46253377912) 對提交 `7cb38cd9ddc93ee1c292be84325880e05be5f760` 完成 success：22/22 邏輯檢查，#0012–#0021 PNG/metadata SHA、原尺寸及瀏覽器解碼；桌面 1440×900、手機 390×844 皆 PASS。測試證據是候選素材可解碼且待審時不展示，不是逐張品質批准或正式 Visit 畫面驗收。
+- 本輪 Work 雲端未登入請求正式首頁和直接圖片路徑皆收到 302 導向 Cloudflare Access，私人門檻保持。待 22:00 審核對 #0012–#0016 固定圖逐張作出品質決策，視覺化任務只切換已通過版本索引並驗收／發布；#0017–#0021 等下一批，#0010 待替代 SHA。
