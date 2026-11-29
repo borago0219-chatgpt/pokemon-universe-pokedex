@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "entries": [
     {
       "national_id": 1,
@@ -528,18 +528,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     },
     {
@@ -552,18 +552,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     },
     {
@@ -576,18 +576,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     },
     {
@@ -600,18 +600,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     },
     {
@@ -624,18 +624,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     },
     {
@@ -648,18 +648,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     },
     {
@@ -672,18 +672,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     },
     {
@@ -696,18 +696,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     },
     {
@@ -720,18 +720,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     },
     {
@@ -744,18 +744,18 @@
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
-      "display_decision": "pending_quality_review",
+      "display_decision": "approved_reference_context",
       "rights_assessment_id": "official-reference-20261128",
       "project_approval": {
-        "quality": "pending",
+        "quality": "approved",
         "private_pokedex_use": "approved",
         "private_use_approved_by": "project_owner",
         "private_use_approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入已下載官方圖；逐張品質決策待獨立審核"
-      },
-      "browser_acceptance": {
-        "status": "pending",
-        "note": "Staged binary and metadata checked; not yet a displayed image"
+        "evidence": "固定圖片 SHA 已由 2026-11-29 獨立圖片審核逐張通過；私人專案用途沿用專案管理者 2026-11-28 批准；第三方權利沿用條件式風險評估，不宣稱授權",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-11-29",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/2099cb1d52b771eec5fe32a04ac62073e1bfe98f/reviews/2026-11-29-image-review-012-021-and-ai.md",
+        "quality_review_blob_sha": "39fc4d0c61ced6853153b9e4df2a0a156314bd08"
       }
     }
   ],

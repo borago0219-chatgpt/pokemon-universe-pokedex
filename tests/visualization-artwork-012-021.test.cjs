@@ -4,7 +4,7 @@ const root=path.join(__dirname,'..');
 const index=JSON.parse(fs.readFileSync(path.join(root,'data/display-index.json')));
 const dir=path.join(root,'assets/reference');
 const blobHash=bytes=>crypto.createHash('sha1').update(Buffer.concat([Buffer.from('blob '+bytes.length+'\0'),bytes])).digest('hex');
-test('ten staged reference PNGs and metadata match national IDs and Git blobs',()=>{
+test('ten reviewed reference PNGs and metadata match national IDs and Git blobs',()=>{
  for(let id=12;id<=21;id++){
   const prefix=String(id).padStart(3,'0')+'-',names=fs.readdirSync(dir).filter(x=>x.startsWith(prefix)&&x.endsWith('-official.json'));
   assert.equal(names.length,1);
@@ -19,10 +19,15 @@ test('ten staged reference PNGs and metadata match national IDs and Git blobs',(
   assert.equal(meta.source,'https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/'+id+'.png');
  }
 });
-test('ten staged entries remain hidden until a fixed-version quality decision',()=>{
+test('reviewed reference entries display only the exact approved versions',()=>{
+ const approved={"12":"ea0dfeaf0332dfc840dfdd04815f712bdd080bd8","13":"b3ffa323760b86d016930e2ccf8df90a22b59158","14":"97d030488089dc845189d4f71618e4de435bb27f","15":"c37bd2e6379fa14432db518d05d6fc888970af42","16":"1fcdebb60aa35131281e7bac5b02d2b423fb1ed2","17":"9c5e9bf5bcaa279a3f474c0fbbab328804928703","18":"e3ae6c0233e26f78243fa8c0d85c3b71e6eb6894","19":"cbf1fb9bb7f9fc729a61c3248976dc6f7781dd51","20":"c7ae6f2cc9e335fe94b3fe68c3215f957fd991fa","21":"ace1270b12419b1d738fa02a9ea754f0d8ab289c"};
  for(let id=12;id<=21;id++){
   const entries=index.artworks.filter(a=>a.national_id===id);assert.equal(entries.length,1);
-  assert.equal(entries[0].display_decision,'pending_quality_review');assert.equal(entries[0].project_approval.quality,'pending');
+  const art=entries[0];assert.equal(art.blob_sha,approved[id]);
+  assert.equal(art.display_decision,'approved_reference_context');assert.equal(art.project_approval.quality,'approved');
+  assert.equal(art.project_approval.quality_review_blob_sha,'39fc4d0c61ced6853153b9e4df2a0a156314bd08');
+  assert.equal(art.project_approval.private_pokedex_use,'approved');
+  assert.equal(art.rights_assessment_id,'official-reference-20261128');
  }
  assert.equal(index.artworks.some(a=>a.national_id===10),false);
 });
