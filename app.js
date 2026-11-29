@@ -146,7 +146,9 @@ function renderApprovedGuide(g){
  const extras=Object.entries(c).filter(([k,v])=>extensionFields.has(k)&&v!=null&&(!Array.isArray(v)||v.length)).map(([k,v])=>'<h5>'+escapeHTML(guideFieldNames[k])+'</h5>'+valueHtml(v)).join('');
  const extensions=extras?'<details class="guide-extension"><summary>適用範圍與後續更新</summary>'+extras+'</details>':'';
  const sources=sourceItems.length?'<details class="guide-sources"><summary>資料來源（'+sourceItems.length+'）</summary><ul>'+sourceItems.join('')+'</ul></details>':'<p class="small">來源未列出</p>';
- return '<article class="guide-card approved-guide"><div class="section-title"><h4>'+escapeHTML(topicNames[g.topic]||'攻略資訊')+'</h4><span class="review-pill">內容審核：過</span></div><dl class="guide-data">'+fields+'</dl>'+renderAvailability(c.verified_versions)+renderMovesetGroups(c.version_groups)+extensions+'<p class="small guide-updated">資料查核：'+escapeHTML(g.checked_at||'未註明')+' · 審核：'+escapeHTML(decision?.reviewed_at||'未註明')+'</p>'+sources+'</article>';
+ const availability=g.topic==='availability'?renderAvailability(c.verified_versions||c.version_groups):'';
+ const movesets=g.topic==='moveset'?renderMovesetGroups(c.version_groups):'';
+ return '<article class="guide-card approved-guide"><div class="section-title"><h4>'+escapeHTML(topicNames[g.topic]||'攻略資訊')+'</h4><span class="review-pill">內容審核：過</span></div><dl class="guide-data">'+fields+'</dl>'+availability+movesets+extensions+'<p class="small guide-updated">資料查核：'+escapeHTML(g.checked_at||'未註明')+' · 審核：'+escapeHTML(decision?.reviewed_at||'未註明')+'</p>'+sources+'</article>';
 }
 function guideFingerprint(g){let s=JSON.stringify({content:g.content,sources:g.sources,checked_at:g.checked_at,status:g.status}),h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return (h>>>0).toString(16).padStart(8,'0')+':'+s.length;}
 function approvedReview(g){
