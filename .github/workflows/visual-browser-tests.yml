@@ -410,10 +410,11 @@ jobs:
               page.goto(f"http://127.0.0.1:{server.server_port}/", wait_until="networkidle")
               assert page.locator('.poke[data-id="1"] h3').inner_text() == "妙蛙種子"
               assert "".join(page.locator('.poke[data-id="1"] .tags').inner_text().split()) == "草毒"
-              assert page.locator('.poke[data-id="27"]').count() == 0 and page.locator('.poke[data-id="28"]').count() == 0
-              assert page.locator('.poke[data-id="29"] h3').inner_text() == "安全文字<script>alert(1)</script>"
+              assert page.locator('.poke[data-id="27"] h3').inner_text() == "Sandshrew", "Duplicate supplemental record cannot override primary ID"
+              assert page.locator('.poke[data-id="28"] h3').inner_text() == "Sandslash", "Invalid supplemental types cannot override primary ID"
+              assert page.locator('.poke[data-id="29"] h3').inner_text() == "Nidoran♀", "Unsafe supplemental text cannot override primary ID"
               assert page.locator('.poke[data-id="29"] script').count() == 0 and page.locator('.poke[data-id="29"] .en img').count() == 0
-              assert page.locator('.poke[data-id="30"]').count() == 0
+              assert page.locator('.poke[data-id="30"] h3').inner_text() == "Nidorina", "Invalid supplemental ID cannot override primary record"
               page.close()
               # Browser storage can be blocked without taking down the game.
               page = browser.new_page(viewport={"width":390,"height":844})
