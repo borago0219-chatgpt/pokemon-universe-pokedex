@@ -1,6 +1,6 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),engine=require('../type-quiz-engine.js');
 const index=JSON.parse(fs.readFileSync('data/display-index.json','utf8')),raw=JSON.parse(fs.readFileSync('data/pokemon.json','utf8')).pokemon,byId=new Map(index.catalog_cards.map(p=>[p.id,p]));
-for(const p of raw)byId.set(p.id,p);
+for(const p of raw){const card=byId.get(p.id);byId.set(p.id,card&&!/[\u3400-\u9fff]/u.test(p.name_zh)&&card.name_en.toLowerCase()===p.name_en.toLowerCase()&&JSON.stringify(card.types)===JSON.stringify(p.types)?{...p,name_zh:card.name_zh}:p);}
 for(const label of index.catalog_labels){const p=byId.get(label.national_id);if(p?.name_en===label.name_en)byId.set(p.id,{...p,name_zh:label.name_zh});}
 const records=[...byId.values()].sort((a,b)=>a.id-b.id);
 class Element{

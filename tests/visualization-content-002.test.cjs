@@ -59,6 +59,13 @@ test('combined catalog still has 1025 IDs and official localization resolves raw
  const {api}=harness();const records=api.records();
  assert.equal(records.length,1025);assert.equal(new Set(records.map(x=>x.id)).size,1025);
  assert.equal(records.find(p=>p.id===2).name_zh,'妙蛙草');
+ for(const [id,name] of [[27,'穿山鼠'],[28,'穿山王'],[29,'尼多蘭'],[30,'尼多娜'],[31,'尼多后']]){
+  const p=records.find(p=>p.id===id);
+  assert.equal(p.name_zh,name);assert.ok(p.catalog_name_source.includes('PokeAPI/pokeapi/tree/'));
+ }
+ const altered=JSON.parse(JSON.stringify(index));altered.catalog_cards.find(p=>p.id===27).types=['fire'];
+ const changed=harness();changed.api.setIndex(altered,raw,catalog);
+ assert.equal(changed.api.records().find(p=>p.id===27).name_zh,'Sandshrew','mismatched type must not override updater identity');
 });
 test('legacy #001 profile still draws 318 total and 0.7m',()=>{
  const {api}=harness(),html=api.renderProfile({id:1});assert.ok(html.includes('合計 318'));assert.ok(html.includes('0.7 m'));

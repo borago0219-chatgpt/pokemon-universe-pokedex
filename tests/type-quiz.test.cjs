@@ -3,7 +3,7 @@ const quiz=require('../type-quiz-engine.js');
 const index=JSON.parse(fs.readFileSync('data/display-index.json','utf8'));
 const raw=JSON.parse(fs.readFileSync('data/pokemon.json','utf8')).pokemon;
 const records=new Map(index.catalog_cards.map(p=>[p.id,p]));
-for(const p of raw)records.set(p.id,p);
+for(const p of raw){const card=records.get(p.id);records.set(p.id,card&&!/[\u3400-\u9fff]/u.test(p.name_zh)&&card.name_en.toLowerCase()===p.name_en.toLowerCase()&&JSON.stringify(card.types)===JSON.stringify(p.types)?{...p,name_zh:card.name_zh}:p);}
 for(const l of index.catalog_labels){const p=records.get(l.national_id);if(p&&p.name_en===l.name_en)records.set(p.id,{...p,name_zh:l.name_zh});}
 const catalog=[...records.values()].sort((a,b)=>a.id-b.id),range=index.catalog_card_source.national_id_range;
 const pool=quiz.buildPool(catalog,range);

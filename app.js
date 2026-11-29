@@ -191,13 +191,21 @@ function renderFact(f){
 // Supplemental basic cards never overwrite records owned by the data updater.
 function mergeCatalogCards(primary,extra,source){
  const result=primary.slice(),ids=new Set(primary.map(p=>Number(p.id)));
+ const primaryIndex=new Map(result.map((p,i)=>[Number(p.id),i]));
  if(source?.provider!=='PokéAPI'||source.display_status!=='basic_metadata_verified'||!/^[0-9a-f]{40}$/.test(source.revision||'')||!/^\d{4}-\d{2}-\d{2}$/.test(source.checked_at||''))return result;
  const rows=Array.isArray(extra)?extra:[],counts=new Map();
  for(const p of rows)if(Number.isInteger(p?.id))counts.set(p.id,(counts.get(p.id)||0)+1);
  for(const p of rows){
-  if(!Number.isInteger(p?.id)||p.id<1||p.id>9999||ids.has(p.id)||counts.get(p.id)!==1)continue;
+  if(!Number.isInteger(p?.id)||p.id<1||p.id>9999||counts.get(p.id)!==1)continue;
   if(typeof p.name_zh!=='string'||!/[\u3400-\u9fff]/u.test(p.name_zh)||p.name_zh.length>30||typeof p.name_en!=='string'||!p.name_en.trim()||p.name_en.length>60)continue;
   if(!Array.isArray(p.types)||p.types.length<1||p.types.length>2||new Set(p.types).size!==p.types.length||!p.types.every(t=>Object.hasOwn(typeNames,t)))continue;
+  if(ids.has(p.id)){
+   const i=primaryIndex.get(p.id),original=result[i];
+   if(original&&typeof original.name_zh==='string'&&!/[\u3400-\u9fff]/u.test(original.name_zh)&&String(original.name_en||'').toLowerCase()===p.name_en.toLowerCase()&&JSON.stringify(knownTypes(original))===JSON.stringify(p.types)){
+    result[i]={...original,name_zh:p.name_zh,catalog_name_source:'https://github.com/PokeAPI/pokeapi/tree/'+source.revision+'/data/v2/csv',catalog_name_checked_at:source.checked_at};
+   }
+   continue;
+  }
   result.push({id:p.id,name_zh:p.name_zh,name_en:p.name_en,types:[...p.types],updated_at:source.checked_at,catalog_basic:true,catalog_source_url:'https://github.com/PokeAPI/pokeapi/tree/'+source.revision+'/data/v2/csv'});
   ids.add(p.id);
  }
@@ -231,7 +239,8 @@ function details(p){
  const nameSource=safeUrl(p.catalog_name_source);
  const catalogSource=safeUrl(p.catalog_source_url);
  const catalogNotice=p.catalog_basic?'<p class="detailnote basic-card-note">基本卡片：已收錄編號、名稱與屬性；專屬圖片與各版本攻略尚待補齊。<br>資料查核：'+escapeHTML(p.updated_at)+' · '+(catalogSource?'<a href="'+escapeHTML(catalogSource)+'" target="_blank" rel="noopener noreferrer">PokéAPI 資料來源</a>':'來源未列出')+'</p>':'';
- const identitySource=nameSource?'<p class="small identity-source">中文名稱核對：'+escapeHTML(p.catalog_name_checked_at)+' · <a href="'+escapeHTML(nameSource)+'" target="_blank" rel="noopener noreferrer">台灣寶可夢官方圖鑑</a></p>':'';
+ const nameSourceLabel=nameSource?.startsWith('https://tw.portal-pokemon.com/')?'台灣寶可夢官方圖鑑':'PokéAPI 名稱資料';
+ const identitySource=nameSource?'<p class="small identity-source">中文名稱核對：'+escapeHTML(p.catalog_name_checked_at)+' · <a href="'+escapeHTML(nameSource)+'" target="_blank" rel="noopener noreferrer">'+nameSourceLabel+'</a></p>':'';
  const image=artworks.has(Number(p.id))?'<img class="detail-artwork" src="'+escapeHTML(artworks.get(Number(p.id)))+'" width="1024" height="1024" decoding="async" alt="'+escapeHTML(p.name_zh||p.name_en)+'插畫">':'';
  $('#detailbody').innerHTML='<div class="eyebrow">NATIONAL DEX #'+String(p.id).padStart(4,'0')+'</div><h2 id="detail-title">'+escapeHTML(p.name_zh||p.name_en)+' <small>'+escapeHTML(p.name_en)+'</small></h2><div class="tags">'+renderTypeTags(p.types)+'</div>'+identitySource+catalogNotice+image+artworkCredit(p.id)+renderProfile(p)+'<section class="guide-section"><div class="section-title"><h3>遊戲版本與攻略</h3><span class="review-pill pending">逐篇審核結果</span></div><div class="version-picker"><label for="game-select">快速切換版本</label><select id="game-select">'+options+'</select></div><div class="guide-tabs" role="tablist" aria-label="遊戲版本">'+tabs+'</div><div id="guide-content" role="tabpanel" tabindex="0"></div></section>';
  const show=game=>{

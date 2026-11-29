@@ -66,9 +66,9 @@ jobs:
                   assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="27"]').count() == 1
                   assert "地面" in page.locator(".poke .tags").inner_text()
                   page.locator(".poke").click()
-                  assert page.locator(".basic-card-note").is_visible()
-                  assert "尚待補齊" in page.locator(".basic-card-note").inner_text()
-                  assert page.locator(".basic-card-note a").get_attribute("href").startswith("https://github.com/PokeAPI/pokeapi/tree/")
+                  assert page.locator(".basic-card-note").count() == 0, "Primary #0027 now owns its card"
+                  assert "穿山鼠" in page.locator("#detail-title").inner_text()
+                  assert "PokéAPI 名稱資料" in page.locator(".identity-source").inner_text()
                   assert page.locator(".approved-guide").count() == 0 and page.locator(".detail-artwork").count() == 0, "Basic cards cannot inherit #001 approved guides or art"
                   page.locator("#close").click()
                   page.locator("#q").fill("夢幻")
@@ -100,6 +100,10 @@ jobs:
                   labels = json.load(open("data/display-index.json"))["catalog_labels"]
                   expected_names = {label["national_id"]: label["name_zh"] for label in labels}
                   import re
+                  for card in card_index["catalog_cards"]:
+                      primary = catalog_by_id.get(card["id"])
+                      if primary and primary["name_en"].lower() == card["name_en"].lower() and primary["types"] == card["types"] and not re.search(r"[\u3400-\u9fff]", primary["name_zh"]):
+                          expected_names.setdefault(card["id"], card["name_zh"])
                   for record in catalog:
                       expected_name = expected_names.get(record["id"], record["name_zh"])
                       title = page.locator(f'.poke[data-id="{record["id"]}"] h3').inner_text()
