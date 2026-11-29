@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -142,8 +142,78 @@
       "file": "assets/reference/021-spearow-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/21.png",
       "sha": "ace1270b12419b1d738fa02a9ea754f0d8ab289c"
+    },
+    {
+      "national_id": 22,
+      "name": "大嘴雀",
+      "file": "assets/reference/022-fearow-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/22.png",
+      "sha": "95be62ddc9b26039821966323e2e277fc9e1af5b"
+    },
+    {
+      "national_id": 23,
+      "name": "阿柏蛇",
+      "file": "assets/reference/023-ekans-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/23.png",
+      "sha": "ad79a4249d46c6f19095d6eb4b971ed8bb8d8991"
+    },
+    {
+      "national_id": 24,
+      "name": "阿柏怪",
+      "file": "assets/reference/024-arbok-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/24.png",
+      "sha": "e30c8f5afc6d0e6e739cc9f5f14d477ab6f23e40"
+    },
+    {
+      "national_id": 25,
+      "name": "皮卡丘",
+      "file": "assets/reference/025-pikachu-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/25.png",
+      "sha": "16c1182c3747785aab301d6e801fba111ff759e2"
+    },
+    {
+      "national_id": 26,
+      "name": "雷丘",
+      "file": "assets/reference/026-raichu-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/26.png",
+      "sha": "d13b2184bc9443dbc845542ed681524262cca629"
+    },
+    {
+      "national_id": 27,
+      "name": "穿山鼠",
+      "file": "assets/reference/027-sandshrew-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/27.png",
+      "sha": "793a327cb4b7eb82b3aef9c23fc911d0595bf238"
+    },
+    {
+      "national_id": 28,
+      "name": "穿山王",
+      "file": "assets/reference/028-sandslash-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/28.png",
+      "sha": "e227e2669dcddb98ebac1668ea7511efccae772c"
+    },
+    {
+      "national_id": 29,
+      "name": "尼多蘭",
+      "file": "assets/reference/029-nidoran-f-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/29.png",
+      "sha": "752c0333d20ed80c374fbaefbc86494dfa92618d"
+    },
+    {
+      "national_id": 30,
+      "name": "尼多娜",
+      "file": "assets/reference/030-nidorina-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/30.png",
+      "sha": "593a9149c46b4f364b6b6f52efd6ba4ecd7d46d5"
+    },
+    {
+      "national_id": 31,
+      "name": "尼多后",
+      "file": "assets/reference/031-nidoqueen-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/31.png",
+      "sha": "558b6c707252eb5112a499a222c17ce7d9e5e0ce"
     }
   ],
-  "next_national_id": 22,
+  "next_national_id": 32,
   "per_run": 10
 }
