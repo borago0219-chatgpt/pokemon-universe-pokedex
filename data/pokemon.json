@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "pokemon": [
     {
       "id": 1,
@@ -293,6 +293,52 @@
         "ground"
       ],
       "updated_at": "2026-11-28"
+    },
+    {
+      "id": 32,
+      "name_zh": "Nidoran♂",
+      "name_en": "Nidoran♂",
+      "types": [
+        "poison"
+      ],
+      "updated_at": "2026-11-29"
+    },
+    {
+      "id": 33,
+      "name_zh": "Nidorino",
+      "name_en": "Nidorino",
+      "types": [
+        "poison"
+      ],
+      "updated_at": "2026-11-29"
+    },
+    {
+      "id": 34,
+      "name_zh": "Nidoking",
+      "name_en": "Nidoking",
+      "types": [
+        "poison",
+        "ground"
+      ],
+      "updated_at": "2026-11-29"
+    },
+    {
+      "id": 35,
+      "name_zh": "Clefairy",
+      "name_en": "Clefairy",
+      "types": [
+        "fairy"
+      ],
+      "updated_at": "2026-11-29"
+    },
+    {
+      "id": 36,
+      "name_zh": "Clefable",
+      "name_en": "Clefable",
+      "types": [
+        "fairy"
+      ],
+      "updated_at": "2026-11-29"
     },
     {
       "id": 37,
