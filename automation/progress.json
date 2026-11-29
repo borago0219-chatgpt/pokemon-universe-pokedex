@@ -360,25 +360,25 @@
     "name_en": "Venusaur",
     "status": "incomplete",
     "completed": false,
-    "research_status": "fixed_scope_read_research_not_started",
+    "research_status": "003_C1_C2_C3_C5_drafted_on_builder_branch_pending_independent_review",
     "image_status": "awaiting_image_role_handoff",
     "preview_status": "awaiting_visualization_role",
     "review_status": "003_fixed_scope_v1_prepared_no_content_review",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C1 #003 基本資料及型態尚未寫入 guide 並審核。",
-      "C2–C3 G01–G19 可得性與主要取得／捕捉途徑尚未寫入 guide 並審核。",
-      "C4 各適用作品 #003 合法配招與用途尚未寫入 guide 並審核。",
-      "C5 Pokémon GO #003 取得、招式與 PvE／PvP 用途尚未寫入 guide 並審核。",
-      "C7 #003 核心主張的來源與查核日期尚未保存並審核。",
-      "C8 #003 Work 私人預覽尚未驗證；網站技術待辦不單獨阻擋 C1–C7 內容達標後隔日換號。",
-      "#003 當日獨立內容審核尚未完成；今天不做 #004。"
+      "C1 #003 基本資料已寫入 3:main:profile，尚待獨立審核，不標通過。",
+      "C2–C3 G01–G19 可得性與主要取得方式已寫入 3:main-series:availability，尚待獨立審核；未逐一實機測試。",
+      "C4 #003 主系列各適用版本合法配招尚未逐作核對與寫入，是下輪內容必修。",
+      "C5 Pokémon GO 取得及招式／PvE／PvP 已寫入兩個原 key，當季台灣直接出現仍 needs_review；整項待獨立審核。",
+      "C7 #003 新增指南均有 URL、來源類型、版本／地區及 2026-11-29 查核日期，尚待獨立審核。",
+      "C8 #003 Work 私人預覽未驗證；由視覺化端處理，不能冒稱已通過或已發布。",
+      "#003 當日獨立內容審核未完成；今天不研究 #004。"
     ],
     "source_checked_at": "2026-11-29",
     "selected_reason": "2026-11-29 independent #002 review C1-C7 pass, #002 C8 technical unverified; next Taiwan calendar day advances exactly +1 under fixed-scope exception",
     "handoff": {
       "construction": {
-        "status": "003_fixed_scope_read_research_pending",
+        "status": "003_three_core_groups_drafted_C4_missing_review_pending",
         "last_updated_at": "2026-11-29",
         "fixed_scope": {
           "path": "reviews/003-fixed-scope-2026-11-29.md",
@@ -391,21 +391,28 @@
           "path": "reviews/2026-11-29.md",
           "blob_sha": "49e23c2b184b3b8b033c817b1573ac8b867d5263"
         },
-        "guide_keys": [],
+        "guide_keys": [
+          "3:main:profile",
+          "3:main-series:availability",
+          "3:pokemon-go:capture",
+          "3:pokemon-go:moveset"
+        ],
         "review_gap_keys_pending": [],
-        "notes": "#002 C1–C7 與圖片候選品質已過；C8 私人預覽未驗證留給視覺化 AI。#003 已先讀固定表，今日唯一內容焦點。",
-        "preview_test": "建設者未操作 Visit、正式部署或 Work 網站驗收。"
+        "notes": "本輪依固定表先處理三組：C1、C2–C3、C5；C7 來源已附各 key。妙蛙花官方繁中名與 data/pokemon.json #3 name_zh 不符，僅記於 profile，不修改 Actions 專管檔。G01–G19 為主要途徑，不把進化前捕捉寫成本體直接捕捉。GO 2026-11-29 台灣直接輪替仍未知。C4 下一輪補，請審核員依 v1 固定表逐 key 檢核。C6 候選品質依先前同 SHA 審核沿用；未批准公開展示。",
+        "preview_test": "建設者未操作 Visit、正式部署或 Work 網站驗收。",
+        "guide_blob_sha": "d4af133f7c678fe47b505ba5d53cd30900b4261e",
+        "guide_commit_sha": "0ac80e7daf1e51256fc802ccafa27adc45bc29c6"
       },
-      "next_day_action": "先讀 #003 固定表、最新 guides 與獨立審核；有 C1–C7 核心缺口則隔日維持 #003。C8 單項技術未驗證另列。"
+      "next_day_action": "優先補 #003 C4 逐適用版本合法配招；核實最新 reviews 對 #003 四個 guide key 的具體缺漏並在原 key 修正。C1–C7 未獨立通過前維持 #003；C8 技術待辦由視覺化端處理。"
     },
     "completion_checks": {
-      "profile": "missing",
-      "main_series_availability": "missing",
-      "version_capture": "missing",
+      "profile": "drafted_pending_independent_review",
+      "main_series_availability": "G01_G19_drafted_pending_independent_review",
+      "version_capture": "G01_G19_drafted_pending_independent_review",
       "main_series_movesets": "missing",
-      "pokemon_go": "missing",
+      "pokemon_go": "capture_and_moveset_drafted_current_Taiwan_direct_pool_unverified_pending_review",
       "generated_or_saved_candidate_image": "quality_passed_2026_11_28_reviewer_sha_969dae826a15fe2cf11fe9e0f9681d0b78b20fc2_not_publication",
-      "sources": "missing",
+      "sources": "recorded_2026_11_29_pending_independent_review",
       "website_private_preview": "pending_visualization_technical",
       "independent_review": "not_yet_performed_on_003"
     }
