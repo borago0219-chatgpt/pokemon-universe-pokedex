@@ -1,0 +1,19 @@
+{
+  "national_id": 15,
+  "name": "大針蜂",
+  "english_name": "beedrill",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/015-beedrill-official.png",
+  "format": "PNG",
+  "size_bytes": 146566,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/15.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "c37bd2e6379fa14432db518d05d6fc888970af42",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護，未確認取得個別授權；不可宣稱適用 CC0",
+  "rights_status": "非商業圖鑑用途；合理使用須視具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-11-28",
+  "generated_by_ai": false
+}
