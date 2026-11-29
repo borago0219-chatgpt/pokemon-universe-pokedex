@@ -7,16 +7,16 @@ const raw=JSON.parse(fs.readFileSync(base+'data/guides.json','utf8'));
 const catalog=JSON.parse(fs.readFileSync(base+'data/pokemon.json','utf8'));
 const source=fs.readFileSync(base+'app.js','utf8').split("document.addEventListener('pokeverse:open-entry'")[0];
 function harness(){
- const nodes=new Map();const node=s=>{if(!nodes.has(s))nodes.set(s,{innerHTML:'',value:'',textContent:'',open:false,scrollTop:0,addEventListener(){},setAttribute(){},showModal(){this.open=true}});return nodes.get(s)};
+ const nodes=new Map();const node=s=>{if(!nodes.has(s))nodes.set(s,{innerHTML:'',value:'',textContent:'',open:false,scrollTop:0,handlers:{},addEventListener(type,fn){this.handlers[type]=fn},setAttribute(){},showModal(){this.open=true}});return nodes.get(s)};
  const context={document:{querySelector:node,querySelectorAll(){return []}},console,URL,fetch:async()=>({ok:false}),localStorage:{getItem:()=>null,setItem(){}},CustomEvent:function(){}};
  vm.createContext(context);
  vm.runInContext(source+"\nglobalThis.api={mergeReviewedSnapshots,approvedReview,renderProfile,details,render,renderApprovedGuide,setIndex(index,raw,catalog){reviewedGuides=index.reviewed_guides;displayEntries=index.entries;displayFacts=index.facts;guideRecords=mergeReviewedSnapshots(raw.guides,index.guide_snapshots);records=applyCatalogLabels(mergeCatalogCards(catalog.pokemon,index.catalog_cards,index.catalog_card_source),index.catalog_labels)},guides(){return guideRecords},records(){return records}};",context);
  context.api.setIndex(index,raw,catalog);
  return {api:context.api,node};
 }
-test('exactly three approved #002 snapshots, prior 18 unchanged in count',()=>{
+test('all five approved #002 snapshots match exact review fingerprints; prior 18 remain',()=>{
  const s=index.guide_snapshots.filter(g=>g.national_id===2).map(g=>g.key).sort();
- assert.deepEqual(s,['2:main:profile','2:pokemon-go:capture','2:pokemon-go:moveset']);
+ assert.deepEqual(s,['2:main-series:availability','2:main-series:moveset','2:main:profile','2:pokemon-go:capture','2:pokemon-go:moveset']);
  assert.equal(index.guide_snapshots.filter(g=>g.national_id===1).length,18);
  const {api}=harness();for(const g of api.guides().filter(g=>g.national_id===2))assert.equal(Boolean(api.approvedReview(g)),true);
 });
@@ -34,9 +34,14 @@ test('GO details show both approved articles with localized labels and review/so
  assert.ok(!html.includes('G02'));
  assert.equal(node('#detail').open,true);
 });
-test('no raw unreviewed main-series #002 content is present in release index',()=>{
- const {api}=harness();assert.equal(api.guides().filter(g=>g.national_id===2&&g.game==='main-series').length,0);
- assert.equal(index.guide_snapshots.some(g=>g.national_id===2&&g.game==='main-series'),false);
+test('main-series version switch renders all reviewed acquisition groups and movesets',()=>{
+ const {api,node}=harness();api.details(api.records().find(p=>p.id===2));
+ node('#game-select').handlers.change({target:{value:'main-series'}});
+ const html=node('#guide-content').innerHTML;
+ for(const value of ['華藍市','147','捕捉至少 30 隻','鎧之孤島','第 1 代','第 9 代','寄生種子','飛葉快刀','資料來源','內容審核：過'])assert.ok(html.includes(value),value);
+ assert.equal((html.match(/class="version-entry"/g)||[]).length,19);
+ assert.ok(!html.includes('<dt>version_groups</dt>'));
+ assert.ok(!html.includes('另有 2 篇尚未審核'));
 });
 test('fingerprint rejects altered approved content and prevents profile display',()=>{
  const copy=JSON.parse(JSON.stringify(index));copy.guide_snapshots.find(g=>g.key==='2:main:profile').content.height_m=999;
