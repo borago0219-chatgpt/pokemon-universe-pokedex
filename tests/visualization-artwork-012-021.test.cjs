@@ -19,7 +19,10 @@ test('ten staged reference PNGs and metadata match national IDs and Git blobs',(
   assert.equal(meta.source,'https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/'+id+'.png');
  }
 });
-test('unreviewed staged artwork is excluded from published display entries',()=>{
- for(let id=12;id<=21;id++)assert.equal(index.artworks.filter(a=>a.national_id===id).length,0);
+test('ten staged entries remain hidden until a fixed-version quality decision',()=>{
+ for(let id=12;id<=21;id++){
+  const entries=index.artworks.filter(a=>a.national_id===id);assert.equal(entries.length,1);
+  assert.equal(entries[0].display_decision,'pending_quality_review');assert.equal(entries[0].project_approval.quality,'pending');
+ }
  assert.equal(index.artworks.some(a=>a.national_id===10),false);
 });

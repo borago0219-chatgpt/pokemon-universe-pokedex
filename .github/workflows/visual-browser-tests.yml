@@ -94,7 +94,7 @@ jobs:
 
                   # Exact downloader PNGs and unchanged metadata must match their registered Git objects.
                   import hashlib, struct
-                  art_entries = [a for a in card_index["artworks"] if a.get("kind") == "official_reference"]
+                  art_entries = [a for a in card_index["artworks"] if a.get("kind") == "official_reference" and a.get("display_decision") == "approved_reference_context"]
                   official_ids = {a["national_id"] for a in art_entries}
                   assert official_ids == set(range(2,12)) - {10}, "The failed #0010 image must not be displayed"
                   for art in art_entries:
