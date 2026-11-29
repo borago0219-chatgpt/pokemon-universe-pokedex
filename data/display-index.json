@@ -307,6 +307,26 @@
       "guide_blob_sha": "cf5edf53e3cd2fc8c3d259ba4b6e14dc65103a35",
       "unchanged_in_blob_sha": "e3cf02f2db539cda5dd0597492e157d39490144e",
       "fingerprint": "d95eaf1a:1331"
+    },
+    {
+      "national_id": 2,
+      "key": "2:main-series:availability",
+      "decision": "passed",
+      "reviewed_at": "2026-11-29",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/0d0638e2436e654208b03d2a4414bff2a6e4b626/reviews/2026-11-29.md",
+      "review_blob_sha": "49e23c2b184b3b8b033c817b1573ac8b867d5263",
+      "guide_blob_sha": "e3cf02f2db539cda5dd0597492e157d39490144e",
+      "fingerprint": "5d3d1ccb:8609"
+    },
+    {
+      "national_id": 2,
+      "key": "2:main-series:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-11-29",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/0d0638e2436e654208b03d2a4414bff2a6e4b626/reviews/2026-11-29.md",
+      "review_blob_sha": "49e23c2b184b3b8b033c817b1573ac8b867d5263",
+      "guide_blob_sha": "e3cf02f2db539cda5dd0597492e157d39490144e",
+      "fingerprint": "20bfa652:6220"
     }
   ],
   "artworks": [
@@ -465,26 +485,6 @@
       "blob_sha": "7af9de8755f499e243869cba85eb3fdfbfeb6ee5",
       "metadata_blob_sha": "9d8469f156ef55c9dd14b97c1091dbea0e73c286",
       "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/9.png",
-      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
-      "width": 475,
-      "height": 475,
-      "display_decision": "approved_reference_context",
-      "rights_assessment_id": "official-reference-20261128",
-      "project_approval": {
-        "quality": "approved",
-        "private_pokedex_use": "approved",
-        "approved_by": "project_owner",
-        "approved_on": "2026-11-28",
-        "evidence": "使用者指定從 #0002 起接入下載 AI 已保存官方圖；本輪逐檔解碼、SHA 與角色對照確認"
-      }
-    },
-    {
-      "national_id": 10,
-      "kind": "official_reference",
-      "asset": "assets/reference/010-caterpie-official.png",
-      "blob_sha": "b9a9b71dc52ec35e2f79342a99b2b42cbf7d63e2",
-      "metadata_blob_sha": "1e636ca94a1a62b75e4e07d7fa46507f1bea759f",
-      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/10.png",
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
@@ -2320,6 +2320,796 @@
           "title": "Serebii GO 招式池、暗影與極巨形態限制交叉核對",
           "type": "community_game_database",
           "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "key": "2:main-series:availability",
+      "national_id": 2,
+      "game": "main-series",
+      "topic": "availability",
+      "checked_at": "2026-11-28",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙草 Ivysaur",
+        "coverage": "固定查核表 G01–G19；每組列主要途徑及前置。這是社群資料庫交叉整理，未逐一實機測試；從 #001 進化與直接捕捉 #002 分開。",
+        "evolution_rule": "多數適用主系列作品中，妙蛙種子達 Lv.16 進化為妙蛙草；各作需遵照當作的進化操作與個體可用性。",
+        "version_groups": [
+          {
+            "group": "G01",
+            "generation": 1,
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)"
+            ],
+            "availability": "evolve_bulbasaur",
+            "method": "於可選妙蛙種子的初始版本，將 #001 提升至 Lv.16 進化；未核實本體一般野生點。",
+            "limits": "各版初始選擇只能三選一；其他選項需交換。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G02",
+            "generation": 1,
+            "versions": [
+              "Yellow"
+            ],
+            "availability": "evolve_bulbasaur",
+            "method": "於華藍市領取妙蛙種子前，最初取得的夥伴皮卡丘親密度須達 147 以上；領取後再提升至 Lv.16 進化為妙蛙草。",
+            "limits": "贈送的是妙蛙種子而非妙蛙草；若夥伴皮卡丘在達門檻前永久離開，該單次贈送可能無法再領。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G03",
+            "generation": 2,
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "availability": "time_capsule_or_evolve",
+            "method": "從第 1 代經時光膠囊交換妙蛙草，或交換妙蛙種子後提升至 Lv.16；亦可與相容同代玩家交換。",
+            "limits": "本篇無已核實通常野生點；時光膠囊是歷史卡匣機制，今日設備可行性未測。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G04",
+            "generation": 3,
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald"
+            ],
+            "availability": "trade_or_evolve",
+            "method": "由《火紅／葉綠》跨作交換妙蛙草，或先交換妙蛙種子後提升至 Lv.16；火紅／葉綠須完成七之島紅／藍寶石交付以解除與豐緣版交換限制。",
+            "limits": "本篇無已核實通常野生點；卡匣與連線設備現況未測。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G05",
+            "generation": 3,
+            "versions": [
+              "FireRed",
+              "LeafGreen"
+            ],
+            "availability": "evolve_bulbasaur",
+            "method": "真新鎮大木博士三選一取得妙蛙種子後提升至 Lv.16。",
+            "limits": "不是本體野生捕捉。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G06",
+            "generation": 4,
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum"
+            ],
+            "availability": "pal_park_or_trade",
+            "method": "取得全國圖鑑後，以 221 號道路帕爾公園從相容 GBA 版本移入妙蛙草／妙蛙種子；後者再提升至 Lv.16。也可在相容第 4 代遊戲間交換。",
+            "limits": "帕爾公園不是本篇通常野生點；今日設備未測。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G07",
+            "generation": 4,
+            "versions": [
+              "HeartGold",
+              "SoulSilver"
+            ],
+            "availability": "postgame_evolve_or_pal_park",
+            "method": "擊敗赤紅後在真新鎮向大木博士三選一領妙蛙種子，再提升至 Lv.16；另可用相容跨作交換／帕爾公園。",
+            "limits": "贈送屬通關後；不是直接贈送妙蛙草。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G08",
+            "generation": 5,
+            "versions": [
+              "Black",
+              "White"
+            ],
+            "availability": "poke_transfer_or_trade",
+            "method": "通關取得全國圖鑑後，在 15 號道路寶可傳送研究所用兩台相容 DS 從第 4 代單向移入妙蛙草或妙蛙種子；後者可提升至 Lv.16。",
+            "limits": "本篇無已核實通常野生點；歷史網路活動不算今日現行來源，硬體未測。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G09",
+            "generation": 5,
+            "versions": [
+              "Black 2",
+              "White 2"
+            ],
+            "availability": "poke_transfer_or_trade",
+            "method": "通關取得全國圖鑑後，在 15 號道路寶可傳送研究所從相容第 4 代卡匣移入妙蛙草或妙蛙種子；後者可提升至 Lv.16。",
+            "limits": "非本篇通常野生；硬體未測。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G10",
+            "generation": 6,
+            "versions": [
+              "X",
+              "Y"
+            ],
+            "availability": "friend_safari_wild_or_evolve",
+            "method": "在可進入奇楠市朋友狩獵區、且有對應草屬性朋友的條件下可直接遇見 Lv.30 妙蛙草；另可將密阿雷市布拉塔諾博士贈送的妙蛙種子提升至 Lv.16。",
+            "limits": "朋友狩獵區的朋友組合有條件；不保證任意存檔立刻可遇見。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G11",
+            "generation": 6,
+            "versions": [
+              "Omega Ruby",
+              "Alpha Sapphire"
+            ],
+            "availability": "trade_or_evolve",
+            "method": "從《X／Y》交換妙蛙草，或交換布拉塔諾博士贈送的妙蛙種子後提升至 Lv.16；Pokémon Bank 曾支援相容轉入，今日服務現況未核。",
+            "limits": "本篇無已核實通常野生點。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G12",
+            "generation": 7,
+            "versions": [
+              "Sun",
+              "Moon"
+            ],
+            "availability": "trade_or_historical_bank_transfer",
+            "method": "與《究極之日／究極之月》等相容作品交換妙蛙草或妙蛙種子；後者提升至 Lv.16。Pokémon Bank 歷來可轉入相容個體，今日服務現況未核。",
+            "limits": "不要把《究極》版本的 2 號道路島嶼掃描誤寫成《太陽／月亮》直接捕捉。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G13",
+            "generation": 7,
+            "versions": [
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "availability": "evolve_island_scan_bulbasaur",
+            "method": "週五於美樂美樂島累積 100 QR 點數，用島嶼掃描在 2 號道路遇見 Lv.10 妙蛙種子，再提升至 Lv.16；亦可交換相容妙蛙草。",
+            "limits": "2 號道路掃描目標是妙蛙種子，非直接野生妙蛙草。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G14",
+            "generation": 7,
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "availability": "evolve_bulbasaur",
+            "method": "在常青森林捕捉野生妙蛙種子，或累計捕捉至少 30 隻寶可夢後於華藍市寶可夢中心旁民宅領取贈送妙蛙種子；後者再提升至 Lv.16 進化。",
+            "limits": "30 隻捕捉門檻只適用華藍市贈送路線；常青森林野生路線另計。本體無已核實通常野生點；此作不套用普通特性與培育規則。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G15",
+            "generation": 8,
+            "versions": [
+              "Sword",
+              "Shield"
+            ],
+            "availability": "crown_tundra_direct_or_isle_of_armor_evolve",
+            "method": "《冠之雪原》擴充內容的極巨巢穴冒險可直接遭遇／帶出妙蛙草；另一途徑須有《鎧之孤島》擴充內容，在馬師傅武館完成第一試煉後由蜜葉贈送的妙蛙種子／傑尼龜二選一選妙蛙種子，再提升至 Lv.16 進化。相容 HOME／交換另計。",
+            "limits": "武館贈送只能二選一，不保證已選傑尼龜的存檔可再領妙蛙種子；2020／2021 曠野地帶新聞極巨團體戰為歷史活動，不當常態野生。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G16",
+            "generation": 8,
+            "versions": [
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "availability": "postgame_evolve_bulbasaur",
+            "method": "取得全國圖鑑後，在地下大洞窟適用空洞取得野生妙蛙種子，再提升至 Lv.16。",
+            "limits": "不是直接在同地點捕捉野生妙蛙草。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G17",
+            "generation": 8,
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "availability": "unsupported",
+            "method": "妙蛙草不支援本作；進化／轉入在本作不適用。",
+            "limits": "不能因 Pokémon HOME 其他作可存放而推定可進本作。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G18",
+            "generation": 9,
+            "versions": [
+              "Scarlet",
+              "Violet"
+            ],
+            "availability": "dlc_evolve_or_transfer",
+            "method": "《藍之圓盤》生物多樣性升級後取得妙蛙種子並提升至 Lv.16；也可在相容條件下由 HOME／交換取得妙蛙草。",
+            "limits": "本篇基本版無已核實一般野生妙蛙草；DLC 地點與升級條件依 #001 對應指南。",
+            "source_status": "community_crosschecked_2026-11-28"
+          },
+          {
+            "group": "G19",
+            "generation": 9,
+            "versions": [
+              "Legends: Z-A"
+            ],
+            "availability": "base_evolve_or_mega_dimension_direct",
+            "method": "本篇由支線 22 寶可夢研究所贈送或野生區域 20 取得妙蛙種子，提升至 Lv.16 進化；《超次元爆湧》另在密阿雷超次元 3★／4★ 草或毒屬性野生區直接遇見妙蛙草。",
+            "limits": "DLC 直接野生與本篇由前階段進化分開；未查實精確出現率。",
+            "source_status": "community_crosschecked_2026-11-28"
+          }
+        ],
+        "listed_group_count": 19,
+        "verification_required": [
+          "各版本硬體／Pokémon Bank／HOME 在 2026-11-28 的實際連線狀態未實機驗證；本表僅說明作品機制。",
+          "G19 DLC 各 3★／4★ 超次元地區的生成率未知；不作保證。",
+          "X／Y 朋友狩獵區需實際符合草屬性朋友配置；本表不保證每位玩家目前可重現。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Ivysaur",
+          "title": "Bulbapedia 妙蛙草主系列逐代遊戲地點與途徑",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur",
+          "title": "Pokémon Database 各版本取得概要與 Lv.16 進化",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-xy/002.shtml",
+          "title": "X/Y 朋友狩獵區與 ORAS 交換來源",
+          "type": "community_game_database",
+          "version": "Generation VI",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/xy/friendsafari.shtml",
+          "title": "朋友狩獵區地點及妙蛙草 Lv.30 出現條件",
+          "type": "community_game_guide",
+          "version": "X/Y",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-swsh/ivysaur/",
+          "title": "劍盾鎧之孤島進化與冠之雪原極巨巢穴冒險",
+          "type": "community_game_database",
+          "version": "Sword/Shield DLC",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/swordshield/dynamaxadventurespokemon.shtml",
+          "title": "極巨巢穴冒險可租用／帶出妙蛙草",
+          "type": "community_game_database",
+          "version": "Crown Tundra",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-sv/ivysaur/",
+          "title": "朱紫與傳說 Z-A 妙蛙草途徑",
+          "type": "community_game_database",
+          "version": "Generation IX",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/diamondpearl/palpark.shtml",
+          "title": "帕爾公園 221 號道路與全國圖鑑前置",
+          "type": "community_game_guide",
+          "version": "Diamond/Pearl/Platinum",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/blackwhite/pokeshifter.shtml",
+          "title": "黑白寶可傳送 15 號道路、全國圖鑑與兩台 DS",
+          "type": "community_game_guide",
+          "version": "Black/White",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/black2white2/compatibility.shtml",
+          "title": "黑2白2寶可傳送前置",
+          "type": "community_game_guide",
+          "version": "Black 2/White 2",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/ultrasunultramoon/islandscan.shtml",
+          "title": "究極日月週五美樂美樂島島嶼掃描妙蛙種子",
+          "type": "community_game_guide",
+          "version": "Ultra Sun/Ultra Moon",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/fireredleafgreen/compatibility.shtml",
+          "title": "火紅葉綠跨紅藍寶石交換前置",
+          "type": "community_game_guide",
+          "version": "FireRed/LeafGreen → Ruby/Sapphire/Emerald",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/List_of_permanently_missable_Pok%C3%A9mon",
+          "title": "《皮卡丘》華藍市妙蛙種子贈送需夥伴親密度至少 147",
+          "type": "community_game_guide",
+          "version": "Yellow",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/letsgopikachueevee/gift.shtml",
+          "title": "《Let's Go》華藍市妙蛙種子贈送捕捉數門檻",
+          "type": "community_game_guide",
+          "version": "Let's Go Pikachu/Eevee",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://www.serebii.net/swordshield/gift.shtml",
+          "title": "《劍／盾》鎧之孤島第一試煉後妙蛙種子或傑尼龜二選一",
+          "type": "community_game_guide",
+          "version": "Sword/Shield Isle of Armor",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "key": "2:main-series:moveset",
+      "national_id": 2,
+      "game": "main-series",
+      "topic": "moveset",
+      "checked_at": "2026-11-28",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙草 Ivysaur",
+        "scope": "固定表 C4／G01–G19；#002 未進化為 #003 時的劇情向原創建議。招式合法性依對應版本升級或 TM 表，並非官方推薦或永久競技最優。",
+        "version_groups": [
+          {
+            "groups": [
+              "G01",
+              "G02"
+            ],
+            "generation": 1,
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)",
+              "Yellow"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "level": 7,
+                "method": "level_up"
+              },
+              {
+                "name": "Vine Whip",
+                "level": 13,
+                "method": "level_up"
+              },
+              {
+                "name": "PoisonPowder",
+                "level": 22,
+                "method": "level_up"
+              },
+              {
+                "name": "Razor Leaf",
+                "level": 30,
+                "method": "level_up"
+              }
+            ],
+            "mode": "story_single",
+            "use": "寄生續航、藤鞭早期輸出、毒粉持續消耗，Lv.30 以飛葉快刀強化草系輸出。這套於妙蛙草 Lv.30 可由升級招式組成；若刻意延後進化，Lv.46 可學催眠粉替換早期招式。第 1 代尚無雙打，單打競技最優未宣稱。"
+          },
+          {
+            "groups": [
+              "G03"
+            ],
+            "generation": 2,
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "level": 7,
+                "method": "level_up"
+              },
+              {
+                "name": "Sleep Powder",
+                "level": 15,
+                "method": "level_up"
+              },
+              {
+                "name": "Razor Leaf",
+                "level": 22,
+                "method": "level_up"
+              },
+              {
+                "name": "Headbutt",
+                "method": "TM02"
+              }
+            ],
+            "mode": "story_single",
+            "use": "寄生與催眠控場，飛葉快刀作草系輸出；頭錘 TM02 提供一般屬性攻擊。妙蛙草須先從相容作品交換取得或由 #001 進化；第 2 代尚無雙打。"
+          },
+          {
+            "groups": [
+              "G04",
+              "G05"
+            ],
+            "generation": 3,
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald",
+              "FireRed",
+              "LeafGreen"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "level": 7,
+                "method": "level_up"
+              },
+              {
+                "name": "Sleep Powder",
+                "level": 15,
+                "method": "level_up"
+              },
+              {
+                "name": "Razor Leaf",
+                "level": 22,
+                "method": "level_up"
+              },
+              {
+                "name": "Growth",
+                "level": 38,
+                "method": "level_up"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "寄生、催眠、草系飛葉快刀與生長強化的劇情控場方案；若要讓 #002 自己在 Lv.38 學生長，須暫緩 Lv.32 進化。第 3 代草招仍依屬性判特殊；雙打中催眠粉選一目標、飛葉快刀可攻擊兩名對手，非賽事最優宣稱。"
+          },
+          {
+            "groups": [
+              "G06",
+              "G07",
+              "G08",
+              "G09",
+              "G10",
+              "G11",
+              "G12",
+              "G13"
+            ],
+            "generation": "4–7",
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum",
+              "HeartGold",
+              "SoulSilver",
+              "Black",
+              "White",
+              "Black 2",
+              "White 2",
+              "X",
+              "Y",
+              "Omega Ruby",
+              "Alpha Sapphire",
+              "Sun",
+              "Moon",
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "level": 7,
+                "method": "level_up"
+              },
+              {
+                "name": "Sleep Powder",
+                "level": 13,
+                "method": "level_up"
+              },
+              {
+                "name": "Razor Leaf",
+                "level": 20,
+                "method": "level_up"
+              },
+              {
+                "name": "Growth",
+                "level": 28,
+                "method": "level_up"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "Lv.28 前可由 #002 本身及進化前 #001 的升級流程備齊；寄生與催眠控場，飛葉快刀是物理草招，生長補強輸出。雙打可用催眠粉牽制一個目標、飛葉快刀打兩名對手；各作若以高等級轉入，須另依當作招式回憶機制補招。此為建設者依合法招式表提出的劇情建議，非當期競技排名。"
+          },
+          {
+            "groups": [
+              "G14"
+            ],
+            "generation": 7,
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "level": 9,
+                "method": "level_up"
+              },
+              {
+                "name": "Sleep Powder",
+                "level": 14,
+                "method": "level_up"
+              },
+              {
+                "name": "Take Down",
+                "level": 22,
+                "method": "level_up"
+              },
+              {
+                "name": "Razor Leaf",
+                "level": 31,
+                "method": "level_up"
+              }
+            ],
+            "mode": "story_single",
+            "use": "寄生與催眠提高容錯，猛撞給非草屬性攻擊，飛葉快刀在 Lv.31 補草系輸出；須在 Lv.32 進化前保留這些招式。Let's Go 無一般系列特性與攜帶道具，不套用其他第 7 代競技配方。"
+          },
+          {
+            "groups": [
+              "G15",
+              "G16"
+            ],
+            "generation": 8,
+            "versions": [
+              "Sword",
+              "Shield",
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "level": 9,
+                "method": "level_up"
+              },
+              {
+                "name": "Razor Leaf",
+                "level": 12,
+                "method": "level_up"
+              },
+              {
+                "name": "Sleep Powder",
+                "level": 15,
+                "method": "level_up"
+              },
+              {
+                "name": "Seed Bomb",
+                "level": 20,
+                "method": "level_up"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "寄生與催眠控場，飛葉快刀是前期草攻，Lv.20 種子炸彈可替換較弱草招；列四招是合法的逐級過渡組合而非必須同時長期保留兩個草招。雙打視隊友狀況以催眠牽制單一目標；極巨化可用性須另看個體及戰鬥規則。"
+          },
+          {
+            "groups": [
+              "G17"
+            ],
+            "generation": 8,
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "moves": [],
+            "mode": "not_applicable",
+            "use": "妙蛙草不支援此作，配招不適用。"
+          },
+          {
+            "groups": [
+              "G18"
+            ],
+            "generation": 9,
+            "versions": [
+              "Scarlet",
+              "Violet"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "level": 9,
+                "method": "level_up"
+              },
+              {
+                "name": "Razor Leaf",
+                "level": 12,
+                "method": "level_up"
+              },
+              {
+                "name": "Sleep Powder",
+                "level": 15,
+                "method": "level_up"
+              },
+              {
+                "name": "Seed Bomb",
+                "level": 20,
+                "method": "level_up"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "DLC 或相容轉入取得後，寄生與催眠控場，飛葉快刀銜接 Lv.20 種子炸彈；太晶化屬性由個體決定，未假定固定太晶配方。雙打僅提供基礎控制用途，賽季規則與限用表須另核。"
+          },
+          {
+            "groups": [
+              "G19"
+            ],
+            "generation": 9,
+            "versions": [
+              "Legends: Z-A"
+            ],
+            "moves": [
+              {
+                "name": "Growth",
+                "level": 6,
+                "method": "level_up"
+              },
+              {
+                "name": "Leech Seed",
+                "level": 9,
+                "method": "level_up"
+              },
+              {
+                "name": "Razor Leaf",
+                "level": 12,
+                "method": "level_up"
+              },
+              {
+                "name": "Sleep Powder",
+                "level": 15,
+                "method": "level_up"
+              }
+            ],
+            "mode": "story_real_time",
+            "use": "生長強化與寄生、催眠控場，飛葉快刀輸出；四招均為 Z-A 升級招式。此作訓練家與寶可夢在戰鬥中即時移動、指令出招，不套用回合制單／雙打節奏或《朱／紫》太晶化配方。"
+          }
+        ],
+        "level_note": "Lv.16 由 #001 進化、Lv.32 可進化為 #003；較晚才由 #002 習得的招式須在需要時延後進化，不假設已進化 #003 仍按同等級學會。不同作品的高等級轉入與招式回憶另核。",
+        "recommendation_basis": "建設者依各作品合法招式池與劇情用途推論；非官方策略排名。",
+        "verification_required": [
+          "由獨立審核者依固定表 C4 抽核各分組招式、進化階段與用途；若發現某版招式表差異，精確指出 G 編號與招式修正。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur/moves/1",
+          "title": "Pokémon Database 妙蛙草第 1 代各作品招式表",
+          "type": "community_game_database",
+          "version": "Generation 1",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur/moves/2",
+          "title": "Pokémon Database 妙蛙草第 2 代各作品招式表",
+          "type": "community_game_database",
+          "version": "Generation 2",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur/moves/3",
+          "title": "Pokémon Database 妙蛙草第 3 代各作品招式表",
+          "type": "community_game_database",
+          "version": "Generation 3",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur/moves/4",
+          "title": "Pokémon Database 妙蛙草第 4 代各作品招式表",
+          "type": "community_game_database",
+          "version": "Generation 4",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur/moves/5",
+          "title": "Pokémon Database 妙蛙草第 5 代各作品招式表",
+          "type": "community_game_database",
+          "version": "Generation 5",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur/moves/6",
+          "title": "Pokémon Database 妙蛙草第 6 代各作品招式表",
+          "type": "community_game_database",
+          "version": "Generation 6",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur/moves/7",
+          "title": "Pokémon Database 妙蛙草第 7 代各作品招式表",
+          "type": "community_game_database",
+          "version": "Generation 7",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur/moves/8",
+          "title": "Pokémon Database 妙蛙草第 8 代各作品招式表",
+          "type": "community_game_database",
+          "version": "Generation 8",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/ivysaur/moves/9",
+          "title": "Pokémon Database 妙蛙草第 9 代各作品招式表",
+          "type": "community_game_database",
+          "version": "Generation 9",
+          "region": "all",
+          "checked_at": "2026-11-28"
+        },
+        {
+          "url": "https://legends.pokemon.com/en-gb/gameplay",
+          "title": "官方《傳說 Z-A》即時戰鬥機制",
+          "type": "official_gameplay",
+          "version": "Legends: Z-A",
           "region": "all",
           "checked_at": "2026-11-28"
         }
