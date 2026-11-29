@@ -1,0 +1,19 @@
+{
+  "national_id": 21,
+  "name": "烈雀",
+  "english_name": "spearow",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/021-spearow-official.png",
+  "format": "PNG",
+  "size_bytes": 144705,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/21.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "ace1270b12419b1d738fa02a9ea754f0d8ab289c",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護，未確認取得個別授權；不可宣稱適用 CC0",
+  "rights_status": "非商業圖鑑用途；合理使用須視具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-11-28",
+  "generated_by_ai": false
+}
