@@ -1,0 +1,19 @@
+{
+  "national_id": 36,
+  "name": "皮可西",
+  "english_name": "clefable",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/036-clefable-official.png",
+  "format": "PNG",
+  "size_bytes": 157629,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/36.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "696421d5d68c320c79905c77fc13b2a546775ca6",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-11-30",
+  "generated_by_ai": false
+}
