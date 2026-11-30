@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "guides": [
     {
       "key": "25:pokemon-go:capture",
@@ -3470,6 +3470,482 @@
           "version": "Pokémon GO 2026 event",
           "region": "global historical",
           "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "key": "3:main-series:moveset",
+      "national_id": 3,
+      "game": "main-series",
+      "topic": "moveset",
+      "checked_at": "2026-11-30",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙花 Venusaur",
+        "scope": "按 #003 固定表 C4／G01–G19；各作合法升級或進化招式組合的原創劇情／一般對戰建議，非官方或永久競技最優。各版本取得方式見 3:main-series:availability。",
+        "version_groups": [
+          {
+            "groups": [
+              "G01",
+              "G02"
+            ],
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)",
+              "Yellow"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 由前階段保留／本體升級表"
+              },
+              {
+                "name": "PoisonPowder",
+                "method": "Lv.22 升級"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.30 升級"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.43 升級"
+              }
+            ],
+            "mode": "story_single",
+            "use": "寄生種子續航、毒粉消耗、飛葉快刀草系輸出；Lv.43 後以生長強化第1代特殊能力。第1代尚無特性、道具、性格／努力值及雙打機制，不套用後世配置。",
+            "unlock": "Lv.32 進化後仍要練至 Lv.43 才由升級取得此完整四招；Lv.30 飛葉快刀可在進化前學到。"
+          },
+          {
+            "groups": [
+              "G03"
+            ],
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.15 升級／前階段保留"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.22 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.41 升級"
+              }
+            ],
+            "mode": "story_single",
+            "use": "寄生與催眠控場、飛葉快刀特殊草系輸出；生長提升特殊攻擊。第2代尚無一般特性與雙打，不能用現代物理／特殊分類推論此版本。",
+            "unlock": "先經相容交換／時光膠囊取得，Lv.41 完成四招。"
+          },
+          {
+            "groups": [
+              "G04",
+              "G05"
+            ],
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald",
+              "FireRed",
+              "LeafGreen"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.15 升級／前階段保留"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.22 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.41 升級"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "第3代草招按屬性屬特殊，生長與飛葉快刀可配合；寄生與催眠供控場。雙打時催眠粉只針對一名目標，需留意友方與對手配置；不冒稱賽事最優。",
+            "unlock": "豐緣版須先跨作交換可用個體；Lv.41 才取得完整四招。"
+          },
+          {
+            "groups": [
+              "G06",
+              "G07"
+            ],
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum",
+              "HeartGold",
+              "SoulSilver"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.13 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.28 升級／前階段保留"
+              },
+              {
+                "name": "Petal Dance",
+                "method": "妙蛙花 Lv.32 升級"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "第四代後物理／特殊按招式分；花瓣舞是特殊草招，生長提高特攻，寄生與催眠提高劇情單打容錯。花瓣舞連續攻擊及後續混亂須考慮；雙打避免把單打控場視為必勝。",
+            "unlock": "G06 要先交換／帕爾公園取得前階段；G07 可通關後領 #001。依流程保留前階段招式並在 Lv.32 進化。"
+          },
+          {
+            "groups": [
+              "G08",
+              "G09"
+            ],
+            "versions": [
+              "Black",
+              "White",
+              "Black 2",
+              "White 2"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.13 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.28 升級／前階段保留"
+              },
+              {
+                "name": "Petal Dance",
+                "method": "妙蛙花 Lv.32 升級"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "以寄生／催眠創造回合，再以生長提高輸出、花瓣舞作特殊草系攻擊；花瓣舞有鎖招及後續混亂代價。第5代起生長在晴天的效果與早代不同，晴天加成不能預設每場存在。",
+            "unlock": "須先跨代轉入或交換；若高等級轉入，依作品合法招式回憶方式確認，不把轉入前招式直接假設可用。"
+          },
+          {
+            "groups": [
+              "G10",
+              "G11"
+            ],
+            "versions": [
+              "X",
+              "Y",
+              "Omega Ruby",
+              "Alpha Sapphire"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.13 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.28 升級／前階段保留"
+              },
+              {
+                "name": "Petal Dance",
+                "method": "妙蛙花 Lv.32 升級"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "劇情向寄生／催眠控場與生長後特殊草系輸出。若持有妙蛙花進化石且該作可超級進化，超級妙蛙花仍可使用相同合法招式；厚脂肪是超級型態特性，不是普通型態特性。",
+            "unlock": "X/Y 可由贈送 #001 或朋友狩獵區 #002 接續；ORAS 須交換／相容轉入。超級進化需道具與該作機制，非取得配招的前提。"
+          },
+          {
+            "groups": [
+              "G12",
+              "G13"
+            ],
+            "versions": [
+              "Sun",
+              "Moon",
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.13 升級／前階段保留"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.20 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.28 升級／前階段保留"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "第7代飛葉快刀為物理草招，生長可補強攻擊，寄生／催眠提供控場；此為容易取得的劇情過渡組合，非最大化特攻競技配置。",
+            "unlock": "Sun/Moon 須先交換或相容轉入，Ultra Sun/Ultra Moon 可從島嶼掃描 #001 逐段進化；四招在 Lv.32 前可備齊。"
+          },
+          {
+            "groups": [
+              "G14"
+            ],
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.9 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.14 升級／前階段保留"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.31 升級／前階段保留"
+              },
+              {
+                "name": "Petal Dance",
+                "method": "進化為妙蛙花時習得"
+              }
+            ],
+            "mode": "story_single",
+            "use": "寄生／催眠提高劇情容錯，飛葉快刀為前期草攻；進化時可用特殊草招花瓣舞替換飛葉快刀。Let's Go 不使用一般系列特性、攜帶道具或培育規則。",
+            "unlock": "先保留前階段招式，Lv.32 進化時取得花瓣舞；此作不套用第7代《日月》的配招規則。"
+          },
+          {
+            "groups": [
+              "G15",
+              "G16"
+            ],
+            "versions": [
+              "Sword",
+              "Shield",
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.9 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.15 升級／前階段保留"
+              },
+              {
+                "name": "Take Down",
+                "method": "Lv.25 升級／前階段保留"
+              },
+              {
+                "name": "Petal Blizzard",
+                "method": "進化為妙蛙花時習得"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "花瓣舞是物理草系群攻，可配一般屬性猛撞補打點；寄生與催眠偏控場。猛撞有反傷，花瓣舞在雙打會影響場上其他寶可夢，須依隊友調整；只作劇情或一般對戰入門建議。",
+            "unlock": "G15 DLC／團體戰直接捕得高等級個體時，先依該作招式回憶或 TM 補招，不假定必自帶四招；G16 通關後由 #001 進化。G16 沒有《劍盾》的極巨化。"
+          },
+          {
+            "groups": [
+              "G17"
+            ],
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "moves": [],
+            "mode": "not_applicable",
+            "use": "妙蛙花不支援《傳說 阿爾宙斯》，無可在本作使用的配招。",
+            "unlock": "不適用。"
+          },
+          {
+            "groups": [
+              "G18"
+            ],
+            "versions": [
+              "Scarlet",
+              "Violet"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.9 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.15 升級／前階段保留"
+              },
+              {
+                "name": "Take Down",
+                "method": "Lv.25 升級／前階段保留"
+              },
+              {
+                "name": "Petal Blizzard",
+                "method": "進化為妙蛙花時習得"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "花瓣舞提供物理草系輸出，寄生／催眠提高對戰容錯；猛撞作一般屬性補打點但有反傷。雙打時花瓣舞會波及場上其他目標，按隊友調整；太晶屬性須以個體實際設定為準。",
+            "unlock": "《藍之圓盤》取得前階段後進化，或相容 HOME／交換取得；高等級轉入者依《朱／紫》可用招式與回憶機制重建，不保證保留舊作招式。"
+          },
+          {
+            "groups": [
+              "G19"
+            ],
+            "versions": [
+              "Legends: Z-A"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.9 升級"
+              },
+              {
+                "name": "Magical Leaf",
+                "method": "Lv.30 升級"
+              },
+              {
+                "name": "Synthesis",
+                "method": "Lv.35 升級"
+              },
+              {
+                "name": "Sludge Wave",
+                "method": "Lv.42 升級"
+              }
+            ],
+            "mode": "story_real_time",
+            "use": "即時戰鬥中以魔法葉提供草系特殊攻擊、污泥波提供毒系打點，寄生種子與光合作用作續航；需留意招式距離、範圍與施放時機。這是劇情用途推論，不套用回合制 PvP 排名。",
+            "unlock": "Lv.42 後完成所列四招；本作 #003 進化時另可學強力鞭打，但此範例採特攻路線，不要求同時使用。"
+          }
+        ],
+        "general_constraints": "同一組四招代表該組可行的成形範例，不保證捕到或轉入的個體已自帶；招式必須於所列作品透過升級、進化、回憶或相容機制取得。劇情範例不要求特定性格、努力值或道具；若改作賽事用途需按該作規則另行調整。",
+        "mechanics": "第1–2代無特性與性格，第1–3代攻擊分類依屬性；第4代起按招式分類。Let's Go 不用一般特性及攜帶道具；《傳說 Z-A》改即時戰鬥；《傳說 阿爾宙斯》不支援 #003。",
+        "verification_required": [
+          "G01–G19 分組配招仍待獨立審核；未對實機存檔或當期競技環境逐項驗證。",
+          "若採直接捕獲高等級 #003、HOME 轉入或舊作交換，須核對該作可用招式與回憶途徑，不能照抄育成流程。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/1",
+          "title": "Pokémon Database 妙蛙花第 1 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 1",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/2",
+          "title": "Pokémon Database 妙蛙花第 2 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 2",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/3",
+          "title": "Pokémon Database 妙蛙花第 3 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 3",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/4",
+          "title": "Pokémon Database 妙蛙花第 4 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 4",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/5",
+          "title": "Pokémon Database 妙蛙花第 5 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 5",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/6",
+          "title": "Pokémon Database 妙蛙花第 6 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 6",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/7",
+          "title": "Pokémon Database 妙蛙花第 7 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 7",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/8",
+          "title": "Pokémon Database 妙蛙花第 8 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 8",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/9",
+          "title": "Pokémon Database 妙蛙花第 9 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 9",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://legends.pokemon.com/en-us/gameplay",
+          "title": "官方《傳說 Z-A》即時戰鬥機制",
+          "type": "official_gameplay",
+          "version": "Legends: Z-A",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Venusaur",
+          "title": "Bulbapedia 妙蛙花作品支援與型態",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-11-30"
         }
       ]
     }
