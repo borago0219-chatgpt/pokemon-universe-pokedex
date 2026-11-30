@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -212,8 +212,78 @@
       "file": "assets/reference/031-nidoqueen-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/31.png",
       "sha": "558b6c707252eb5112a499a222c17ce7d9e5e0ce"
+    },
+    {
+      "national_id": 32,
+      "name": "尼多朗",
+      "file": "assets/reference/032-nidoran-m-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/32.png",
+      "sha": "fb7ecf77703d9d2d67e6d7c486fe126679b8d230"
+    },
+    {
+      "national_id": 33,
+      "name": "尼多力諾",
+      "file": "assets/reference/033-nidorino-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/33.png",
+      "sha": "59eab38e2c19463e1c73d11f68380a318826eba7"
+    },
+    {
+      "national_id": 34,
+      "name": "尼多王",
+      "file": "assets/reference/034-nidoking-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/34.png",
+      "sha": "d8a96864af0b5a8eae990778a01e13c501610c75"
+    },
+    {
+      "national_id": 35,
+      "name": "皮皮",
+      "file": "assets/reference/035-clefairy-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/35.png",
+      "sha": "fb33cd843460db4cadc370b259a8374c687c71d6"
+    },
+    {
+      "national_id": 36,
+      "name": "皮可西",
+      "file": "assets/reference/036-clefable-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/36.png",
+      "sha": "696421d5d68c320c79905c77fc13b2a546775ca6"
+    },
+    {
+      "national_id": 37,
+      "name": "六尾",
+      "file": "assets/reference/037-vulpix-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/37.png",
+      "sha": "50ee94615acf233320f8da7a6b6838256b831a1b"
+    },
+    {
+      "national_id": 38,
+      "name": "九尾",
+      "file": "assets/reference/038-ninetales-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/38.png",
+      "sha": "4c279253c18e68f6eb61181c9c793c9e8192a3a8"
+    },
+    {
+      "national_id": 39,
+      "name": "胖丁",
+      "file": "assets/reference/039-jigglypuff-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/39.png",
+      "sha": "6dc8041bd8fcca7bda57ea77aba60b68f3da9a20"
+    },
+    {
+      "national_id": 40,
+      "name": "胖可丁",
+      "file": "assets/reference/040-wigglytuff-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/40.png",
+      "sha": "abd74870e90747374e1c9b56d5e3f71f999635bd"
+    },
+    {
+      "national_id": 41,
+      "name": "超音蝠",
+      "file": "assets/reference/041-zubat-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/41.png",
+      "sha": "efc69db4ff0f9bfa195018dc75d446e96d390df8"
     }
   ],
-  "next_national_id": 32,
+  "next_national_id": 42,
   "per_run": 10
 }
