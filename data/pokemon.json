@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-11-30",
   "pokemon": [
     {
       "id": 1,
@@ -348,6 +348,55 @@
         "fire"
       ],
       "updated_at": "2026-11-23"
+    },
+    {
+      "id": 38,
+      "name_zh": "Ninetales",
+      "name_en": "Ninetales",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": 39,
+      "name_zh": "Jigglypuff",
+      "name_en": "Jigglypuff",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": 40,
+      "name_zh": "Wigglytuff",
+      "name_en": "Wigglytuff",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": 41,
+      "name_zh": "Zubat",
+      "name_en": "Zubat",
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": 42,
+      "name_zh": "Golbat",
+      "name_en": "Golbat",
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "updated_at": "2026-11-30"
     },
     {
       "id": 52,
