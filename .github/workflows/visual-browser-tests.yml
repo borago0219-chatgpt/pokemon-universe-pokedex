@@ -71,6 +71,8 @@ jobs:
                   assert len(ids) == len(set(ids)), "No duplicate cards"
                   assert page.locator("#total").inner_text() == "1025"
                   assert page.locator(".card-stage").count() == sum(record["id"] not in {p["id"] for p in base_catalog} for record in card_index["catalog_cards"]), "Supplemental cards need a basic-only label"
+                  assert "已審指南 5 篇" in page.locator('.poke[data-id="2"] .card-reviewed').inner_text(), "Approved #0002 guides must be counted on its card"
+                  assert page.locator('.poke[data-id="3"] .card-reviewed').count() == 0, "Draft #0003 guides must not receive an approved badge"
                   page.locator("#q").fill("穿山鼠")
                   assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="27"]').count() == 1
                   assert "地面" in page.locator(".poke .tags").inner_text()
