@@ -331,6 +331,23 @@
       "content_checks": "C1-C7 passed; 5/5 #003 guides passed",
       "c8": "not_verified_technical_backlog_remains_with_visualization_role",
       "note": "#003 C1-C7 and fixed candidate image quality passed independent review. #003 C8 private preview not verified, not claimed complete. #004 fixed scope v1 read before research."
+    },
+    {
+      "run_id": "2026-12-01-work-build-004-five-guide-draft",
+      "date": "2026-12-01",
+      "action": "save_sourced_004_drafts",
+      "national_id": 4,
+      "branch": "work/builder-main-rescue-20261126",
+      "guide_blob_sha": "268b5e9004d509459af7232460087de439537f25",
+      "guide_keys": [
+        "4:main:profile",
+        "4:main-series:availability",
+        "4:pokemon-go:capture",
+        "4:pokemon-go:moveset",
+        "4:main-series:moveset"
+      ],
+      "scope": "C1-C5,C7 draft; G01-G19; C6 prior image quality only; C8 not verified",
+      "note": "No main write, deployment or Visit. Independent content review pending; do not advance #005 today."
     }
   ],
   "blockers": [
@@ -373,25 +390,22 @@
     "name_en": "Charmander",
     "status": "incomplete",
     "completed": false,
-    "research_status": "fixed_scope_read_research_pending",
+    "research_status": "draft_5_guides_saved_pending_independent_review",
     "image_status": "awaiting_image_role_handoff",
     "preview_status": "awaiting_visualization_role",
     "review_status": "004_fixed_scope_v1_prepared_no_content_review",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C1 #004 基本資料及進化／型態尚未寫入並審核。",
-      "C2–C3 #004 G01–G19 版本可得性及取得途徑尚未寫入並審核。",
-      "C4 #004 主系列合法配招尚未寫入並審核。",
-      "C5 #004 Pokémon GO 取得、招式及用途尚未寫入並審核。",
-      "C7 #004 來源與查核日期尚未保存並審核。",
-      "C8 #004 私人網站預覽未驗證，交視覺化 AI；不單獨阻擋 C1–C7 後隔日換號。",
-      "#004 當日獨立內容審核未完成；今天不做 #005。"
+      "C1–C5、C7：#004 五個 needs_review 指南已提交，待獨立審核對照固定表逐 key 判定；未預先宣稱通過。",
+      "C6：#004 官方參考圖固定 blob 6b91d79a29d140e3227afb5a9a1a77ba412b362c 品質已有審核紀錄，但該圖與 metadata 目前在 main 的 assets/reference/，此建設分支沒有該目錄；由圖片／審核角色核對跨分支可用性及展示權利。",
+      "C8：#004 網站同版本私人預覽未驗證，交視覺化 AI；技術失敗不單獨阻止已審 C1–C7 的次日接力。",
+      "#004 當日獨立內容審核尚未進行；今天不做 #005。"
     ],
     "source_checked_at": "2026-12-01",
     "selected_reason": "2026-11-30 independent #003 review C1-C7 and candidate image quality passed; #003 C8 remains unverified technical item. New Taiwan calendar day advances exactly +1.",
     "handoff": {
       "construction": {
-        "status": "004_fixed_scope_read_research_pending",
+        "status": "draft_5_guides_saved_pending_independent_review",
         "last_updated_at": "2026-12-01",
         "fixed_scope": {
           "path": "reviews/004-fixed-scope-2026-11-30.md",
@@ -404,21 +418,34 @@
           "path": "reviews/2026-11-30.md",
           "blob_sha": "f18d4ed4d1d2be5f8757e428af6210d5cf9a4131"
         },
-        "guide_keys": [],
-        "review_gap_keys_pending": [],
-        "notes": "#003 C1–C7 及候選圖品質已過；C8 未驗證留給視覺化 AI。#004 固定表已先讀，今日唯一內容焦點。",
-        "preview_test": "建設者未操作 Visit、正式部署或網站驗收。"
+        "guide_keys": [
+          "4:main:profile",
+          "4:main-series:availability",
+          "4:pokemon-go:capture",
+          "4:pokemon-go:moveset",
+          "4:main-series:moveset"
+        ],
+        "review_gap_keys_pending": [
+          "4:main:profile",
+          "4:main-series:availability",
+          "4:pokemon-go:capture",
+          "4:pokemon-go:moveset",
+          "4:main-series:moveset"
+        ],
+        "notes": "#004 固定範圍 v1：C1–C5/C7 草稿已依 19 組版本與 GO 官方時效性資料寫入。日本 ANA 團體戰限指定機場；12/8 野外活動尚未開始；台灣 12/1 當期直接渠道未核實。C6 固定圖品質已有審核，但 builder 分支無 assets/reference；圖片與展示權利交原角色處理。#003 C8 仍未驗證。",
+        "preview_test": "建設者未操作 Visit、正式部署或網站驗收。",
+        "guide_blob_sha": "268b5e9004d509459af7232460087de439537f25"
       },
-      "next_day_action": "若 #004 C1–C7 尚有核心缺漏，次日維持 #004；只在獨立審核通過後依固定表與台灣日曆接力。"
+      "next_day_action": "先讀 #004 固定表及當日最新獨立審核，逐 key 修正重大缺口；若 C1–C7 與圖片均過且只有 C8 技術待辦，僅下一台灣日曆日才可接 #005，並須先有 #005 固定表。"
     },
     "completion_checks": {
-      "profile": "missing",
-      "main_series_availability": "missing",
-      "version_capture": "missing",
-      "main_series_movesets": "missing",
-      "pokemon_go": "missing",
-      "generated_or_saved_candidate_image": "quality_passed_2026_11_28_reviewer_sha_6b91d79a29d140e3227afb5a9a1a77ba412b362c_not_publication",
-      "sources": "missing",
+      "profile": "draft_needs_independent_review",
+      "main_series_availability": "draft_19_groups_needs_independent_review",
+      "version_capture": "draft_19_groups_needs_independent_review",
+      "main_series_movesets": "draft_19_groups_needs_independent_review",
+      "pokemon_go": "draft_needs_independent_review",
+      "generated_or_saved_candidate_image": "quality_passed_fixed_blob_on_main_branch_not_present_in_builder_branch_rights_separate",
+      "sources": "draft_urls_dates_saved_needs_independent_review",
       "website_private_preview": "pending_visualization_technical",
       "independent_review": "not_yet_performed_on_004"
     }
