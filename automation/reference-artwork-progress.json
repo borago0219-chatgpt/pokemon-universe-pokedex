@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -282,8 +282,78 @@
       "file": "assets/reference/041-zubat-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/41.png",
       "sha": "efc69db4ff0f9bfa195018dc75d446e96d390df8"
+    },
+    {
+      "national_id": 42,
+      "name": "大嘴蝠",
+      "file": "assets/reference/042-golbat-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/42.png",
+      "sha": "f71f7a5a682e9e4abc5dac573ef5c7bd41087f01"
+    },
+    {
+      "national_id": 43,
+      "name": "走路草",
+      "file": "assets/reference/043-oddish-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/43.png",
+      "sha": "38a3f71472ad690e059d67f0587da2c589681f5c"
+    },
+    {
+      "national_id": 44,
+      "name": "臭臭花",
+      "file": "assets/reference/044-gloom-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/44.png",
+      "sha": "d051c44f3927e31f5d4c764dc9c34b64db6f54a2"
+    },
+    {
+      "national_id": 45,
+      "name": "霸王花",
+      "file": "assets/reference/045-vileplume-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/45.png",
+      "sha": "0118cf6bceca00273eeb0bd94debc99cfa419432"
+    },
+    {
+      "national_id": 46,
+      "name": "派拉斯",
+      "file": "assets/reference/046-paras-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/46.png",
+      "sha": "87258e332ea12d82dec51e044b9ae43f0c23e1c0"
+    },
+    {
+      "national_id": 47,
+      "name": "派拉斯特",
+      "file": "assets/reference/047-parasect-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/47.png",
+      "sha": "e9b96ca607370bc0f6d5026d582e62fc24165211"
+    },
+    {
+      "national_id": 48,
+      "name": "毛球",
+      "file": "assets/reference/048-venonat-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/48.png",
+      "sha": "0eb9d0714923fd0668b23e5a9175abdf44ed5300"
+    },
+    {
+      "national_id": 49,
+      "name": "摩魯蛾",
+      "file": "assets/reference/049-venomoth-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/49.png",
+      "sha": "6eccb7440d000173ed68198510285054be7da6a5"
+    },
+    {
+      "national_id": 50,
+      "name": "地鼠",
+      "file": "assets/reference/050-diglett-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/50.png",
+      "sha": "fc3e8137b222575f03383e1a820b16a9dfe45c1f"
+    },
+    {
+      "national_id": 51,
+      "name": "三地鼠",
+      "file": "assets/reference/051-dugtrio-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/51.png",
+      "sha": "80d4d5bb0904c0e5958787c168bbd5960fdfc797"
     }
   ],
-  "next_national_id": 42,
+  "next_national_id": 52,
   "per_run": 10
 }
