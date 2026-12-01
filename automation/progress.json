@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "PokéVerse",
-  "last_research_run": "2026-11-30",
-  "last_successful_write": "2026-11-30",
+  "last_research_run": "2026-12-01",
+  "last_successful_write": "2026-12-01",
   "daily_limits": {
     "max_distinct_national_ids": 1,
     "image_prompts_per_focus": 1,
@@ -318,6 +318,19 @@
       "content_checks": "C1-C7 passed; 5/5 #002 guides passed",
       "c8": "not_verified_technical_backlog_remains_with_visualization_role",
       "note": "#002 content and candidate image quality passed independent review; no claim of website preview or publication. #003 fixed scope v1 pre-read."
+    },
+    {
+      "run_id": "2026-12-01-work-build-focus-transition-003-to-004",
+      "date": "2026-12-01",
+      "action": "advance_content_focus_after_fixed_scope_review",
+      "national_id": 3,
+      "next_national_id": 4,
+      "review_path": "reviews/2026-11-30.md",
+      "review_blob_sha": "f18d4ed4d1d2be5f8757e428af6210d5cf9a4131",
+      "guide_blob_sha": "d9dac9793c4cdcacefed6ec03351e50f723d18f5",
+      "content_checks": "C1-C7 passed; 5/5 #003 guides passed",
+      "c8": "not_verified_technical_backlog_remains_with_visualization_role",
+      "note": "#003 C1-C7 and fixed candidate image quality passed independent review. #003 C8 private preview not verified, not claimed complete. #004 fixed scope v1 read before research."
     }
   ],
   "blockers": [
@@ -354,68 +367,60 @@
     }
   ],
   "daily_focus": {
-    "date": "2026-11-30",
-    "national_id": 3,
-    "name_zh": "妙蛙花",
-    "name_en": "Venusaur",
+    "date": "2026-12-01",
+    "national_id": 4,
+    "name_zh": "小火龍",
+    "name_en": "Charmander",
     "status": "incomplete",
     "completed": false,
-    "research_status": "003_C1_C5_drafted_fixed_scope_C4_added_2026_11_30_pending_independent_review",
+    "research_status": "fixed_scope_read_research_pending",
     "image_status": "awaiting_image_role_handoff",
     "preview_status": "awaiting_visualization_role",
-    "review_status": "003_fixed_scope_v1_content_review_pending",
+    "review_status": "004_fixed_scope_v1_prepared_no_content_review",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C1 #003 基本資料已保存於原 key，尚待 #003 獨立審核。",
-      "C2–C3 G01–G19 可得性及取得條件已保存於原 key，尚待 #003 獨立審核；歷史交換硬體現況未測。",
-      "C4 #003 主系列配招已新增 3:main-series:moveset，涵蓋 G01–G19 並分作品機制；尚待獨立審核，不標通過。",
-      "C5 Pokémon GO #003 取得及招式／PvE／PvP 已保存兩個原 key，台灣當期直接輪替仍未知；尚待獨立審核。",
-      "C7 五篇 #003 指南均有來源與查核日期；尚待獨立審核。",
-      "C8 #003 Work 私人網站預覽未驗證，由視覺化 AI 處理；不得冒稱通過或發布。",
-      "#003 C1–C7 尚無獨立內容審核結論，故隔日仍應沿用 #003；當天不開始 #004。"
+      "C1 #004 基本資料及進化／型態尚未寫入並審核。",
+      "C2–C3 #004 G01–G19 版本可得性及取得途徑尚未寫入並審核。",
+      "C4 #004 主系列合法配招尚未寫入並審核。",
+      "C5 #004 Pokémon GO 取得、招式及用途尚未寫入並審核。",
+      "C7 #004 來源與查核日期尚未保存並審核。",
+      "C8 #004 私人網站預覽未驗證，交視覺化 AI；不單獨阻擋 C1–C7 後隔日換號。",
+      "#004 當日獨立內容審核未完成；今天不做 #005。"
     ],
-    "source_checked_at": "2026-11-30",
-    "selected_reason": "2026-11-29 independent #002 review C1-C7 pass, #002 C8 technical unverified; next Taiwan calendar day advances exactly +1 under fixed-scope exception",
+    "source_checked_at": "2026-12-01",
+    "selected_reason": "2026-11-30 independent #003 review C1-C7 and candidate image quality passed; #003 C8 remains unverified technical item. New Taiwan calendar day advances exactly +1.",
     "handoff": {
       "construction": {
-        "status": "003_five_guides_written_fixed_scope_content_review_pending",
-        "last_updated_at": "2026-11-30",
+        "status": "004_fixed_scope_read_research_pending",
+        "last_updated_at": "2026-12-01",
         "fixed_scope": {
-          "path": "reviews/003-fixed-scope-2026-11-29.md",
-          "blob_sha": "776223eb9c53c6e6438ff983bb157e982f781e92",
+          "path": "reviews/004-fixed-scope-2026-11-30.md",
+          "blob_sha": "997ecd2e1582b1fa169b0e6046d95dfd055efd13",
           "version": "v1",
-          "focus_id": 3,
+          "focus_id": 4,
           "branch": "work/builder-main-rescue-20261126"
         },
         "prior_review": {
-          "path": "reviews/2026-11-29.md",
-          "blob_sha": "49e23c2b184b3b8b033c817b1573ac8b867d5263"
+          "path": "reviews/2026-11-30.md",
+          "blob_sha": "f18d4ed4d1d2be5f8757e428af6210d5cf9a4131"
         },
-        "guide_keys": [
-          "3:main:profile",
-          "3:main-series:availability",
-          "3:pokemon-go:capture",
-          "3:pokemon-go:moveset",
-          "3:main-series:moveset"
-        ],
+        "guide_keys": [],
         "review_gap_keys_pending": [],
-        "notes": "2026-11-29 獨立審核只結案 #002，未審 #003；因此 11-30 延續同一編號。依 #003 固定表補 3:main-series:moveset，按 G01–G19 分組，區分第1–3代按屬性決定招式類別、第4代起按招式、Let's Go、劍盾、朱紫、Z-A 即時戰鬥及阿爾宙斯不適用。Petal Blizzard 中文敘述已更正為落英繽紛。五篇仍標 needs_review，請審核者按固定表逐 key 判過／沒過，具體缺漏請指向原 key。C6 官方參考圖品質沿用先前固定 SHA 審核，不作展示權利判定。建設者未修改 Actions 專管 data/pokemon.json、main、網站或圖片。",
-        "preview_test": "建設者未操作 Visit、正式部署或網站驗收；C8 由視覺化端獨立留待辦。",
-        "guide_blob_sha": "d9dac9793c4cdcacefed6ec03351e50f723d18f5",
-        "guide_commit_sha": "fbc2e05934088fda1205846bba60141515465895"
+        "notes": "#003 C1–C7 及候選圖品質已過；C8 未驗證留給視覺化 AI。#004 固定表已先讀，今日唯一內容焦點。",
+        "preview_test": "建設者未操作 Visit、正式部署或網站驗收。"
       },
-      "next_day_action": "讀 #003 固定表及最新獨立審核；若指出五個原 key 的具體重大缺漏，先在原 key 精確修正。只有 C1–C7 與獨立內容審核通過後，才可於下一台灣日曆日依序 #004；C8 單獨技術未驗證另列。"
+      "next_day_action": "若 #004 C1–C7 尚有核心缺漏，次日維持 #004；只在獨立審核通過後依固定表與台灣日曆接力。"
     },
     "completion_checks": {
-      "profile": "drafted_pending_independent_review",
-      "main_series_availability": "G01_G19_drafted_pending_independent_review",
-      "version_capture": "G01_G19_drafted_pending_independent_review",
-      "main_series_movesets": "G01_G19_drafted_2026_11_30_pending_independent_review",
-      "pokemon_go": "capture_and_moveset_drafted_current_Taiwan_direct_pool_unverified_pending_review",
-      "generated_or_saved_candidate_image": "quality_passed_2026_11_28_reviewer_sha_969dae826a15fe2cf11fe9e0f9681d0b78b20fc2_not_publication",
-      "sources": "recorded_2026_11_30_pending_independent_review",
+      "profile": "missing",
+      "main_series_availability": "missing",
+      "version_capture": "missing",
+      "main_series_movesets": "missing",
+      "pokemon_go": "missing",
+      "generated_or_saved_candidate_image": "quality_passed_2026_11_28_reviewer_sha_6b91d79a29d140e3227afb5a9a1a77ba412b362c_not_publication",
+      "sources": "missing",
       "website_private_preview": "pending_visualization_technical",
-      "independent_review": "not_yet_performed_on_003"
+      "independent_review": "not_yet_performed_on_004"
     }
   },
   "focus_policy": {
@@ -429,8 +434,8 @@
     "on_unfinished_next_day": "carry_same_national_id unless only C8 technical preview check remains after C1-C7 and independent content review pass",
     "on_finished_same_day": "stop_without_selecting_next",
     "backfill_rule": "舊寶可夢因版本更新而需修訂時，只記入 update_backfill 待辦，保留原始主流程編號；三個主流程排程不得因此跳號或同日處理第二隻。回補需另行安排不破壞主流程的處理時段。",
-    "last_content_completed_national_id": 2,
-    "last_advanced_national_id": 2,
+    "last_content_completed_national_id": 3,
+    "last_advanced_national_id": 3,
     "advance_condition": "C1-C7 and independent content review pass; C8 alone may remain a tracked technical backlog under fixed-scope v2"
   }
 }
