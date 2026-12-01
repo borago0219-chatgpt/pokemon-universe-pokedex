@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-01",
   "entries": [
     {
       "national_id": 1,
@@ -89,6 +89,52 @@
           "special_defense": 80,
           "speed": 60,
           "total": 405
+        }
+      ]
+    },
+    {
+      "national_id": 3,
+      "guide_key": "3:main:profile",
+      "guide_checked_at": "2026-11-29",
+      "display_status": "selected_fields_verified",
+      "fields": [
+        "height_m",
+        "weight_kg",
+        "abilities",
+        "base_stats_from_generation_2"
+      ],
+      "evolution_ids": [
+        1,
+        2,
+        3
+      ],
+      "verified_at": "2026-11-30",
+      "source_urls": [
+        "https://tw.portal-pokemon.com/pokedex/0003/",
+        "https://pokemondb.net/pokedex/venusaur",
+        "https://bulbapedia.bulbagarden.net/wiki/Venusaur"
+      ],
+      "note": "2026-11-30 獨立審核通過；僅固定 key/fingerprint 的已審內容進入展示索引。",
+      "verified_values": [
+        2,
+        100,
+        {
+          "regular": [
+            "Overgrow（茂盛）"
+          ],
+          "hidden": [
+            "Chlorophyll（葉綠素）"
+          ],
+          "mechanics_note": "第1／2代與 Let's Go 沒有一般特性機制，不將現代特性套入。"
+        },
+        {
+          "hp": 80,
+          "attack": 82,
+          "defense": 83,
+          "special_attack": 100,
+          "special_defense": 100,
+          "speed": 80,
+          "total": 525
         }
       ]
     }
@@ -327,6 +373,56 @@
       "review_blob_sha": "49e23c2b184b3b8b033c817b1573ac8b867d5263",
       "guide_blob_sha": "e3cf02f2db539cda5dd0597492e157d39490144e",
       "fingerprint": "20bfa652:6220"
+    },
+    {
+      "national_id": 3,
+      "key": "3:main:profile",
+      "decision": "passed",
+      "reviewed_at": "2026-11-30",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/6507ebabb16549ef7c8b69d192becb7d98e8babf/reviews/2026-11-30.md",
+      "review_blob_sha": "f18d4ed4d1d2be5f8757e428af6210d5cf9a4131",
+      "guide_blob_sha": "d9dac9793c4cdcacefed6ec03351e50f723d18f5",
+      "fingerprint": "65efbb6c:1691"
+    },
+    {
+      "national_id": 3,
+      "key": "3:main-series:availability",
+      "decision": "passed",
+      "reviewed_at": "2026-11-30",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/6507ebabb16549ef7c8b69d192becb7d98e8babf/reviews/2026-11-30.md",
+      "review_blob_sha": "f18d4ed4d1d2be5f8757e428af6210d5cf9a4131",
+      "guide_blob_sha": "d9dac9793c4cdcacefed6ec03351e50f723d18f5",
+      "fingerprint": "553d8d08:7808"
+    },
+    {
+      "national_id": 3,
+      "key": "3:main-series:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-11-30",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/6507ebabb16549ef7c8b69d192becb7d98e8babf/reviews/2026-11-30.md",
+      "review_blob_sha": "f18d4ed4d1d2be5f8757e428af6210d5cf9a4131",
+      "guide_blob_sha": "d9dac9793c4cdcacefed6ec03351e50f723d18f5",
+      "fingerprint": "918bd40a:7715"
+    },
+    {
+      "national_id": 3,
+      "key": "3:pokemon-go:capture",
+      "decision": "passed",
+      "reviewed_at": "2026-11-30",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/6507ebabb16549ef7c8b69d192becb7d98e8babf/reviews/2026-11-30.md",
+      "review_blob_sha": "f18d4ed4d1d2be5f8757e428af6210d5cf9a4131",
+      "guide_blob_sha": "d9dac9793c4cdcacefed6ec03351e50f723d18f5",
+      "fingerprint": "7e3a9227:2273"
+    },
+    {
+      "national_id": 3,
+      "key": "3:pokemon-go:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-11-30",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/6507ebabb16549ef7c8b69d192becb7d98e8babf/reviews/2026-11-30.md",
+      "review_blob_sha": "f18d4ed4d1d2be5f8757e428af6210d5cf9a4131",
+      "guide_blob_sha": "d9dac9793c4cdcacefed6ec03351e50f723d18f5",
+      "fingerprint": "9bf25920:1979"
     }
   ],
   "artworks": [
@@ -3832,6 +3928,1087 @@
           "version": "Legends: Z-A",
           "region": "all",
           "checked_at": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "key": "3:main:profile",
+      "national_id": 3,
+      "game": "main",
+      "topic": "profile",
+      "checked_at": "2026-11-29",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙花 Venusaur",
+        "national_id": 3,
+        "name_zh": "妙蛙花",
+        "name_en": "Venusaur",
+        "name_ja": "フシギバナ",
+        "category": "種子寶可夢",
+        "types": [
+          "grass",
+          "poison"
+        ],
+        "height_m": 2,
+        "weight_kg": 100,
+        "abilities": {
+          "regular": [
+            "Overgrow（茂盛）"
+          ],
+          "hidden": [
+            "Chlorophyll（葉綠素）"
+          ],
+          "mechanics_note": "第1／2代與 Let's Go 沒有一般特性機制，不將現代特性套入。"
+        },
+        "base_stats_from_generation_2": {
+          "hp": 80,
+          "attack": 82,
+          "defense": 83,
+          "special_attack": 100,
+          "special_defense": 100,
+          "speed": 80,
+          "total": 525
+        },
+        "generation_1_stat_note": "第1代的特殊能力為單一 Special 100，非同時兩項現代獨立數值。",
+        "evolution": "妙蛙種子 Lv.16 → 妙蛙草；妙蛙草 Lv.32 → 妙蛙花（實際升級與進化操作依各作）。",
+        "forms": [
+          {
+            "form": "Mega Venusaur",
+            "scope": "支援超級進化的作品，如 X/Y、ORAS、Legends: Z-A；一般型態不會永久變成此型態",
+            "height_m": 2.4,
+            "weight_kg": 155.5,
+            "ability": "Thick Fat（厚脂肪）",
+            "base_stats": {
+              "hp": 80,
+              "attack": 100,
+              "defense": 123,
+              "special_attack": 122,
+              "special_defense": 120,
+              "speed": 80,
+              "total": 625
+            }
+          },
+          {
+            "form": "Gigantamax Venusaur",
+            "scope": "《劍／盾》鎧之孤島的超極巨化；須符合該作極巨化與超極巨個體條件，不是一般野生妙蛙花都具此形態"
+          }
+        ],
+        "data_discrepancy": "GitHub Actions 專管 data/pokemon.json 中 #3 name_zh 目前為 Venusaur，與台灣官方『妙蛙花』不符；本建設分支只記錄，未修改該檔。"
+      },
+      "sources": [
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0003/",
+          "title": "台灣官方 #0003 圖鑑：中文名、屬性、分類、身高體重及型態",
+          "type": "official_pokedex",
+          "version": "current profile",
+          "region": "Taiwan",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur",
+          "title": "Pokémon Database：英日名、隱藏特性、種族值、進化與超級型態",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Venusaur",
+          "title": "Bulbapedia：妙蛙花型態及進化條件",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "key": "3:main-series:availability",
+      "national_id": 3,
+      "game": "main-series",
+      "topic": "availability",
+      "checked_at": "2026-11-29",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙花 Venusaur",
+        "coverage": "固定查核表 G01–G19。逐組記主要可行路線；#002 達 Lv.32 進化、直接野生或團體戰、交換／轉入分開。未逐一實機測試。",
+        "evolution_rule": "在適用主系列作品，妙蛙草通常達 Lv.32 進化；各作需遵照該作進化操作。",
+        "version_groups": [
+          {
+            "group": "G01",
+            "generation": 1,
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)"
+            ],
+            "availability": "evolve_ivysaur",
+            "method": "三選一取得妙蛙種子並進化至妙蛙草，再達 Lv.32 進化妙蛙花；其他初始選擇可透過相容交換取得前階段。",
+            "limits": "無已核實通常野生妙蛙花點。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G02",
+            "generation": 1,
+            "versions": [
+              "Yellow"
+            ],
+            "availability": "evolve_ivysaur",
+            "method": "華藍市在夥伴皮卡丘親密度達 147 以上領取妙蛙種子，升至 Lv.16、Lv.32 逐段進化；相容交換亦可。",
+            "limits": "贈送的是 #001 而非直接 #003。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G03",
+            "generation": 2,
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "availability": "time_capsule_or_trade_or_evolve",
+            "method": "經時光膠囊從第1代交換妙蛙花／前階段，或同代交換；若取得妙蛙草，再升至 Lv.32。",
+            "limits": "本篇無已核實一般野生點；歷史活動與當前硬體可用性分開。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G04",
+            "generation": 3,
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald"
+            ],
+            "availability": "trade_or_evolve",
+            "method": "從相容《火紅／葉綠》交換妙蛙花，或交換妙蛙草後達 Lv.32 進化；跨豐緣版交換須符合七之島紅／藍寶石交付限制。",
+            "limits": "本篇無已核實一般野生點。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G05",
+            "generation": 3,
+            "versions": [
+              "FireRed",
+              "LeafGreen"
+            ],
+            "availability": "evolve_ivysaur",
+            "method": "真新鎮大木博士三選一取得妙蛙種子，進化至妙蛙草再達 Lv.32 進化。",
+            "limits": "非直接野生捕捉妙蛙花。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G06",
+            "generation": 4,
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum"
+            ],
+            "availability": "pal_park_or_trade_or_evolve",
+            "method": "取得全國圖鑑後在 221 號道路帕爾公園從相容 GBA 版移入妙蛙花或妙蛙草；後者達 Lv.32 進化。亦可與相容第4代作品交換。",
+            "limits": "帕爾公園與交換不等於本篇野生點。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G07",
+            "generation": 4,
+            "versions": [
+              "HeartGold",
+              "SoulSilver"
+            ],
+            "availability": "postgame_evolve_or_pal_park",
+            "method": "擊敗赤紅後真新鎮大木博士三選一領妙蛙種子，逐段進化至 Lv.32；亦可帕爾公園／相容交換取得。",
+            "limits": "通關後贈送前階段，並非直接贈送妙蛙花。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G08",
+            "generation": 5,
+            "versions": [
+              "Black",
+              "White"
+            ],
+            "availability": "poke_transfer_or_trade_or_evolve",
+            "method": "通關並取得全國圖鑑後，從第4代相容卡匣經 15 號道路寶可傳送研究所單向移入妙蛙花／妙蛙草；後者達 Lv.32 進化。相容同代交換另計。",
+            "limits": "不將歷史網路活動當現行來源；需相容硬體。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G09",
+            "generation": 5,
+            "versions": [
+              "Black 2",
+              "White 2"
+            ],
+            "availability": "poke_transfer_or_trade_or_evolve",
+            "method": "從第4代經寶可傳送移入妙蛙花／妙蛙草，或同代交換；後者達 Lv.32 進化。",
+            "limits": "本篇無已核實一般野生點。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G10",
+            "generation": 6,
+            "versions": [
+              "X",
+              "Y"
+            ],
+            "availability": "evolve_ivysaur",
+            "method": "布拉塔諾博士贈送妙蛙種子可逐段升至 Lv.32；有對應草系朋友的朋友狩獵區可遇 Lv.30 妙蛙草，再升至 Lv.32。",
+            "limits": "朋友狩獵區有朋友組合與進度條件；不能把 Lv.30 #002 寫成野生 #003。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G11",
+            "generation": 6,
+            "versions": [
+              "Omega Ruby",
+              "Alpha Sapphire"
+            ],
+            "availability": "trade_or_evolve",
+            "method": "從相容《X／Y》交換妙蛙花或妙蛙草；後者達 Lv.32 進化。歷史 Bank 相容轉入另計。",
+            "limits": "本篇無已核實通常野生 #003；歷史活動不列為現況。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G12",
+            "generation": 7,
+            "versions": [
+              "Sun",
+              "Moon"
+            ],
+            "availability": "trade_or_transfer_or_evolve",
+            "method": "從相容《究極之日／究極之月》等交換妙蛙花／妙蛙草，或以歷史 Bank 相容方式轉入；#002 達 Lv.32 可進化。",
+            "limits": "《究極》版島嶼掃描不能誤套本版；Bank 今日服務狀態未查。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G13",
+            "generation": 7,
+            "versions": [
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "availability": "evolve_island_scan_bulbasaur",
+            "method": "週五於美樂美樂島集 100 QR 點數後，用島嶼掃描於 2 號道路遇 Lv.10 妙蛙種子，逐段進化至 Lv.32；相容交換亦可。",
+            "limits": "直接掃描遇到的是 #001，非 #003。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G14",
+            "generation": 7,
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "availability": "evolve_ivysaur",
+            "method": "常青森林取得妙蛙種子，或累積捕捉至少 30 隻後於華藍市領取贈送妙蛙種子，逐段升至 Lv.32；相容交換另計。",
+            "limits": "30 隻門檻只屬贈送路線；本作不用一般特性／培育。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G15",
+            "generation": 8,
+            "versions": [
+              "Sword",
+              "Shield"
+            ],
+            "availability": "isle_of_armor_direct_raid_or_evolve",
+            "method": "《鎧之孤島》Forest of Focus／Training Lowlands 極巨團體戰可直接遇妙蛙花；另於武館第一試煉後二選一領妙蛙種子，再升至 #002、Lv.32 進化。相容交換／HOME 另計。",
+            "limits": "兩個直接團體戰地點須有 DLC；2020／2021 曠野新聞活動屬歷史，勿當常駐。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G16",
+            "generation": 8,
+            "versions": [
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "availability": "postgame_evolve",
+            "method": "取得全國圖鑑後，在地下大洞窟適用空洞取得妙蛙種子，逐段升至 Lv.32；相容交換亦可。",
+            "limits": "本體 #003 無已核實通常野生點。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G17",
+            "generation": 8,
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "availability": "unsupported",
+            "method": "此作不支援妙蛙花，野生、進化與轉入均不適用。",
+            "limits": "不可因 HOME 可儲存而推定此作支援。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G18",
+            "generation": 9,
+            "versions": [
+              "Scarlet",
+              "Violet"
+            ],
+            "availability": "indigo_disk_evolve_or_transfer",
+            "method": "《藍之圓盤》藍莓學園升級生態後取得妙蛙種子，逐段升至 Lv.32；版本 3.0.0 起相容 HOME／交換可得妙蛙花。",
+            "limits": "基本版沒有已核實野生 #003；歷史 7 星太晶活動須另列，不能當當前常駐來源。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          },
+          {
+            "group": "G19",
+            "generation": 9,
+            "versions": [
+              "Legends: Z-A"
+            ],
+            "availability": "base_evolve_or_mega_dimension_direct",
+            "method": "本篇先由支線 22 贈送／野生區域 20 得妙蛙種子，逐段進化至 Lv.32；《超次元爆湧》DLC 於密阿雷超次元 4★ 草、4★ 毒、5★ 草野生區可直接遇妙蛙花。",
+            "limits": "5★ 野生區需特殊掃描；DLC 直接來源與本篇進化分開。",
+            "source_status": "community_database_crosschecked_2026-11-29"
+          }
+        ],
+        "limited_historical": "《劍／盾》曠野地帶新聞及《朱／紫》過往活動團體戰不當 2026-11-29 常駐取得方式。",
+        "verification_required": [
+          "第3代以前與已停止線上服務的實際當下硬體／連線可用性未測。",
+          "未列無可靠證據的生成率與掉落機率。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Venusaur",
+          "title": "Bulbapedia #003 G01–G19 主系列地點與版本矩陣",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur",
+          "title": "Pokémon Database #003 版本地點及 Lv.32 進化",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-sv/venusaur/",
+          "title": "Serebii 朱紫 DLC 與 Legends: Z-A 直遇地點",
+          "type": "community_game_database",
+          "version": "Scarlet/Violet and Legends: Z-A",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-swsh/venusaur/",
+          "title": "Serebii 劍盾鎧之孤島極巨團體戰直遇",
+          "type": "community_game_database",
+          "version": "Sword/Shield Isle of Armor",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/xy/friendsafari.shtml",
+          "title": "朋友狩獵區地點及前階段妙蛙草／妙蛙種子 Lv.30 出現條件",
+          "type": "community_game_guide",
+          "version": "X/Y",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/diamondpearl/palpark.shtml",
+          "title": "帕爾公園 221 號道路與全國圖鑑前置",
+          "type": "community_game_guide",
+          "version": "Diamond/Pearl/Platinum",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/blackwhite/pokeshifter.shtml",
+          "title": "黑白寶可傳送 15 號道路、全國圖鑑與兩台 DS",
+          "type": "community_game_guide",
+          "version": "Black/White",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/ultrasunultramoon/islandscan.shtml",
+          "title": "究極日月週五美樂美樂島島嶼掃描妙蛙種子",
+          "type": "community_game_guide",
+          "version": "Ultra Sun/Ultra Moon",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/fireredleafgreen/compatibility.shtml",
+          "title": "火紅葉綠跨紅藍寶石交換前置",
+          "type": "community_game_guide",
+          "version": "FireRed/LeafGreen → Ruby/Sapphire/Emerald",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/letsgopikachueevee/gift.shtml",
+          "title": "《Let's Go》華藍市妙蛙種子贈送捕捉數門檻",
+          "type": "community_game_guide",
+          "version": "Let's Go Pikachu/Eevee",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/swordshield/gift.shtml",
+          "title": "《劍／盾》鎧之孤島第一試煉後妙蛙種子或傑尼龜二選一",
+          "type": "community_game_guide",
+          "version": "Sword/Shield Isle of Armor",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "key": "3:main-series:moveset",
+      "national_id": 3,
+      "game": "main-series",
+      "topic": "moveset",
+      "checked_at": "2026-11-30",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙花 Venusaur",
+        "scope": "按 #003 固定表 C4／G01–G19；各作合法升級或進化招式組合的原創劇情／一般對戰建議，非官方或永久競技最優。各版本取得方式見 3:main-series:availability。",
+        "version_groups": [
+          {
+            "groups": [
+              "G01",
+              "G02"
+            ],
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)",
+              "Yellow"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 由前階段保留／本體升級表"
+              },
+              {
+                "name": "PoisonPowder",
+                "method": "Lv.22 升級"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.30 升級"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.43 升級"
+              }
+            ],
+            "mode": "story_single",
+            "use": "寄生種子續航、毒粉消耗、飛葉快刀草系輸出；Lv.43 後以生長強化第1代特殊能力。第1代尚無特性、道具、性格／努力值及雙打機制，不套用後世配置。",
+            "unlock": "Lv.32 進化後仍要練至 Lv.43 才由升級取得此完整四招；Lv.30 飛葉快刀可在進化前學到。"
+          },
+          {
+            "groups": [
+              "G03"
+            ],
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.15 升級／前階段保留"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.22 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.41 升級"
+              }
+            ],
+            "mode": "story_single",
+            "use": "寄生與催眠控場、飛葉快刀特殊草系輸出；生長提升特殊攻擊。第2代尚無一般特性與雙打，不能用現代物理／特殊分類推論此版本。",
+            "unlock": "先經相容交換／時光膠囊取得，Lv.41 完成四招。"
+          },
+          {
+            "groups": [
+              "G04",
+              "G05"
+            ],
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald",
+              "FireRed",
+              "LeafGreen"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.15 升級／前階段保留"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.22 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.41 升級"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "第3代草招按屬性屬特殊，生長與飛葉快刀可配合；寄生與催眠供控場。雙打時催眠粉只針對一名目標，需留意友方與對手配置；不冒稱賽事最優。",
+            "unlock": "豐緣版須先跨作交換可用個體；Lv.41 才取得完整四招。"
+          },
+          {
+            "groups": [
+              "G06",
+              "G07"
+            ],
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum",
+              "HeartGold",
+              "SoulSilver"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.13 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.28 升級／前階段保留"
+              },
+              {
+                "name": "Petal Dance",
+                "method": "妙蛙花 Lv.32 升級"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "第四代後物理／特殊按招式分；花瓣舞是特殊草招，生長提高特攻，寄生與催眠提高劇情單打容錯。花瓣舞連續攻擊及後續混亂須考慮；雙打避免把單打控場視為必勝。",
+            "unlock": "G06 要先交換／帕爾公園取得前階段；G07 可通關後領 #001。依流程保留前階段招式並在 Lv.32 進化。"
+          },
+          {
+            "groups": [
+              "G08",
+              "G09"
+            ],
+            "versions": [
+              "Black",
+              "White",
+              "Black 2",
+              "White 2"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.13 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.28 升級／前階段保留"
+              },
+              {
+                "name": "Petal Dance",
+                "method": "妙蛙花 Lv.32 升級"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "以寄生／催眠創造回合，再以生長提高輸出、花瓣舞作特殊草系攻擊；花瓣舞有鎖招及後續混亂代價。第5代起生長在晴天的效果與早代不同，晴天加成不能預設每場存在。",
+            "unlock": "須先跨代轉入或交換；若高等級轉入，依作品合法招式回憶方式確認，不把轉入前招式直接假設可用。"
+          },
+          {
+            "groups": [
+              "G10",
+              "G11"
+            ],
+            "versions": [
+              "X",
+              "Y",
+              "Omega Ruby",
+              "Alpha Sapphire"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.13 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.28 升級／前階段保留"
+              },
+              {
+                "name": "Petal Dance",
+                "method": "妙蛙花 Lv.32 升級"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "劇情向寄生／催眠控場與生長後特殊草系輸出。若持有妙蛙花進化石且該作可超級進化，超級妙蛙花仍可使用相同合法招式；厚脂肪是超級型態特性，不是普通型態特性。",
+            "unlock": "X/Y 可由贈送 #001 或朋友狩獵區 #002 接續；ORAS 須交換／相容轉入。超級進化需道具與該作機制，非取得配招的前提。"
+          },
+          {
+            "groups": [
+              "G12",
+              "G13"
+            ],
+            "versions": [
+              "Sun",
+              "Moon",
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.7 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.13 升級／前階段保留"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.20 升級／前階段保留"
+              },
+              {
+                "name": "Growth",
+                "method": "Lv.28 升級／前階段保留"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "第7代飛葉快刀為物理草招，生長可補強攻擊，寄生／催眠提供控場；此為容易取得的劇情過渡組合，非最大化特攻競技配置。",
+            "unlock": "Sun/Moon 須先交換或相容轉入，Ultra Sun/Ultra Moon 可從島嶼掃描 #001 逐段進化；四招在 Lv.32 前可備齊。"
+          },
+          {
+            "groups": [
+              "G14"
+            ],
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.9 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.14 升級／前階段保留"
+              },
+              {
+                "name": "Razor Leaf",
+                "method": "Lv.31 升級／前階段保留"
+              },
+              {
+                "name": "Petal Dance",
+                "method": "進化為妙蛙花時習得"
+              }
+            ],
+            "mode": "story_single",
+            "use": "寄生／催眠提高劇情容錯，飛葉快刀為前期草攻；進化時可用特殊草招花瓣舞替換飛葉快刀。Let's Go 不使用一般系列特性、攜帶道具或培育規則。",
+            "unlock": "先保留前階段招式，Lv.32 進化時取得花瓣舞；此作不套用第7代《日月》的配招規則。"
+          },
+          {
+            "groups": [
+              "G15",
+              "G16"
+            ],
+            "versions": [
+              "Sword",
+              "Shield",
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.9 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.15 升級／前階段保留"
+              },
+              {
+                "name": "Take Down",
+                "method": "Lv.25 升級／前階段保留"
+              },
+              {
+                "name": "Petal Blizzard",
+                "method": "進化為妙蛙花時習得"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "落英繽紛是物理草系群攻，可配一般屬性猛撞補打點；寄生與催眠偏控場。猛撞有反傷，落英繽紛在雙打會影響場上其他寶可夢，須依隊友調整；只作劇情或一般對戰入門建議。",
+            "unlock": "G15 DLC／團體戰直接捕得高等級個體時，先依該作招式回憶或 TM 補招，不假定必自帶四招；G16 通關後由 #001 進化。G16 沒有《劍盾》的極巨化。"
+          },
+          {
+            "groups": [
+              "G17"
+            ],
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "moves": [],
+            "mode": "not_applicable",
+            "use": "妙蛙花不支援《傳說 阿爾宙斯》，無可在本作使用的配招。",
+            "unlock": "不適用。"
+          },
+          {
+            "groups": [
+              "G18"
+            ],
+            "versions": [
+              "Scarlet",
+              "Violet"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.9 升級／前階段保留"
+              },
+              {
+                "name": "Sleep Powder",
+                "method": "Lv.15 升級／前階段保留"
+              },
+              {
+                "name": "Take Down",
+                "method": "Lv.25 升級／前階段保留"
+              },
+              {
+                "name": "Petal Blizzard",
+                "method": "進化為妙蛙花時習得"
+              }
+            ],
+            "mode": "story_single_or_double",
+            "use": "落英繽紛提供物理草系輸出，寄生／催眠提高對戰容錯；猛撞作一般屬性補打點但有反傷。雙打時落英繽紛會波及場上其他目標，按隊友調整；太晶屬性須以個體實際設定為準。",
+            "unlock": "《藍之圓盤》取得前階段後進化，或相容 HOME／交換取得；高等級轉入者依《朱／紫》可用招式與回憶機制重建，不保證保留舊作招式。"
+          },
+          {
+            "groups": [
+              "G19"
+            ],
+            "versions": [
+              "Legends: Z-A"
+            ],
+            "moves": [
+              {
+                "name": "Leech Seed",
+                "method": "Lv.9 升級"
+              },
+              {
+                "name": "Magical Leaf",
+                "method": "Lv.30 升級"
+              },
+              {
+                "name": "Synthesis",
+                "method": "Lv.35 升級"
+              },
+              {
+                "name": "Sludge Wave",
+                "method": "Lv.42 升級"
+              }
+            ],
+            "mode": "story_real_time",
+            "use": "即時戰鬥中以魔法葉提供草系特殊攻擊、污泥波提供毒系打點，寄生種子與光合作用作續航；需留意招式距離、範圍與施放時機。這是劇情用途推論，不套用回合制 PvP 排名。",
+            "unlock": "Lv.42 後完成所列四招；本作 #003 進化時另可學強力鞭打，但此範例採特攻路線，不要求同時使用。"
+          }
+        ],
+        "general_constraints": "同一組四招代表該組可行的成形範例，不保證捕到或轉入的個體已自帶；招式必須於所列作品透過升級、進化、回憶或相容機制取得。劇情範例不要求特定性格、努力值或道具；若改作賽事用途需按該作規則另行調整。",
+        "mechanics": "第1–2代無特性與性格，第1–3代攻擊分類依屬性；第4代起按招式分類。Let's Go 不用一般特性及攜帶道具；《傳說 Z-A》改即時戰鬥；《傳說 阿爾宙斯》不支援 #003。",
+        "verification_required": [
+          "G01–G19 分組配招仍待獨立審核；未對實機存檔或當期競技環境逐項驗證。",
+          "若採直接捕獲高等級 #003、HOME 轉入或舊作交換，須核對該作可用招式與回憶途徑，不能照抄育成流程。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/1",
+          "title": "Pokémon Database 妙蛙花第 1 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 1",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/2",
+          "title": "Pokémon Database 妙蛙花第 2 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 2",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/3",
+          "title": "Pokémon Database 妙蛙花第 3 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 3",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/4",
+          "title": "Pokémon Database 妙蛙花第 4 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 4",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/5",
+          "title": "Pokémon Database 妙蛙花第 5 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 5",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/6",
+          "title": "Pokémon Database 妙蛙花第 6 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 6",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/7",
+          "title": "Pokémon Database 妙蛙花第 7 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 7",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/8",
+          "title": "Pokémon Database 妙蛙花第 8 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 8",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/venusaur/moves/9",
+          "title": "Pokémon Database 妙蛙花第 9 代招式表",
+          "type": "community_game_database",
+          "version": "Generation 9",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://legends.pokemon.com/en-us/gameplay",
+          "title": "官方《傳說 Z-A》即時戰鬥機制",
+          "type": "official_gameplay",
+          "version": "Legends: Z-A",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Venusaur",
+          "title": "Bulbapedia 妙蛙花作品支援與型態",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "key": "3:pokemon-go:capture",
+      "national_id": 3,
+      "game": "pokemon-go",
+      "topic": "capture",
+      "checked_at": "2026-11-29",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙花 Venusaur",
+        "region": "Taiwan",
+        "current_availability": "截至 2026-11-29，可核實的持續性機制是將已持有且可進化的妙蛙草以 100 顆妙蛙種子糖果進化。台灣當季野外、團體戰、田野調查、蛋池或極巨戰是否直接提供 #003，未有足夠當期官方清單證實，不保證。",
+        "standard_route": "妙蛙種子 25 顆糖果 → 妙蛙草；妙蛙草再用 100 顆同系糖果 → 妙蛙花。若已持有 #002，只需後段 100 顆。",
+        "other_channels_status": {
+          "wild": "社群圖鑑列物種可野外出現，但不是 2026-11-29 台灣當季出現保證。",
+          "eggs": "Serebii 列 #003 不在蛋池；當期蛋池仍以當期官方清單為準。",
+          "raids_and_research": "有歷史來源，當期台灣輪替未知。",
+          "max_battles": "2024 官方公告曾在六星極巨戰直接捕捉超極巨化妙蛙花；今日是否輪替未知。",
+          "mega": "超級進化是已持有妙蛙花的暫時型態，不能把 Mega 團體戰誤寫成永久捕獲 Mega 本體。"
+        },
+        "historical_confirmed": [
+          {
+            "date": "2024-10-26~2024-10-27",
+            "method": "六星極巨對戰",
+            "form": "超極巨化妙蛙花",
+            "status": "ended",
+            "source": "https://pokemongo.com/news/go-bigger-gigantamax"
+          },
+          {
+            "date": "2022-01-22",
+            "method": "限時進化 #002",
+            "outcome": "獲得會瘋狂植物的妙蛙花",
+            "status": "ended",
+            "source": "https://pokemongo.com/news/community-day-classic-bulbasaur-jan22"
+          },
+          {
+            "date": "2026-07-21~2026-07-27",
+            "method": "限時進化草系初始寶可夢",
+            "outcome": "獲得會瘋狂植物的妙蛙花",
+            "status": "ended",
+            "source": "https://pokemongo.com/news/ultraunlock-10th-anniversary-edition"
+          }
+        ],
+        "verification_required": [
+          "2026-11-29 台灣當季直接野生、團體戰、研究、極巨與暗影輪替；不由歷史公告推定現況。",
+          "服裝妙蛙草是否能進化須依個別服裝判斷。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/003.shtml",
+          "title": "Serebii GO #003 進化、歷史取得、蛋池與型態",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "Taiwan current pool unverified",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://www.serebii.net/pokemongo/evolution.shtml",
+          "title": "Serebii GO 妙蛙草至妙蛙花 100 顆糖果",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://pokemongo.com/news/go-bigger-gigantamax",
+          "title": "官方 2024 超極巨化妙蛙花六星極巨戰公告",
+          "type": "official_announcement",
+          "version": "Pokémon GO 2024 event",
+          "region": "global historical",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://pokemongo.com/news/community-day-classic-bulbasaur-jan22",
+          "title": "官方 2022 經典社群日限定進化",
+          "type": "official_announcement",
+          "version": "Pokémon GO 2022 event",
+          "region": "global historical",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://pokemongo.com/news/ultraunlock-10th-anniversary-edition",
+          "title": "官方 2026 十週年限定瘋狂植物",
+          "type": "official_announcement",
+          "version": "Pokémon GO 2026 event",
+          "region": "global historical",
+          "checked_at": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "key": "3:pokemon-go:moveset",
+      "national_id": 3,
+      "game": "pokemon-go",
+      "topic": "moveset",
+      "checked_at": "2026-11-29",
+      "status": "needs_review",
+      "content": {
+        "display_name": "妙蛙花 Venusaur",
+        "scope": "一般 #003；普通、暗影、超級、極巨、超極巨的差異分別說明。招式與用途為 2026-11-29 社群資料庫查核，不宣稱永久競技排名。",
+        "fast_attacks": [
+          "Vine Whip（藤鞭）",
+          "Razor Leaf（飛葉快刀）"
+        ],
+        "charged_attacks": [
+          "Sludge Bomb（污泥炸彈）",
+          "Solar Beam（日光束）",
+          "Petal Blizzard（花瓣舞）",
+          "Sludge（污泥攻擊）"
+        ],
+        "limited_charged_attacks": [
+          "Frenzy Plant（瘋狂植物）：歷史社群日與 2026 十週年限時進化可獲得；目前普通進化不保證取得。"
+        ],
+        "special_forms": "暗影個體另可能帶 Frustration、淨化後可能帶 Return；極巨個體有極巨招式，超極巨個體有 G-Max Vine Lash；不能把這些當普通妙蛙花普遍招式。",
+        "pve": {
+          "recommended": [
+            "Vine Whip",
+            "Frenzy Plant"
+          ],
+          "use": "作草系團體戰／道館攻擊組合；GO Hub 計算器建議，特別以可取得限定招式的個體為前提。沒有瘋狂植物時，藤鞭＋日光束是同屬性可用替代，但不能稱同等強度。",
+          "mega_note": "具足夠超級能量且可超級進化的個體可用超級妙蛙花；與普通妙蛙花及極巨個體分別評估。"
+        },
+        "pvp": {
+          "great_and_ultra": "Vine Whip＋Frenzy Plant＋Sludge Bomb 為社群常見雙蓄力招式方向，利用草／毒打點；第二蓄力招式需解鎖，瘋狂植物須有取得依據。",
+          "master": "本次沒有可核實的當季大師聯盟排名，不宣稱主流。",
+          "qualification": "聯盟 CP 上限、IV 與賽季平衡會影響實用度；社群建議非官方保證。"
+        },
+        "verification_required": [
+          "官方下一季招式平衡及台灣活動取得窗口需追蹤；無當季證據不將瘋狂植物說成普通 TM 常駐可得。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/003.shtml",
+          "title": "Serebii GO #003 普通、限定、暗影與極巨招式池",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/3/moves",
+          "title": "GO Hub #003 團體戰招式組合比較",
+          "type": "community_strategy",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/3/pvp",
+          "title": "GO Hub #003 PvP 招式能量比較",
+          "type": "community_strategy",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://pokemongo.com/news/community-day-classic-bulbasaur-jan22",
+          "title": "官方 2022 瘋狂植物限時進化",
+          "type": "official_announcement",
+          "version": "Pokémon GO 2022 event",
+          "region": "global historical",
+          "checked_at": "2026-11-29"
+        },
+        {
+          "url": "https://pokemongo.com/news/ultraunlock-10th-anniversary-edition",
+          "title": "官方 2026 十週年瘋狂植物限時進化",
+          "type": "official_announcement",
+          "version": "Pokémon GO 2026 event",
+          "region": "global historical",
+          "checked_at": "2026-11-29"
         }
       ]
     }
@@ -13580,6 +14757,23 @@
         "2:main-series:moveset"
       ],
       "note": "僅選 3 篇已通過內容；主系列 C3 修正與 C4 新稿待複核，不隨快照發布。"
+    },
+    {
+      "national_id": 3,
+      "keys": [
+        "3:main:profile",
+        "3:main-series:availability",
+        "3:main-series:moveset",
+        "3:pokemon-go:capture",
+        "3:pokemon-go:moveset"
+      ],
+      "reviewed_guide_blob_sha": "d9dac9793c4cdcacefed6ec03351e50f723d18f5",
+      "unchanged_in_blob_sha": "268b5e9004d509459af7232460087de439537f25",
+      "selected_at": "2026-12-01",
+      "review_blob_sha": "f18d4ed4d1d2be5f8757e428af6210d5cf9a4131",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/6507ebabb16549ef7c8b69d192becb7d98e8babf/reviews/2026-11-30.md",
+      "excluded_keys": [],
+      "note": "五篇逐 key 獨立審核通過；下一編號 #0004 仍待審，不隨本批發布。"
     }
   ]
 }

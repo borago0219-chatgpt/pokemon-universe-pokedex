@@ -72,7 +72,8 @@ jobs:
                   assert page.locator("#total").inner_text() == "1025"
                   assert page.locator(".card-stage").count() == sum(record["id"] not in {p["id"] for p in base_catalog} for record in card_index["catalog_cards"]), "Supplemental cards need a basic-only label"
                   assert "已審指南 5 篇" in page.locator('.poke[data-id="2"] .card-reviewed').inner_text(), "Approved #0002 guides must be counted on its card"
-                  assert page.locator('.poke[data-id="3"] .card-reviewed').count() == 0, "Draft #0003 guides must not receive an approved badge"
+                  assert "已審指南 5 篇" in page.locator('.poke[data-id="3"] .card-reviewed').inner_text(), "Exact reviewed #0003 guides must be counted"
+                  assert page.locator('.poke[data-id="4"] .card-reviewed').count() == 0, "Draft #0004 guides must not receive an approved badge"
                   page.locator("#q").fill("穿山鼠")
                   assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="27"]').count() == 1
                   assert "地面" in page.locator(".poke .tags").inner_text()
@@ -277,6 +278,18 @@ jobs:
                   assert page.locator("#guide-content .approved-guide").count() == 2
                   assert "25 顆" in page.locator("#guide-content").inner_text()
                   page.screenshot(path=str(evidence / f"ivysaur-reviewed-{width}.png"))
+                  page.locator("#close").click()
+                  page.locator('.poke[data-id="3"]').click()
+                  assert "妙蛙花" in page.locator("#detail-title").inner_text()
+                  assert "2 m" in page.locator(".profile-facts").inner_text() and "100 kg" in page.locator(".profile-facts").inner_text()
+                  assert "525" in page.locator(".profile-section").inner_text()
+                  page.locator("#game-select").select_option("main-series")
+                  assert page.locator("#guide-content .approved-guide").count() == 2
+                  assert page.locator("#guide-content .version-entry").count() == 19
+                  page.locator("#game-select").select_option("pokemon-go")
+                  assert page.locator("#guide-content .approved-guide").count() == 2
+                  assert "100 顆" in page.locator("#guide-content").inner_text()
+                  page.screenshot(path=str(evidence / f"venusaur-reviewed-{width}.png"))
                   page.locator("#close").click()
                   page.locator("#q").fill("綠毛蟲")
                   assert page.locator('.poke[data-id="10"] .poke-artwork').count() == 0, "Rescinded #0010 image must be a placeholder"
