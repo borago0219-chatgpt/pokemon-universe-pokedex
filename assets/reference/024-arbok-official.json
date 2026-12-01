@@ -1,0 +1,19 @@
+{
+  "national_id": 24,
+  "name": "阿柏怪",
+  "english_name": "arbok",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/024-arbok-official.png",
+  "format": "PNG",
+  "size_bytes": 181492,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/24.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "e30c8f5afc6d0e6e739cc9f5f14d477ab6f23e40",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-11-29",
+  "generated_by_ai": false
+}

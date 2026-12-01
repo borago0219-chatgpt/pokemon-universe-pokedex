@@ -1,0 +1,19 @@
+{
+  "national_id": 30,
+  "name": "尼多娜",
+  "english_name": "nidorina",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/030-nidorina-official.png",
+  "format": "PNG",
+  "size_bytes": 143213,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/30.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "593a9149c46b4f364b6b6f52efd6ba4ecd7d46d5",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-11-29",
+  "generated_by_ai": false
+}

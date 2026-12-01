@@ -1,0 +1,19 @@
+{
+  "national_id": 29,
+  "name": "尼多蘭",
+  "english_name": "nidoran-f",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/029-nidoran-f-official.png",
+  "format": "PNG",
+  "size_bytes": 178682,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/29.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "752c0333d20ed80c374fbaefbc86494dfa92618d",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-11-29",
+  "generated_by_ai": false
+}
