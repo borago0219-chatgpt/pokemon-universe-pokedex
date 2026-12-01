@@ -81,7 +81,8 @@ jobs:
                   assert page.locator(".basic-card-note").count() == 0, "Primary #0027 now owns its card"
                   assert "穿山鼠" in page.locator("#detail-title").inner_text()
                   assert "PokéAPI 名稱資料" in page.locator(".identity-source").inner_text()
-                  assert page.locator(".approved-guide").count() == 0 and page.locator(".detail-artwork").count() == 0, "Basic cards cannot inherit #001 approved guides or art"
+                  assert page.locator(".approved-guide").count() == 0, "#0027 must not inherit #001 reviewed guides"
+                  assert page.locator(".detail-artwork").count() == 1, "Exact reviewed #0027 image should appear"
                   page.locator("#close").click()
                   page.locator("#q").fill("夢幻")
                   assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="151"]').count() == 1
