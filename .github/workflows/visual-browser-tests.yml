@@ -52,7 +52,7 @@ jobs:
                   page.wait_for_selector(".poke")
                   # The next ten exact downloader files are staged but must stay hidden until review.
                   import json as staged_json
-                  for candidate_id in range(22, 42):
+                  for candidate_id in range(32, 52):
                       prefix = f"{candidate_id:03d}-"
                       metadata_path = next(Path("assets/reference").glob(prefix + "*-official.json"))
                       metadata = staged_json.loads(metadata_path.read_text())
@@ -99,9 +99,13 @@ jobs:
                   import hashlib, struct
                   art_entries = [a for a in card_index["artworks"] if a.get("kind") == "official_reference" and a.get("display_decision") == "approved_reference_context"]
                   official_ids = {a["national_id"] for a in art_entries}
-                  assert official_ids == set(range(2,22)) - {10}, "The failed #0010 image must not be displayed"
-                  for pending_id in range(22,42):
+                  assert official_ids == set(range(2,32)) - {10}, "Only exact reviewed official artwork should be displayed"
+                  for pending_id in range(32,52):
                       assert page.locator(f'.poke[data-id="{pending_id}"] .poke-artwork').count() == 0, "Pending art must not appear on cards"
+                  for approved_id in (22,25,31):
+                      approved_image = page.locator(f'.poke[data-id="{approved_id}"] .poke-artwork')
+                      assert approved_image.count() == 1, f"Reviewed #{approved_id:04d} artwork should appear on its card"
+                      assert page.evaluate("""async src => { const img = new Image(); img.src = src; await img.decode(); return [img.naturalWidth, img.naturalHeight]; }""", approved_image.get_attribute("src")) == [475,475]
                   for art in art_entries:
                       image_bytes = Path(art["asset"]).read_bytes()
                       assert image_bytes[:8] == b"\x89PNG\r\n\x1a\n"
@@ -279,6 +283,7 @@ jobs:
                   assert "25 顆" in page.locator("#guide-content").inner_text()
                   page.screenshot(path=str(evidence / f"ivysaur-reviewed-{width}.png"))
                   page.locator("#close").click()
+                  page.locator("#q").fill("妙蛙花")
                   page.locator('.poke[data-id="3"]').click()
                   assert "妙蛙花" in page.locator("#detail-title").inner_text()
                   assert "2 m" in page.locator(".profile-facts").inner_text() and "100 kg" in page.locator(".profile-facts").inner_text()
