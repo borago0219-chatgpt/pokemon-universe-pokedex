@@ -103,6 +103,7 @@ dialog{padding:0;width:min(760px,94vw);border-radius:22px;scrollbar-color:#5a759
 .favorite-button:hover{border-color:#9cf0d7}.filter-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .favorite-filter{border:1px solid #4c667d;border-radius:999px;background:#1d3049;color:#bdd3e5;padding:7px 12px;font-size:12px;cursor:pointer}
 .favorite-filter[aria-pressed=true]{background:#3a472f;border-color:#aabf83;color:#e2f3bf}
+.picture-filter[aria-pressed=true]{background:#24465a;border-color:#83cce1;color:#e2f7ff}
 .save-status{margin:0 0 12px;min-height:0;color:#b0d6cb;font-size:12px}.save-status:empty{display:none}
 .search-key{color:#9db0c9;border:1px solid #465b77;border-radius:5px;font-size:12px;padding:2px 7px;margin-right:8px;flex:none}
 .dialog-tools{display:flex;align-items:center;gap:14px}.dialog-tools .quiet-button{padding:7px 0;white-space:nowrap}
