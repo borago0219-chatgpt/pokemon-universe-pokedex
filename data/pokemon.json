@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "pokemon": [
     {
       "id": 1,
@@ -397,6 +397,56 @@
         "flying"
       ],
       "updated_at": "2026-11-30"
+    },
+    {
+      "id": 43,
+      "name_zh": "Oddish",
+      "name_en": "Oddish",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": 44,
+      "name_zh": "Gloom",
+      "name_en": "Gloom",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": 45,
+      "name_zh": "Vileplume",
+      "name_en": "Vileplume",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": 46,
+      "name_zh": "Paras",
+      "name_en": "Paras",
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": 47,
+      "name_zh": "Parasect",
+      "name_en": "Parasect",
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "updated_at": "2026-12-01"
     },
     {
       "id": 52,
