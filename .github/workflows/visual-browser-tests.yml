@@ -22,7 +22,7 @@ jobs:
       - name: Install browser test dependencies
         run: |
           python -m pip install 'playwright==1.49.1'
-          python -m playwright install --with-deps chromium
+          python -m playwright install chromium
       - name: Check JavaScript syntax
         run: node --check app.js
       - name: Check quiz logic and controller
