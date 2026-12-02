@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "PokéVerse",
-  "last_research_run": "2026-12-01",
-  "last_successful_write": "2026-12-01",
+  "last_research_run": "2026-12-02",
+  "last_successful_write": "2026-12-02",
   "daily_limits": {
     "max_distinct_national_ids": 1,
     "image_prompts_per_focus": 1,
@@ -348,6 +348,21 @@
       ],
       "scope": "C1-C5,C7 draft; G01-G19; C6 prior image quality only; C8 not verified",
       "note": "No main write, deployment or Visit. Independent content review pending; do not advance #005 today."
+    },
+    {
+      "run_id": "2026-12-02-work-build-carry-004",
+      "date": "2026-12-02",
+      "action": "carry_focus_and_amend_original_keys",
+      "national_id": 4,
+      "branch": "work/builder-main-rescue-20261126",
+      "guide_blob_sha": "7f695c1217fbada6e305cc38303a80e327a47f3a",
+      "changed_guide_keys": [
+        "4:main-series:availability",
+        "4:pokemon-go:capture"
+      ],
+      "review_status": "no_004_independent_report_on_builder_branch_as_of_run",
+      "c8": "not_verified_technical_backlog",
+      "note": "No #005 research, no main write/deployment/Visit; C6 image quality evidence separate from rights/branch availability."
     }
   ],
   "blockers": [
@@ -384,29 +399,29 @@
     }
   ],
   "daily_focus": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "national_id": 4,
     "name_zh": "小火龍",
     "name_en": "Charmander",
     "status": "incomplete",
     "completed": false,
-    "research_status": "draft_5_guides_saved_pending_independent_review",
+    "research_status": "two_existing_keys_amended_pending_independent_review",
     "image_status": "awaiting_image_role_handoff",
     "preview_status": "awaiting_visualization_role",
     "review_status": "004_fixed_scope_v1_prepared_no_content_review",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C1–C5、C7：#004 五個 needs_review 指南已提交，待獨立審核對照固定表逐 key 判定；未預先宣稱通過。",
-      "C6：#004 官方參考圖固定 blob 6b91d79a29d140e3227afb5a9a1a77ba412b362c 品質已有審核紀錄，但該圖與 metadata 目前在 main 的 assets/reference/，此建設分支沒有該目錄；由圖片／審核角色核對跨分支可用性及展示權利。",
-      "C8：#004 網站同版本私人預覽未驗證，交視覺化 AI；技術失敗不單獨阻止已審 C1–C7 的次日接力。",
-      "#004 當日獨立內容審核尚未進行；今天不做 #005。"
+      "C1–C5、C7：#004 五筆指南已保存，其中 4:main-series:availability 與 4:pokemon-go:capture 於 12/2 補證；目前建設分支沒有 #004 的獨立審核報告，仍需逐 key 判定。",
+      "C6：#004 官方參考圖固定 SHA 的品質已有舊審核紀錄；圖與 metadata 位於 main，建設分支未含 assets/reference，跨分支證據與展示權利由圖片／審核角色確認。",
+      "C8：#004 同版本私人網站預覽未驗證；視覺化端技術待辦，不將它冒稱通過或交由建設者操作。",
+      "今日未符合換號條件，不研究 #005；只有下一台灣日曆日核實 #004 C1–C7 及獨立審核後才可考慮依序接力。"
     ],
-    "source_checked_at": "2026-12-01",
-    "selected_reason": "2026-11-30 independent #003 review C1-C7 and candidate image quality passed; #003 C8 remains unverified technical item. New Taiwan calendar day advances exactly +1.",
+    "source_checked_at": "2026-12-02",
+    "selected_reason": "延續 #004：截至本輪，建設分支 reviews/ 尚無 2026-12-01 的 #004 獨立內容審核；C1–C7 不得自行判過。今日只補同編號既有攻略的有證據缺口。",
     "handoff": {
       "construction": {
-        "status": "draft_5_guides_saved_pending_independent_review",
-        "last_updated_at": "2026-12-01",
+        "status": "existing_keys_updated_awaiting_independent_review",
+        "last_updated_at": "2026-12-02",
         "fixed_scope": {
           "path": "reviews/004-fixed-scope-2026-11-30.md",
           "blob_sha": "997ecd2e1582b1fa169b0e6046d95dfd055efd13",
@@ -428,15 +443,15 @@
         "review_gap_keys_pending": [
           "4:main:profile",
           "4:main-series:availability",
+          "4:main-series:moveset",
           "4:pokemon-go:capture",
-          "4:pokemon-go:moveset",
-          "4:main-series:moveset"
+          "4:pokemon-go:moveset"
         ],
-        "notes": "#004 固定範圍 v1：C1–C5/C7 草稿已依 19 組版本與 GO 官方時效性資料寫入。日本 ANA 團體戰限指定機場；12/8 野外活動尚未開始；台灣 12/1 當期直接渠道未核實。C6 固定圖品質已有審核，但 builder 分支無 assets/reference；圖片與展示權利交原角色處理。#003 C8 仍未驗證。",
+        "notes": "建設分支 12/2 未見 #004 獨立審核報告，焦點續留 #004。4:main-series:availability 補 G19 支線22／主線39解鎖；4:pokemon-go:capture 補新賽季田野調查社群回報（強化3次，可能小火龍，台灣遊戲內未核），不冒稱官方逐種確認。其餘三筆未重寫；C6 與 C8 分工不變。",
         "preview_test": "建設者未操作 Visit、正式部署或網站驗收。",
-        "guide_blob_sha": "268b5e9004d509459af7232460087de439537f25"
+        "guide_blob_sha": "7f695c1217fbada6e305cc38303a80e327a47f3a"
       },
-      "next_day_action": "先讀 #004 固定表及當日最新獨立審核，逐 key 修正重大缺口；若 C1–C7 與圖片均過且只有 C8 技術待辦，僅下一台灣日曆日才可接 #005，並須先有 #005 固定表。"
+      "next_day_action": "優先讀 #004 固定表與 12/2 獨立審核；按原 key 修具體重大缺口。只有 C1–C7 與獨立內容審核過且已進入新台灣日期，才可接連續 #005，並須先讀 #005 事前固定表；C8 單獨保留技術待辦。"
     },
     "completion_checks": {
       "profile": "draft_needs_independent_review",
