@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "pokemon": [
     {
       "id": 1,
@@ -449,6 +449,44 @@
       "updated_at": "2026-12-01"
     },
     {
+      "id": 48,
+      "name_zh": "Venonat",
+      "name_en": "Venonat",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": 49,
+      "name_zh": "Venomoth",
+      "name_en": "Venomoth",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": 50,
+      "name_zh": "Diglett",
+      "name_en": "Diglett",
+      "types": [
+        "ground"
+      ],
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": 51,
+      "name_zh": "Dugtrio",
+      "name_en": "Dugtrio",
+      "types": [
+        "ground"
+      ],
+      "updated_at": "2026-12-02"
+    },
+    {
       "id": 52,
       "name_zh": "喵喵",
       "name_en": "Meowth",
@@ -456,6 +494,15 @@
         "normal"
       ],
       "updated_at": "2026-11-23"
+    },
+    {
+      "id": 53,
+      "name_zh": "Persian",
+      "name_en": "Persian",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-02"
     },
     {
       "id": 94,
