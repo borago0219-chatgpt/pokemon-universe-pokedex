@@ -80,6 +80,15 @@ jobs:
                   assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="3"]').count() == 1
                   page.locator("#reset-filters").click()
                   assert page.locator("#pictures-only").get_attribute("aria-pressed") == "false" and page.locator(".poke").count() == 1025
+                  assert "只看已審攻略 · 3" in page.locator("#guides-only").inner_text()
+                  page.locator("#guides-only").click()
+                  assert page.locator("#guides-only").get_attribute("aria-pressed") == "true"
+                  assert {int(x) for x in page.locator(".poke").evaluate_all("(els) => els.map(el => el.dataset.id)")} == {1, 2, 3}
+                  assert page.locator('.poke[data-id="4"]').count() == 0, "Draft #0004 must not appear in reviewed-guide filter"
+                  page.locator("#q").fill("妙蛙草")
+                  assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="2"]').count() == 1
+                  page.locator("#reset-filters").click()
+                  assert page.locator("#guides-only").get_attribute("aria-pressed") == "false" and page.locator(".poke").count() == 1025
                   assert "已審指南 5 篇" in page.locator('.poke[data-id="2"] .card-reviewed').inner_text(), "Approved #0002 guides must be counted on its card"
                   assert "已審指南 5 篇" in page.locator('.poke[data-id="3"] .card-reviewed').inner_text(), "Exact reviewed #0003 guides must be counted"
                   assert page.locator('.poke[data-id="4"] .card-reviewed').count() == 0, "Draft #0004 guides must not receive an approved badge"
