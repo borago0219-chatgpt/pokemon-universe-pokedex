@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -352,8 +352,78 @@
       "file": "assets/reference/051-dugtrio-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/51.png",
       "sha": "80d4d5bb0904c0e5958787c168bbd5960fdfc797"
+    },
+    {
+      "national_id": 52,
+      "name": "喵喵",
+      "file": "assets/reference/052-meowth-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/52.png",
+      "sha": "a5034bc81122fa769b2aea02588eb8ab4fdeed8d"
+    },
+    {
+      "national_id": 53,
+      "name": "貓老大",
+      "file": "assets/reference/053-persian-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/53.png",
+      "sha": "6192c9d8a766cd119ce8308767008cd7280c7318"
+    },
+    {
+      "national_id": 54,
+      "name": "可達鴨",
+      "file": "assets/reference/054-psyduck-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/54.png",
+      "sha": "4609316faeb18bdc0fac0aa2c93994c5716fc41c"
+    },
+    {
+      "national_id": 55,
+      "name": "哥達鴨",
+      "file": "assets/reference/055-golduck-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/55.png",
+      "sha": "b7902ececa96a974d4ea3ccba4f037e72b918fbc"
+    },
+    {
+      "national_id": 56,
+      "name": "猴怪",
+      "file": "assets/reference/056-mankey-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/56.png",
+      "sha": "82d8f0b6748ac80c02f225dc58f6af0f68a0879a"
+    },
+    {
+      "national_id": 57,
+      "name": "火爆猴",
+      "file": "assets/reference/057-primeape-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/57.png",
+      "sha": "b1451740e0eae2b727969cd97b7c943e5c020d89"
+    },
+    {
+      "national_id": 58,
+      "name": "卡蒂狗",
+      "file": "assets/reference/058-growlithe-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/58.png",
+      "sha": "3f2a0b43ceedbc2066028105210852001badf331"
+    },
+    {
+      "national_id": 59,
+      "name": "風速狗",
+      "file": "assets/reference/059-arcanine-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/59.png",
+      "sha": "b35ca181c43ef239bffbf1c8249b1b7357ee2c61"
+    },
+    {
+      "national_id": 60,
+      "name": "蚊香蝌蚪",
+      "file": "assets/reference/060-poliwag-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/60.png",
+      "sha": "94fc4d50c1ab017dac564f3f5f78d8ba98cee8bc"
+    },
+    {
+      "national_id": 61,
+      "name": "蚊香君",
+      "file": "assets/reference/061-poliwhirl-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/61.png",
+      "sha": "b0bb7b4d4eac427380b29a37d8d9d06fdd4156fb"
     }
   ],
-  "next_national_id": 52,
+  "next_national_id": 62,
   "per_run": 10
 }
