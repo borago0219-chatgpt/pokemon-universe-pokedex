@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "guides": [
     {
       "key": "25:pokemon-go:capture",
@@ -4022,7 +4022,7 @@
       "national_id": 4,
       "game": "main-series",
       "topic": "availability",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "status": "needs_review",
       "content": {
         "display_name": "小火龍 Charmander",
@@ -4236,9 +4236,9 @@
               "Mega Dimension DLC"
             ],
             "availability": "side_mission_wild_and_dlc",
-            "method": "本篇可於研究所隨支線任務 22 由 Mable 贈送，亦可於野生區域 20 捕捉；《超次元爆湧》DLC 的異次元密阿雷火屬性 2★／3★／5★ 野生區亦可遇見。",
-            "limits": "5★ 區需特殊掃描；DLC 與本篇區分。",
-            "source_status": "community_databases_checked_2026-12-01"
+            "method": "本篇支線任務 22「A Call from Mable」：主線任務 8 的升級對戰決定後，登錄 30 種寶可夢並到寶可夢中心接來電，再到研究所由 Mable 三選一領小火龍；另於主線任務 39 開放野生區域 20 後可捕捉。《超次元爆湧》DLC 的異次元密阿雷火屬性 2★／3★／5★ 野生區亦可遇見。",
+            "limits": "贈送三選一與野生區域 20 是不同路線；5★ 異次元區需特殊掃描，DLC 與本篇分開。",
+            "source_status": "serebii_crosschecked_2026-12-02"
           }
         ],
         "verification_required": [
@@ -4278,6 +4278,22 @@
           "version": "Scarlet/Violet and Legends Z-A",
           "region": "all",
           "checked_at": "2026-12-01"
+        },
+        {
+          "url": "https://www.serebii.net/legendsz-a/sidemissions/acallfrommable.shtml",
+          "title": "Serebii Z-A 支線 22 研究所贈送及前置條件",
+          "type": "community_game_database",
+          "version": "Legends: Z-A",
+          "region": "all",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "url": "https://www.serebii.net/legendsz-a/wildzones.shtml",
+          "title": "Serebii Z-A 野生區域 20 主線任務 39 解鎖",
+          "type": "community_game_database",
+          "version": "Legends: Z-A",
+          "region": "all",
+          "checked_at": "2026-12-02"
         }
       ]
     },
@@ -4286,12 +4302,12 @@
       "national_id": 4,
       "game": "pokemon-go",
       "topic": "capture",
-      "checked_at": "2026-12-01",
+      "checked_at": "2026-12-02",
       "status": "needs_review",
       "content": {
         "display_name": "小火龍 Charmander",
         "region": "Taiwan",
-        "current_availability": "截至 2026-12-01，台灣野外、蛋、一般團體戰、田野調查、極巨戰當期輪替未找到足夠官方清單證實，標 needs_review；不能以歷史圖鑑推定。已核實正在進行的特殊直接來源限日本參與活動的機場團體戰，非台灣普遍開放。",
+        "current_availability": "截至 2026-12-02，兩份社群當期調查清單皆列「強化寶可夢 3 次」田野調查的獎勵池可能出現小火龍；這是社群回報，非官方逐種清單，也未在台灣實機核對各補給站任務。台灣野外、蛋、一般團體戰與極巨戰當期輪替仍未核實。已核實的特殊直接來源限日本參與 ANA 活動的機場團體戰，非台灣普遍開放。",
         "evolution": "小火龍使用 25 顆小火龍糖果進化火恐龍；火恐龍再用 100 顆同系糖果進化噴火龍。",
         "current_confirmed_region_limited": [
           {
@@ -4326,11 +4342,22 @@
           "wild": "物種曾野外出現；12/1 台灣當期常駐與出現率未核實。",
           "eggs": "曾有活動孵蛋；12/1 台灣蛋池未核實。",
           "raids": "日本 ANA 指定機場有現行特殊團體戰；台灣一般輪替未核實。",
-          "research": "歷史活動研究曾提供；12/1 台灣當期田野調查未核實。",
+          "research": "2026-12-02 社群當期清單列「強化寶可夢 3 次」可能獎勵小火龍；台灣個別補給站與官方逐種清單未核實。歷史活動研究另計。",
           "max_battles": "物種有極巨版本及歷史極巨戰紀錄；12/1 台灣輪替未核實。"
         },
         "verification_required": [
-          "以當季台灣官方輪替或遊戲內清單查核直接野生／蛋／一般團體戰／田野調查／極巨戰，不能將未知當不存在。"
+          "台灣遊戲內核對「強化寶可夢 3 次」田野調查是否仍提供小火龍，並追蹤新賽季任務輪替。",
+          "以當季台灣官方輪替或遊戲內清單查核直接野生／蛋／一般團體戰／極巨戰，不能將未知當不存在。"
+        ],
+        "current_community_reported": [
+          {
+            "method": "田野調查：強化寶可夢 3 次",
+            "possible_reward": "小火龍（與妙蛙種子、傑尼龜等獎勵池之一；非必得）",
+            "as_of": "2026-12-02",
+            "evidence": "PogoHelp 12/2 當期清單，The Silph Road 12/1 新賽季調查串",
+            "region_note": "社群清單未提供台灣每個補給站實機證據，實際任務仍以遊戲內顯示為準",
+            "status": "community_reported_needs_in_game_confirmation"
+          }
         ]
       },
       "sources": [
@@ -4365,6 +4392,30 @@
           "version": "Pokémon GO",
           "region": "all; Taiwan current pool unverified",
           "checked_at": "2026-12-01"
+        },
+        {
+          "url": "https://pogohelp.app/en/research",
+          "title": "PogoHelp 12/2 當期田野調查「強化寶可夢 3 次」可能獎勵小火龍",
+          "type": "community_live_research_list",
+          "version": "Daydream Destinations 2026-12-02",
+          "region": "global community; Taiwan in-game unverified",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "url": "https://www.reddit.com/r/TheSilphRoad/comments/1y9kyat/daydream_destinations_field_research_megathread/",
+          "title": "The Silph Road 12/1 新賽季田野調查回報串",
+          "type": "community_crowdsourced_report",
+          "version": "Daydream Destinations 2026-12-01",
+          "region": "global community; Taiwan in-game unverified",
+          "checked_at": "2026-12-02"
+        },
+        {
+          "url": "https://pokemongo.com/en/seasons/daydream-destinations",
+          "title": "官方新賽季期間；未逐種列田野調查獎勵",
+          "type": "official_season_period",
+          "version": "2026-12-01 to 2027-03-01",
+          "region": "local time",
+          "checked_at": "2026-12-02"
         }
       ]
     },
