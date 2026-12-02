@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "entries": [
     {
       "national_id": 1,
@@ -1557,6 +1557,246 @@
       "blob_sha": "80d4d5bb0904c0e5958787c168bbd5960fdfc797",
       "metadata_blob_sha": "e79a11277fd66a1ed79a001756680c8cbcbdbe74",
       "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/51.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 52,
+      "kind": "official_reference",
+      "asset": "assets/reference/052-meowth-official.png",
+      "blob_sha": "a5034bc81122fa769b2aea02588eb8ab4fdeed8d",
+      "metadata_blob_sha": "23f6a1bfd580d46e7cc97fc27f650b47ef0dd0f3",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/52.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 53,
+      "kind": "official_reference",
+      "asset": "assets/reference/053-persian-official.png",
+      "blob_sha": "6192c9d8a766cd119ce8308767008cd7280c7318",
+      "metadata_blob_sha": "29b5f2dcd062fd5abe23871bb7c25ff62b53d197",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/53.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 54,
+      "kind": "official_reference",
+      "asset": "assets/reference/054-psyduck-official.png",
+      "blob_sha": "4609316faeb18bdc0fac0aa2c93994c5716fc41c",
+      "metadata_blob_sha": "f89ee53825e2f0c81e69f5321eb90793ad7bb86e",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/54.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 55,
+      "kind": "official_reference",
+      "asset": "assets/reference/055-golduck-official.png",
+      "blob_sha": "b7902ececa96a974d4ea3ccba4f037e72b918fbc",
+      "metadata_blob_sha": "fb21715d2f59d8072c784a363d711770ace69ad1",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/55.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 56,
+      "kind": "official_reference",
+      "asset": "assets/reference/056-mankey-official.png",
+      "blob_sha": "82d8f0b6748ac80c02f225dc58f6af0f68a0879a",
+      "metadata_blob_sha": "e1d191bdf7e037147bd7efa14d6bd6962dd09903",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/56.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 57,
+      "kind": "official_reference",
+      "asset": "assets/reference/057-primeape-official.png",
+      "blob_sha": "b1451740e0eae2b727969cd97b7c943e5c020d89",
+      "metadata_blob_sha": "3438452926d895e3b439a2529fa596ef9d2a3750",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/57.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 58,
+      "kind": "official_reference",
+      "asset": "assets/reference/058-growlithe-official.png",
+      "blob_sha": "3f2a0b43ceedbc2066028105210852001badf331",
+      "metadata_blob_sha": "c0590de36f9c51331001ae5c50eaf318d07ebb87",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/58.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 59,
+      "kind": "official_reference",
+      "asset": "assets/reference/059-arcanine-official.png",
+      "blob_sha": "b35ca181c43ef239bffbf1c8249b1b7357ee2c61",
+      "metadata_blob_sha": "01116f6473a4426ec59813444bf2ef219c2753cd",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/59.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 60,
+      "kind": "official_reference",
+      "asset": "assets/reference/060-poliwag-official.png",
+      "blob_sha": "94fc4d50c1ab017dac564f3f5f78d8ba98cee8bc",
+      "metadata_blob_sha": "f7467f41957c1b9857321f27be7a7d15cc667b53",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/60.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "pending_quality_review",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "pending",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "專案管理者同意從 #0002 起接入官方圖；本固定 SHA 品質尚待獨立審核。"
+      },
+      "browser_acceptance": {
+        "status": "pending",
+        "note": "Original binary and metadata staged; never displayed until exact-SHA quality decision and browser acceptance"
+      }
+    },
+    {
+      "national_id": 61,
+      "kind": "official_reference",
+      "asset": "assets/reference/061-poliwhirl-official.png",
+      "blob_sha": "b0bb7b4d4eac427380b29a37d8d9d06fdd4156fb",
+      "metadata_blob_sha": "7953b85730570d91f6a5233e176642dc7951d081",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/61.png",
       "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
       "width": 475,
       "height": 475,
