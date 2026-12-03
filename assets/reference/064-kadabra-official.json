@@ -1,0 +1,19 @@
+{
+  "national_id": 64,
+  "name": "勇基拉",
+  "english_name": "kadabra",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/064-kadabra-official.png",
+  "format": "PNG",
+  "size_bytes": 166555,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/64.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "2b7b5e89a2b92a04673a89ac5db0bdc55e2931fb",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-03",
+  "generated_by_ai": false
+}

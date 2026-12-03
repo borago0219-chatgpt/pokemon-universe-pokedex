@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -422,8 +422,78 @@
       "file": "assets/reference/061-poliwhirl-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/61.png",
       "sha": "b0bb7b4d4eac427380b29a37d8d9d06fdd4156fb"
+    },
+    {
+      "national_id": 62,
+      "name": "蚊香泳士",
+      "file": "assets/reference/062-poliwrath-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/62.png",
+      "sha": "4b695f3cee6af4ae10c313197e9f734b828142f7"
+    },
+    {
+      "national_id": 63,
+      "name": "凱西",
+      "file": "assets/reference/063-abra-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/63.png",
+      "sha": "928924ad93998c2e4e1c11478a4451cd52331486"
+    },
+    {
+      "national_id": 64,
+      "name": "勇基拉",
+      "file": "assets/reference/064-kadabra-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/64.png",
+      "sha": "2b7b5e89a2b92a04673a89ac5db0bdc55e2931fb"
+    },
+    {
+      "national_id": 65,
+      "name": "胡地",
+      "file": "assets/reference/065-alakazam-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/65.png",
+      "sha": "24dcf8386a962e76a5fbd1a0ac3969a718db35a9"
+    },
+    {
+      "national_id": 66,
+      "name": "腕力",
+      "file": "assets/reference/066-machop-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/66.png",
+      "sha": "ce89c88d58520b5e2f75a225c688583bb3aefe49"
+    },
+    {
+      "national_id": 67,
+      "name": "豪力",
+      "file": "assets/reference/067-machoke-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/67.png",
+      "sha": "4b495de1d3843115fa476ae43c1701fd789a37c4"
+    },
+    {
+      "national_id": 68,
+      "name": "怪力",
+      "file": "assets/reference/068-machamp-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/68.png",
+      "sha": "4adb2ce1fcbfdc50a3892de9693cd0a247484985"
+    },
+    {
+      "national_id": 69,
+      "name": "喇叭芽",
+      "file": "assets/reference/069-bellsprout-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/69.png",
+      "sha": "4d2834190605d0010541a058e6ff51ea0200efe5"
+    },
+    {
+      "national_id": 70,
+      "name": "口呆花",
+      "file": "assets/reference/070-weepinbell-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/70.png",
+      "sha": "86606fee8d9e2a2b2da95604c4c95ae65aff94d5"
+    },
+    {
+      "national_id": 71,
+      "name": "大食花",
+      "file": "assets/reference/071-victreebel-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/71.png",
+      "sha": "acc4b65ebcd7c7dee9e3b8de8afaaf93d670b59c"
     }
   ],
-  "next_national_id": 62,
+  "next_national_id": 72,
   "per_run": 10
 }
