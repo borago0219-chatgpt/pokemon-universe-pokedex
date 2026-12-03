@@ -52,7 +52,7 @@ jobs:
                   page.wait_for_selector(".poke")
                   # Exact downloader files are staged but must stay hidden until review.
                   import json as staged_json
-                  for candidate_id in range(32, 62):
+                  for candidate_id in range(32, 72):
                       prefix = f"{candidate_id:03d}-"
                       metadata_path = next(Path("assets/reference").glob(prefix + "*-official.json"))
                       metadata = staged_json.loads(metadata_path.read_text())
@@ -119,7 +119,7 @@ jobs:
                   art_entries = [a for a in card_index["artworks"] if a.get("kind") == "official_reference" and a.get("display_decision") == "approved_reference_context"]
                   official_ids = {a["national_id"] for a in art_entries}
                   assert official_ids == set(range(2,32)) - {10}, "Only exact reviewed official artwork should be displayed"
-                  for pending_id in range(32,62):
+                  for pending_id in range(32,72):
                       assert page.locator(f'.poke[data-id="{pending_id}"] .poke-artwork').count() == 0, "Pending art must not appear on cards"
                   for approved_id in (22,25,31):
                       approved_image = page.locator(f'.poke[data-id="{approved_id}"] .poke-artwork')
