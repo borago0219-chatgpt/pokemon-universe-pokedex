@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-03",
   "pokemon": [
     {
       "id": 1,
@@ -503,6 +503,51 @@
         "normal"
       ],
       "updated_at": "2026-12-02"
+    },
+    {
+      "id": 54,
+      "name_zh": "Psyduck",
+      "name_en": "Psyduck",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": 55,
+      "name_zh": "Golduck",
+      "name_en": "Golduck",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": 56,
+      "name_zh": "Mankey",
+      "name_en": "Mankey",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": 57,
+      "name_zh": "Primeape",
+      "name_en": "Primeape",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": 58,
+      "name_zh": "Growlithe",
+      "name_en": "Growlithe",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-03"
     },
     {
       "id": 94,
