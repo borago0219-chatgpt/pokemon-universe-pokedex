@@ -5020,9 +5020,9 @@
               "Yellow"
             ],
             "availability": "evolve_or_trade",
-            "method": "取得 24 號道路一次性贈送的小火龍，升至 Lv.16 進化；亦可相容交換。",
+            "method": "跨過華藍市北方的金球橋後，在 24 號道路向訓練家領一次性贈送的小火龍，再升至 Lv.16 進化；亦可相容交換。",
             "limits": "贈送的是小火龍，不是火恐龍。",
-            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_url": "https://www.serebii.net/yellow/gift.shtml",
             "source_status": "checked_2026-12-04"
           },
           {
@@ -5280,6 +5280,14 @@
           "version": "multiple",
           "region": "all",
           "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://www.serebii.net/yellow/gift.shtml",
+          "title": "Serebii 皮卡丘版贈送小火龍位置與前置",
+          "type": "community_game_database",
+          "version": "Yellow",
+          "region": "all",
+          "checked_at": "2026-12-04"
         }
       ],
       "checked_at": "2026-12-04"
@@ -5300,7 +5308,7 @@
             ],
             "games": "紅／綠／藍、皮卡丘版",
             "moves": [
-              "Ember（Lv.9）",
+              "Ember（Lv.9，從小火龍前階保留）",
               "Slash（Lv.33）",
               "Flamethrower（Lv.42）",
               "Dig（TM28）"
@@ -5317,7 +5325,7 @@
             ],
             "games": "金／銀／水晶",
             "moves": [
-              "Smokescreen（Lv.13）",
+              "Smokescreen（Lv.13，從小火龍前階保留）",
               "Scary Face（Lv.27）",
               "Flamethrower（Lv.34）",
               "Slash（Lv.41）"
@@ -5334,7 +5342,7 @@
             ],
             "games": "紅寶石／藍寶石／綠寶石",
             "moves": [
-              "Smokescreen（Lv.13）",
+              "Smokescreen（Lv.13，從小火龍前階保留）",
               "Scary Face（Lv.27）",
               "Flamethrower（Lv.34）",
               "Slash（Lv.41）"
@@ -5440,7 +5448,7 @@
             ],
             "games": "Let's Go 皮卡丘／伊布",
             "moves": [
-              "Smokescreen（Lv.9）",
+              "Smokescreen（Lv.9，從小火龍前階保留）",
               "Fire Spin（Lv.33）",
               "Flamethrower（Lv.46）",
               "Dig（TM10）"
