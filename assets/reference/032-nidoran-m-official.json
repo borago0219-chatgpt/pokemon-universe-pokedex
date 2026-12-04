@@ -1,0 +1,19 @@
+{
+  "national_id": 32,
+  "name": "尼多朗",
+  "english_name": "nidoran-m",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/032-nidoran-m-official.png",
+  "format": "PNG",
+  "size_bytes": 167589,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/32.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "fb7ecf77703d9d2d67e6d7c486fe126679b8d230",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-11-30",
+  "generated_by_ai": false
+}
