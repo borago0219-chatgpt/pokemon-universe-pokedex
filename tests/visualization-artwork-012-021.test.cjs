@@ -32,8 +32,8 @@ test('reviewed reference entries display only the exact approved versions',()=>{
  assert.equal(index.artworks.some(a=>a.national_id===10),false);
 });
 
-test('twenty pending reference PNGs are intact, matched and hidden while quality is pending',()=>{
- for(let id=32;id<=51;id++){
+test('forty pending reference PNGs are intact, matched and hidden while quality is pending',()=>{
+ for(let id=42;id<=81;id++){
   const prefix=String(id).padStart(3,'0')+'-',names=fs.readdirSync(dir).filter(x=>x.startsWith(prefix)&&x.endsWith('-official.json'));
   assert.equal(names.length,1);
   const meta=JSON.parse(fs.readFileSync(path.join(dir,names[0]))),bytes=fs.readFileSync(path.join(root,meta.file));

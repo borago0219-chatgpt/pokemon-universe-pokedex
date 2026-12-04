@@ -50,9 +50,9 @@ jobs:
                   page.on("request", lambda request: requests.append(request.url))
                   page.goto(f"http://127.0.0.1:{server.server_port}/", wait_until="networkidle")
                   page.wait_for_selector(".poke")
-                  # Exact downloader files are staged but must stay hidden until review.
+                  # Staged downloader files must decode, while only reviewed images appear.
                   import json as staged_json
-                  for candidate_id in range(32, 72):
+                  for candidate_id in range(32, 82):
                       prefix = f"{candidate_id:03d}-"
                       metadata_path = next(Path("assets/reference").glob(prefix + "*-official.json"))
                       metadata = staged_json.loads(metadata_path.read_text())
@@ -71,27 +71,28 @@ jobs:
                   assert len(ids) == len(set(ids)), "No duplicate cards"
                   assert page.locator("#total").inner_text() == "1025"
                   assert page.locator(".card-stage").count() == sum(record["id"] not in {p["id"] for p in base_catalog} for record in card_index["catalog_cards"]), "Supplemental cards need a basic-only label"
-                  assert "只看有圖 · 30" in page.locator("#pictures-only").inner_text()
+                  assert "只看有圖 · 40" in page.locator("#pictures-only").inner_text()
                   page.locator("#pictures-only").click()
                   assert page.locator("#pictures-only").get_attribute("aria-pressed") == "true"
-                  assert page.locator(".poke").count() == 30 and page.locator('.poke[data-id="25"]').count() == 1
-                  assert page.locator('.poke[data-id="10"]').count() == 0 and page.locator('.poke[data-id="32"]').count() == 0
+                  assert page.locator(".poke").count() == 40 and page.locator('.poke[data-id="32"]').count() == 1
+                  assert page.locator('.poke[data-id="10"]').count() == 0 and page.locator('.poke[data-id="42"]').count() == 0
                   page.locator("#q").fill("妙蛙花")
                   assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="3"]').count() == 1
                   page.locator("#reset-filters").click()
                   assert page.locator("#pictures-only").get_attribute("aria-pressed") == "false" and page.locator(".poke").count() == 1025
-                  assert "只看已審攻略 · 3" in page.locator("#guides-only").inner_text()
+                  assert "只看已審攻略 · 4" in page.locator("#guides-only").inner_text()
                   page.locator("#guides-only").click()
                   assert page.locator("#guides-only").get_attribute("aria-pressed") == "true"
-                  assert {int(x) for x in page.locator(".poke").evaluate_all("(els) => els.map(el => el.dataset.id)")} == {1, 2, 3}
-                  assert page.locator('.poke[data-id="4"]').count() == 0, "Draft #0004 must not appear in reviewed-guide filter"
+                  assert {int(x) for x in page.locator(".poke").evaluate_all("(els) => els.map(el => el.dataset.id)")} == {1, 2, 3, 4}
+                  assert page.locator('.poke[data-id="5"]').count() == 0, "Draft #0005 must not appear in reviewed-guide filter"
                   page.locator("#q").fill("妙蛙草")
                   assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="2"]').count() == 1
                   page.locator("#reset-filters").click()
                   assert page.locator("#guides-only").get_attribute("aria-pressed") == "false" and page.locator(".poke").count() == 1025
                   assert "已審指南 5 篇" in page.locator('.poke[data-id="2"] .card-reviewed').inner_text(), "Approved #0002 guides must be counted on its card"
                   assert "已審指南 5 篇" in page.locator('.poke[data-id="3"] .card-reviewed').inner_text(), "Exact reviewed #0003 guides must be counted"
-                  assert page.locator('.poke[data-id="4"] .card-reviewed').count() == 0, "Draft #0004 guides must not receive an approved badge"
+                  assert "已審指南 5 篇" in page.locator('.poke[data-id="4"] .card-reviewed').inner_text(), "Exact reviewed #0004 guides must be counted"
+                  assert page.locator('.poke[data-id="5"] .card-reviewed').count() == 0, "Draft #0005 guides must not receive an approved badge"
                   page.locator("#q").fill("穿山鼠")
                   assert page.locator(".poke").count() == 1 and page.locator('.poke[data-id="27"]').count() == 1
                   assert "地面" in page.locator(".poke .tags").inner_text()
@@ -118,10 +119,10 @@ jobs:
                   import hashlib, struct
                   art_entries = [a for a in card_index["artworks"] if a.get("kind") == "official_reference" and a.get("display_decision") == "approved_reference_context"]
                   official_ids = {a["national_id"] for a in art_entries}
-                  assert official_ids == set(range(2,32)) - {10}, "Only exact reviewed official artwork should be displayed"
-                  for pending_id in range(32,72):
+                  assert official_ids == set(range(2,42)) - {10}, "Only exact reviewed official artwork should be displayed"
+                  for pending_id in range(42,82):
                       assert page.locator(f'.poke[data-id="{pending_id}"] .poke-artwork').count() == 0, "Pending art must not appear on cards"
-                  for approved_id in (22,25,31):
+                  for approved_id in (22,25,31,32,41):
                       approved_image = page.locator(f'.poke[data-id="{approved_id}"] .poke-artwork')
                       assert approved_image.count() == 1, f"Reviewed #{approved_id:04d} artwork should appear on its card"
                       assert page.evaluate("""async src => { const img = new Image(); img.src = src; await img.decode(); return [img.naturalWidth, img.naturalHeight]; }""", approved_image.get_attribute("src")) == [475,475]
@@ -315,6 +316,25 @@ jobs:
                   assert "100 顆" in page.locator("#guide-content").inner_text()
                   page.screenshot(path=str(evidence / f"venusaur-reviewed-{width}.png"))
                   page.locator("#close").click()
+                  page.locator("#q").fill("小火龍")
+                  page.locator('.poke[data-id="4"]').click()
+                  assert "小火龍" in page.locator("#detail-title").inner_text()
+                  assert "0.6 m" in page.locator(".profile-facts").inner_text() and "8.5 kg" in page.locator(".profile-facts").inner_text()
+                  assert "309" in page.locator(".profile-section").inner_text()
+                  assert page.locator("#detailbody .detail-artwork").evaluate("img => img.complete && img.naturalWidth===475")
+                  page.locator("#game-select").select_option("main-series")
+                  assert page.locator("#guide-content .approved-guide").count() == 2
+                  assert page.locator("#guide-content .version-entry").count() == 19
+                  assert "2026-12-03" in page.locator("#guide-content").inner_text() or "2026-12-02" in page.locator("#guide-content").inner_text()
+                  page.locator("#game-select").select_option("pokemon-go")
+                  assert page.locator("#guide-content .approved-guide").count() == 2
+                  assert "PvP" in page.locator("#guide-content").inner_text()
+                  page.screenshot(path=str(evidence / f"charmander-reviewed-{width}.png"))
+                  page.locator("#close").click()
+                  page.locator("#q").fill("火恐龍")
+                  page.locator('.poke[data-id="5"]').click()
+                  assert page.locator("#guide-content .approved-guide").count() == 0, "Unreviewed #0005 guides must remain hidden"
+                  page.locator("#close").click()
                   page.locator("#q").fill("綠毛蟲")
                   assert page.locator('.poke[data-id="10"] .poke-artwork').count() == 0, "Rescinded #0010 image must be a placeholder"
                   page.locator("#q").fill("")
@@ -340,7 +360,7 @@ jobs:
                       page.wait_for_function("(id) => { const im=document.querySelector('.poke[data-id=\"'+id+'\"] .poke-artwork'); return im && im.complete && im.naturalWidth>0 && im.naturalHeight>0; }", arg=art_id)
                       assert picture.evaluate("(im) => [im.naturalWidth,im.naturalHeight]") == [art["width"],art["height"]]
                       assert f"/assets/reference/{art_id:03d}-" in picture.get_attribute("src")
-                  for art_id in (12, 21):
+                  for art_id in (12, 21, 32, 41):
                       page.locator("#q").fill(str(art_id).zfill(4))
                       page.locator("#pokedex").scroll_into_view_if_needed()
                       page.locator(f'.poke[data-id="{art_id}"]').click()
