@@ -70,12 +70,11 @@ test('combined catalog still has 1025 IDs and official localization resolves raw
 test('legacy #001 profile still draws 318 total and 0.7m',()=>{
  const {api}=harness(),html=api.renderProfile({id:1});assert.ok(html.includes('合計 318'));assert.ok(html.includes('0.7 m'));
 });
-test('all five exact reviewed #003 snapshots display without granting #004 draft status',()=>{
+test('all five exact reviewed #003 snapshots display',()=>{
  const {api,node}=harness();
  const keys=index.guide_snapshots.filter(g=>g.national_id===3).map(g=>g.key).sort();
  assert.deepEqual(keys,['3:main-series:availability','3:main-series:moveset','3:main:profile','3:pokemon-go:capture','3:pokemon-go:moveset']);
  for(const g of api.guides().filter(g=>g.national_id===3))assert.equal(Boolean(api.approvedReview(g)),true);
- assert.equal(index.guide_snapshots.filter(g=>g.national_id===4).length,0);
  const profile=api.renderProfile({id:3});
  for(const value of ['2 m','100 kg','合計 525','フシギバナ','種子寶可夢','Lv.32'])assert.ok(profile.includes(value),value);
  api.details(api.records().find(p=>p.id===3));
@@ -87,6 +86,25 @@ test('all five exact reviewed #003 snapshots display without granting #004 draft
  const go=node('#guide-content').innerHTML;
  assert.equal((go.match(/class="guide-card approved-guide"/g)||[]).length,2);
  assert.ok(go.includes('100 顆')&&go.includes('瘋狂植物')&&go.includes('內容審核：過'));
+});
+test('all five exact reviewed #004 snapshots display while #005 remains a draft',()=>{
+ const {api,node}=harness();
+ const guides=api.guides().filter(g=>g.national_id===4);
+ assert.equal(guides.length,5);
+ for(const g of guides)assert.equal(Boolean(api.approvedReview(g)),true);
+ assert.equal(index.guide_snapshots.filter(g=>g.national_id===5).length,0);
+ const profile=api.renderProfile({id:4});
+ for(const value of ['0.6 m','8.5 kg','合計 309','第1代'])assert.ok(profile.includes(value),value);
+ api.details(api.records().find(p=>p.id===4));
+ node('#game-select').handlers.change({target:{value:'main-series'}});
+ const main=node('#guide-content').innerHTML;
+ assert.equal((main.match(/class="guide-card approved-guide"/g)||[]).length,2);
+ assert.equal((main.match(/class="version-entry"/g)||[]).length,19);
+ assert.ok(main.includes('內容審核：過')&&main.includes('資料來源'));
+ node('#game-select').handlers.change({target:{value:'pokemon-go'}});
+ assert.equal((node('#guide-content').innerHTML.match(/class="guide-card approved-guide"/g)||[]).length,2);
+ api.details(api.records().find(p=>p.id===5));
+ assert.equal((node('#guide-content').innerHTML.match(/class="guide-card approved-guide"/g)||[]).length,0);
 });
 test('a changed #003 reviewed snapshot loses its approval and verified profile',()=>{
  const changed=JSON.parse(JSON.stringify(index));
