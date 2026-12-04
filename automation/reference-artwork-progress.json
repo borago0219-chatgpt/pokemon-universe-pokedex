@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -492,8 +492,78 @@
       "file": "assets/reference/071-victreebel-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/71.png",
       "sha": "acc4b65ebcd7c7dee9e3b8de8afaaf93d670b59c"
+    },
+    {
+      "national_id": 72,
+      "name": "瑪瑙水母",
+      "file": "assets/reference/072-tentacool-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/72.png",
+      "sha": "cb4a923dc76b6b1bd09fe6f62f1080bc97939a01"
+    },
+    {
+      "national_id": 73,
+      "name": "毒刺水母",
+      "file": "assets/reference/073-tentacruel-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/73.png",
+      "sha": "df4d060e2aef1e469b14191ea79f0c549d871934"
+    },
+    {
+      "national_id": 74,
+      "name": "小拳石",
+      "file": "assets/reference/074-geodude-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/74.png",
+      "sha": "eb2b09b1ea161f1bf8b7d263700671b6f2f580e0"
+    },
+    {
+      "national_id": 75,
+      "name": "隆隆石",
+      "file": "assets/reference/075-graveler-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/75.png",
+      "sha": "2cca0d38e2cd5e1047d1adc1ee426c0bacbcd9c0"
+    },
+    {
+      "national_id": 76,
+      "name": "隆隆岩",
+      "file": "assets/reference/076-golem-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/76.png",
+      "sha": "cb2d769a96cb49ce9b57958bcca208ac1028c15a"
+    },
+    {
+      "national_id": 77,
+      "name": "小火馬",
+      "file": "assets/reference/077-ponyta-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/77.png",
+      "sha": "b409750b0477f7b7768034c478f9bb7f4fea94ec"
+    },
+    {
+      "national_id": 78,
+      "name": "烈焰馬",
+      "file": "assets/reference/078-rapidash-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/78.png",
+      "sha": "6d4afc64d4c9edd3e67b7bc20692c7611273cd4d"
+    },
+    {
+      "national_id": 79,
+      "name": "呆呆獸",
+      "file": "assets/reference/079-slowpoke-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/79.png",
+      "sha": "6c11b1ea42dbab455aa88047f80fb0cf5abc652c"
+    },
+    {
+      "national_id": 80,
+      "name": "呆殼獸",
+      "file": "assets/reference/080-slowbro-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/80.png",
+      "sha": "ece52b79596d02eb575bccca2340c5903b7cb5ff"
+    },
+    {
+      "national_id": 81,
+      "name": "小磁怪",
+      "file": "assets/reference/081-magnemite-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/81.png",
+      "sha": "d7df60f856eddb34cc13aff7e800467cae690d32"
     }
   ],
-  "next_national_id": 72,
+  "next_national_id": 82,
   "per_run": 10
 }
