@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "pokemon": [
     {
       "id": 1,
@@ -548,6 +548,52 @@
         "fire"
       ],
       "updated_at": "2026-12-03"
+    },
+    {
+      "id": 59,
+      "name_zh": "Arcanine",
+      "name_en": "Arcanine",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": 60,
+      "name_zh": "Poliwag",
+      "name_en": "Poliwag",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": 61,
+      "name_zh": "Poliwhirl",
+      "name_en": "Poliwhirl",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": 62,
+      "name_zh": "Poliwrath",
+      "name_en": "Poliwrath",
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": 63,
+      "name_zh": "Abra",
+      "name_en": "Abra",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-04"
     },
     {
       "id": 94,
