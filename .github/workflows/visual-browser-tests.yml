@@ -226,7 +226,12 @@ jobs:
                   assert size["width"] == 1024 and size["height"] == 1024, f"Unexpected image size: {size}"
                   page.locator(".poke").first.click()
                   assert page.locator("#detail").is_visible(), "Details should open"
-                  page.locator("#detail").evaluate("(el) => el.scrollTop = 200")
+                  page.locator("#detail-guide").click()
+                  page.wait_for_function("document.querySelector('#detail').scrollTop > 200")
+                  page.wait_for_timeout(450)
+                  guide_box = page.locator("#game-select").bounding_box()
+                  dialog_box = page.locator("#detail").bounding_box()
+                  assert guide_box and dialog_box and dialog_box["y"] < guide_box["y"] < dialog_box["y"] + dialog_box["height"], "Guide picker should be in the visible dialog"
                   page.locator("#detail-top").click()
                   page.wait_for_function("document.querySelector('#detail').scrollTop < 2")
 

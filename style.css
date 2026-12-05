@@ -68,6 +68,7 @@ dialog{padding:0;width:min(760px,94vw);border-radius:22px;scrollbar-color:#5a759
 #detailbody>h2 small{display:inline-block;margin-left:4px}
 .detail-artwork{border:1px solid #83908738;box-shadow:0 12px 35px #0003}
 .profile-section,.guide-section{background:linear-gradient(135deg,#1a2b46,#16233b);border-color:#3b526c}
+.guide-section{scroll-margin-top:76px}
 .section-title{flex-wrap:wrap}.review-pill{white-space:nowrap}
 .version-picker{display:flex;align-items:center;gap:12px;margin:4px 0 14px}
 .version-picker label{font-size:12px;color:#b0c6da;flex:none}
@@ -107,7 +108,7 @@ dialog{padding:0;width:min(760px,94vw);border-radius:22px;scrollbar-color:#5a759
 .guide-filter[aria-pressed=true]{background:#26483f;border-color:#8bda95;color:#e7ffe9}
 .save-status{margin:0 0 12px;min-height:0;color:#b0d6cb;font-size:12px}.save-status:empty{display:none}
 .search-key{color:#9db0c9;border:1px solid #465b77;border-radius:5px;font-size:12px;padding:2px 7px;margin-right:8px;flex:none}
-.dialog-tools{display:flex;align-items:center;gap:14px}.dialog-tools .quiet-button{padding:7px 0;white-space:nowrap}
+.dialog-tools{display:flex;align-items:center;gap:10px}.dialog-tools .quiet-button{padding:7px 2px;min-height:44px;white-space:nowrap}
 @media(max-width:680px){
  .favorite-button{top:19px;right:19px;width:34px;height:34px;font-size:21px}
  .results-toolbar{align-items:flex-start;flex-direction:column;gap:8px}.filter-actions{width:100%;justify-content:space-between;gap:8px}
