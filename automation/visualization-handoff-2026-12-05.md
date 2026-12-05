@@ -14,7 +14,7 @@
 ## 網站程式與實測
 
 - 核心內容因 #0005 待審而無新增可發布項目後，完成手機詳情便利功能：`index.html` 新增「↓ 攻略」捷徑，`app.js` 跳到版本與攻略區並尊重減少動態效果設定，`style.css` 調整捲動定位及觸控高度。程式碼只改這三檔，未改 `data/pokemon.json` 或待審內容。
-- 安全分支提交 [`ab21cae0d9b00cbcdfb608db43a78997dc2996f6`](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/commit/ab21cae0d9b00cbcdfb608db43a78997dc2996f6) 用既有免費 GitHub Actions Chromium 工作流程測試。 [run 47526039111](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/actions/runs/47526039111) 已完成 **success**：桌面 1440×900、手機 390×844 的搜尋、篩選、詳情、版本、圖片與新捷徑測試，以及 JavaScript／原有邏輯檢查通過。測試分支原有待審圖並未因新捷徑而啟用。
+- 安全分支提交 [`ab21cae0d9b00cbcdfb608db43a78997dc2996f6`](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/commit/ab21cae0d9b00cbcdfb608db43a78997dc2996f6) 用既有免費 GitHub Actions Chromium 工作流程測試。 [run 47526039111](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/actions/runs/47526039111) 已完成 **success**：桌面 1440×900、手機 390×844 的搜尋、篩選、詳情、版本、圖片與新捷徑測試，以及 JavaScript／原有邏輯檢查通過。測試分支原有待審圖並未因新捷徑而啟用。 另在同版 UI 上補裝測試機的 Noto CJK 字型，既有 Chromium [run 47526720811](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/actions/runs/47526720811) 再次 success；讀回 390×844 截圖可見「↓ 攻略」「↑ 頂部」中文字、位置與長篇指南版面正常。這是 CI 畫面，不是登入後正式網站畫面。
 - 僅 UI 三檔發布到 main：[`50058685333e519629042f52f3685365e951514a`](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/commit/50058685333e519629042f52f3685365e951514a)。遠端讀回 HEAD 與三檔 blob 一致；這證明程式提交，不等於建置或正式畫面已看到。
 - Cloudflare dashboard 在本 Work 瀏覽器要求登入，本輪**無法核實此提交的 Workers Builds 狀態**。正式網址實際開啟後轉到 Cloudflare Access 登入頁，表示未登入時不能看到網站；本輪未登入，也未繞過驗證，因此 **正式內容畫面及新捷徑在正式網址未由本輪實測**。既有設定是否仍只允許專案管理者，需有權限者核對；不把登入頁當完整身分範圍證據。
 
