@@ -308,6 +308,10 @@ $('#reset-filters').addEventListener('click',()=>{$('#q').value='';$('#type').va
 $('#favorites-only').addEventListener('click',()=>{favoritesOnly=!favoritesOnly;render();});
 $('#pictures-only').addEventListener('click',()=>{picturesOnly=!picturesOnly;render();});
 $('#guides-only').addEventListener('click',()=>{guidesOnly=!guidesOnly;render();});
+$('#detail-guide').addEventListener('click',()=>{
+ const guide=$('#detailbody .guide-section');
+ if(guide)guide.scrollIntoView({block:'start',behavior:typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+});
 $('#detail-top').addEventListener('click',()=>$('#detail').scrollTo({top:0,behavior:typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
 document.addEventListener('keydown',e=>{
  if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!e.altKey&&!e.isComposing&&!$('#detail').open&&!e.target?.closest?.('input,textarea,select,[contenteditable="true"]')){
