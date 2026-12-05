@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "guides": [
     {
       "key": "25:pokemon-go:capture",
@@ -5166,11 +5166,11 @@
               "Let's Go, Pikachu!",
               "Let's Go, Eevee!"
             ],
-            "availability": "evolve_or_trade",
-            "method": "在 3／4 號道路、岩山隧道等已核實地點取得小火龍，或累計捕捉 50 隻後領 24 號道路贈送小火龍，升至 Lv.16；相容交換亦可。",
-            "limits": "未把小火龍野生地點冒稱火恐龍直接野生；#005 直接野生狀態尚待另核。",
-            "source_url": "https://pokemondb.net/pokedex/charmander/locations",
-            "source_status": "checked_2026-12-04"
+            "availability": "evolve_or_go_park_transfer_or_trade",
+            "method": "在 3／4 號道路、岩山隧道等地取得小火龍，或累計捕捉 50 隻後領 24 號道路贈送小火龍，再升至 Lv.16。另可將 Pokémon GO 已持有的關都火恐龍直接送至淺紅市 GO Park，於園內重新捕捉；相容交換亦可。",
+            "limits": "社群地點表未列火恐龍本地直接野生；GO Park 須先推進至淺紅市並連結 GO 與 Switch，傳送單向且不能先經 GO→HOME 再轉入 Let's Go。手機及 Switch 當期實際連線未實測。",
+            "source_url": "https://pokemonletsgo.pokemon.com/en-us/pokemon-go/",
+            "source_status": "official_and_community_checked_2026-12-05"
           },
           {
             "group": "G15",
@@ -5235,7 +5235,7 @@
           }
         ],
         "verification_required": [
-          "G14 火恐龍直接野生點未完成交叉核對；已核實的小火龍進化路線可用，勿將前階野生當本體野生。",
+          "G14 社群地點表列本地無直接野生火恐龍；另有官方確認的 GO Park 轉入重捕路線。GO／Switch 即時連線未實機測試。",
           "歷史硬體連線、Bank／HOME 即時服務狀態未實機測試，不保證今日仍可用。"
         ]
       },
@@ -5288,9 +5288,33 @@
           "version": "Yellow",
           "region": "all",
           "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemonletsgo.pokemon.com/en-us/pokemon-go/",
+          "title": "Let's Go 官方 GO Park 轉入、淺紅市及重捕規則",
+          "type": "official_game_guide",
+          "version": "Let's Go Pikachu/Eevee",
+          "region": "all",
+          "checked_at": "2026-12-05"
+        },
+        {
+          "url": "https://support.pokemon.com/hc/en-us/articles/360049800792-Can-Pok%C3%A9mon-transferred-from-Pok%C3%A9mon-GO-to-Pok%C3%A9mon-HOME-be-brought-into-Pok%C3%A9mon-Let-s-Go-Pikachu-or-Pok%C3%A9mon-Let-s-Go-Eevee",
+          "title": "Pokémon Support GO→HOME 個體不能再轉入 Let's Go",
+          "type": "official_support",
+          "version": "Let's Go/Home",
+          "region": "all",
+          "checked_at": "2026-12-05"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-sm/location/005.shtml",
+          "title": "Serebii Let's Go #005 無本地野生地點",
+          "type": "community_game_database",
+          "version": "Let's Go Pikachu/Eevee",
+          "region": "all",
+          "checked_at": "2026-12-05"
         }
       ],
-      "checked_at": "2026-12-04"
+      "checked_at": "2026-12-05"
     },
     {
       "key": "5:main-series:moveset",
@@ -5706,16 +5730,16 @@
         "display_name": "火恐龍 Charmeleon",
         "scope": "一般 #005 火恐龍；暗影／淨化另列。不可把噴火龍限定招式直接放入火恐龍招式池。",
         "fast_attacks": [
-          "Ember（火花）",
-          "Scratch（抓）",
-          "Fire Fang（火之牙）"
+          "Ember（火花；一般招式）",
+          "Fire Fang（火之牙；一般招式）",
+          "Scratch（抓；2017-02-16 從一般招式池移除，屬舊招式，通常需菁英一般招式學習器）"
         ],
         "charged_attacks": [
           "Fire Punch（火焰拳）",
           "Flame Burst（烈焰濺射）",
           "Flamethrower（噴射火焰）"
         ],
-        "variant_moves_note": "暗影個體可有 Frustration（遷怒），淨化個體可有 Return（報恩）；報恩並非普通火恐龍的通用蓄力招式。一般火恐龍專屬限定招式未由本次資料核實，標待確認。GO Hub 與 Serebii 對 Scratch 列法有差異，需以遊戲內招式池或更新的第二社群表再核。",
+        "variant_moves_note": "Scratch（抓）是 #005 的舊一般招式：Bulbapedia 記錄 2017-02-16 移出一般池，GO Hub 也標為 Legacy；不能以一般招式學習器保證取得。暗影個體可有 Frustration（遷怒），淨化個體可有 Return（報恩）；報恩不是普通火恐龍通用蓄力招式。其他 #005 專屬限定招式未核實。",
         "pve": {
           "recommended": [
             "Fire Fang",
@@ -5731,7 +5755,7 @@
         },
         "other_use": "主要作為進化成噴火龍的過渡階段；服裝個體及暗影／淨化限制另計。",
         "verification_required": [
-          "以台灣遊戲內或更新資料交叉查核 Scratch 是否仍在普通 #005 招式池。",
+          "若要取得 Scratch，核對當期遊戲內菁英一般招式學習器選單；歷史個體可能保留舊招式，不保證一般招式學習器可教。",
           "GO 招式平衡與對戰盃賽依版本更新，建議日期為 2026-12-04。"
         ]
       },
@@ -5760,9 +5784,25 @@
           "version": "Pokémon GO",
           "region": "all",
           "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Charmeleon_(GO)",
+          "title": "Bulbapedia GO #005 Scratch 移除日期與 Elite Fast TM 條件",
+          "type": "community_moves_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-05"
+        },
+        {
+          "url": "https://db.pokemongohub.net/move/220",
+          "title": "GO Hub Scratch 招式表 #005 標 Legacy",
+          "type": "community_moves_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-05"
         }
       ],
-      "checked_at": "2026-12-04"
+      "checked_at": "2026-12-05"
     }
   ]
 }
