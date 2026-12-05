@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -562,8 +562,78 @@
       "file": "assets/reference/081-magnemite-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/81.png",
       "sha": "d7df60f856eddb34cc13aff7e800467cae690d32"
+    },
+    {
+      "national_id": 82,
+      "name": "三合一磁怪",
+      "file": "assets/reference/082-magneton-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/82.png",
+      "sha": "2be21151c7dd4be43e421b4d08079b70db4d642c"
+    },
+    {
+      "national_id": 83,
+      "name": "大蔥鴨",
+      "file": "assets/reference/083-farfetchd-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/83.png",
+      "sha": "5b5401131ef9a0e14a99720088143c7503a8cf42"
+    },
+    {
+      "national_id": 84,
+      "name": "嘟嘟",
+      "file": "assets/reference/084-doduo-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/84.png",
+      "sha": "bc59ae7f05f5d91d5fbe97ac4a2c74bb75f4a2e3"
+    },
+    {
+      "national_id": 85,
+      "name": "嘟嘟利",
+      "file": "assets/reference/085-dodrio-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/85.png",
+      "sha": "01e979af5b4f6c319ffef769e8e1aff065b21c8a"
+    },
+    {
+      "national_id": 86,
+      "name": "小海獅",
+      "file": "assets/reference/086-seel-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/86.png",
+      "sha": "f95fa6fc5312fb210cc19a45cf6e25d73304fa61"
+    },
+    {
+      "national_id": 87,
+      "name": "白海獅",
+      "file": "assets/reference/087-dewgong-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/87.png",
+      "sha": "fde985f4d157c2e4da3c400d842b5074cfa6beb0"
+    },
+    {
+      "national_id": 88,
+      "name": "臭泥",
+      "file": "assets/reference/088-grimer-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/88.png",
+      "sha": "5d7bba092700ed6d43277cd53c58bfc633ba368b"
+    },
+    {
+      "national_id": 89,
+      "name": "臭臭泥",
+      "file": "assets/reference/089-muk-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/89.png",
+      "sha": "55a2ea46beac4fe134a53b491abe0c0fa7cc4823"
+    },
+    {
+      "national_id": 90,
+      "name": "大舌貝",
+      "file": "assets/reference/090-shellder-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/90.png",
+      "sha": "8e654e0c47dded4d795adbb341f979420dcea84a"
+    },
+    {
+      "national_id": 91,
+      "name": "刺甲貝",
+      "file": "assets/reference/091-cloyster-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/91.png",
+      "sha": "cdec88c061e4eedb43efa30ff0a4628337051dcc"
     }
   ],
-  "next_national_id": 82,
+  "next_national_id": 92,
   "per_run": 10
 }
