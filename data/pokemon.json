@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "pokemon": [
     {
       "id": 1,
@@ -594,6 +594,51 @@
         "psychic"
       ],
       "updated_at": "2026-12-04"
+    },
+    {
+      "id": 64,
+      "name_zh": "Kadabra",
+      "name_en": "Kadabra",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": 65,
+      "name_zh": "Alakazam",
+      "name_en": "Alakazam",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": 66,
+      "name_zh": "Machop",
+      "name_en": "Machop",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": 67,
+      "name_zh": "Machoke",
+      "name_en": "Machoke",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": 68,
+      "name_zh": "Machamp",
+      "name_en": "Machamp",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-05"
     },
     {
       "id": 94,
