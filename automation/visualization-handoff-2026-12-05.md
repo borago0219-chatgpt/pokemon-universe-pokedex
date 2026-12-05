@@ -4,7 +4,7 @@
 
 - 建設者分支 `work/builder-main-rescue-20261126` HEAD `3249f407d6ad6b1bcba5f8b644b475b941b26e35` 的 `daily_focus` 是 **#0005 火恐龍**，狀態未完成。其五個 key 為 `5:main:profile`、`5:main-series:availability`、`5:main-series:moveset`、`5:pokemon-go:capture`、`5:pokemon-go:moveset`。最新 `data/guides.json` blob `b8d690f16641956ffaef283528de9c6e964946ef`；其中取得途徑與 GO 招式兩 key 於 12/05 修正。五筆仍標 `needs_review`。
 - 本輪遍查 main、建設分支和現有 `reviews/`，未見針對上述固定 blob 的 #0005 獨立逐 key 通過報告。因此 **今日新接入的已審 #0005 攻略為 0 筆**；沒有把待審資料寫成已審或推到正式展示索引。main 既有 `catalog_labels` 有 #0005 的官方繁體名稱「火恐龍」，主資料只有火屬性及英文名稱；身高、體重、特性、種族值、進化與版本／GO 攻略尚無可發布的 #0005 審核資料。
-- main 已保有前一輪已審通過的 #0004 小火龍五篇指南及來源、查核／審核日期，以及官方參考圖 #0032–#0041；本輪沒有重複發布。#0005 已存官方參考圖 `assets/reference/005-charmeleon-official.png`，來源、SHA 和品質決定依既有 metadata／審核紀錄；今日未更動。
+- main 已保有前一輪已審通過的 #0004 小火龍五篇指南及來源、查核／審核日期，以及官方參考圖 #0032–#0041；本輪沒有重複發布。#0005 卡片既有官方參考圖 `assets/reference/005-charmeleon-official.png`（Git blob `8bf51519ca0e694ccd4e57a4e897784378103485`，metadata blob `5f22fdd405a244317827486bc6ef1c4215225ec3`），display-index 為 `approved_reference_context`，附來源／版權及個案有條件使用評估，並非權利人個別授權。今日 Noto CJK Chromium 手機截圖可見 #0005 圖片、中文名「火恐龍」與火屬性；這是測試分支畫面，正式登入後畫面未核對。
 
 ## 圖片與權利狀態
 
