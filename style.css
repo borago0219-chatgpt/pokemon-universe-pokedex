@@ -139,6 +139,9 @@ dialog{padding:0;width:min(760px,94vw);border-radius:22px;scrollbar-color:#5a759
 
 .card-stage{display:block;margin-top:10px;color:#91a9c2;font-size:11px;line-height:1.6;font-weight:500}
 .card-reviewed{display:inline-flex;align-items:center;margin-top:9px;padding:4px 9px;border:1px solid #5d9d84;border-radius:999px;background:#1c483d;color:#d5f7e8;font-size:11px;line-height:1.5;font-weight:700}
+.card-art-hold{display:inline-flex;align-items:center;margin-top:9px;padding:4px 9px;border:1px solid #ac8744;border-radius:999px;background:#483820;color:#ffe6b4;font-size:11px;line-height:1.5;font-weight:700}
+.artwork-hold{border:1px solid #ac8744;color:#ffe6b4;overflow-wrap:anywhere}
+.artwork-hold a{color:#ffeba8;text-decoration:underline;text-underline-offset:3px}
 
 /* Name-to-complete-type quiz: no question-specific type colors before submission. */
 .quiz-section{max-width:1400px;margin:auto;padding:56px 7vw 12px;scroll-margin-top:92px}
