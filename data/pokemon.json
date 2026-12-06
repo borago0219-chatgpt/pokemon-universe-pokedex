@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "pokemon": [
     {
       "id": 1,
@@ -639,6 +639,56 @@
         "fighting"
       ],
       "updated_at": "2026-12-05"
+    },
+    {
+      "id": 69,
+      "name_zh": "Bellsprout",
+      "name_en": "Bellsprout",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
+    },
+    {
+      "id": 70,
+      "name_zh": "Weepinbell",
+      "name_en": "Weepinbell",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
+    },
+    {
+      "id": 71,
+      "name_zh": "Victreebel",
+      "name_en": "Victreebel",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
+    },
+    {
+      "id": 72,
+      "name_zh": "Tentacool",
+      "name_en": "Tentacool",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
+    },
+    {
+      "id": 73,
+      "name_zh": "Tentacruel",
+      "name_en": "Tentacruel",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
     },
     {
       "id": 94,
