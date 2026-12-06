@@ -1,0 +1,19 @@
+{
+  "national_id": 93,
+  "name": "鬼斯通",
+  "english_name": "haunter",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/093-haunter-official.png",
+  "format": "PNG",
+  "size_bytes": 105214,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/93.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "b42c56542042c4557af8d5ad49ed284647e39ee8",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-06",
+  "generated_by_ai": false
+}

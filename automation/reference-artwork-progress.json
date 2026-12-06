@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -632,8 +632,78 @@
       "file": "assets/reference/091-cloyster-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/91.png",
       "sha": "cdec88c061e4eedb43efa30ff0a4628337051dcc"
+    },
+    {
+      "national_id": 92,
+      "name": "鬼斯",
+      "file": "assets/reference/092-gastly-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/92.png",
+      "sha": "4f94a649a01a404aadbe3a708b79b6c21f017954"
+    },
+    {
+      "national_id": 93,
+      "name": "鬼斯通",
+      "file": "assets/reference/093-haunter-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/93.png",
+      "sha": "b42c56542042c4557af8d5ad49ed284647e39ee8"
+    },
+    {
+      "national_id": 94,
+      "name": "耿鬼",
+      "file": "assets/reference/094-gengar-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/94.png",
+      "sha": "91ed467ffb7544ecea1e621547236f7ce9f9da9b"
+    },
+    {
+      "national_id": 95,
+      "name": "大岩蛇",
+      "file": "assets/reference/095-onix-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/95.png",
+      "sha": "f6d6b9a2e9bec460af7d725a6db236b8382298fb"
+    },
+    {
+      "national_id": 96,
+      "name": "催眠貘",
+      "file": "assets/reference/096-drowzee-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/96.png",
+      "sha": "7c43969e3b6ed0612b3d2c26546d67c526f5b8b5"
+    },
+    {
+      "national_id": 97,
+      "name": "引夢貘人",
+      "file": "assets/reference/097-hypno-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/97.png",
+      "sha": "44bbfa3b5a6a73a96e1bb684b1c58915da4d8479"
+    },
+    {
+      "national_id": 98,
+      "name": "大鉗蟹",
+      "file": "assets/reference/098-krabby-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/98.png",
+      "sha": "113f028823aad2df5b2fac10daf26516aa4960e3"
+    },
+    {
+      "national_id": 99,
+      "name": "巨鉗蟹",
+      "file": "assets/reference/099-kingler-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/99.png",
+      "sha": "29ac4395d32da37b2ebc1eb0dadafe023b43c31e"
+    },
+    {
+      "national_id": 100,
+      "name": "霹靂電球",
+      "file": "assets/reference/100-voltorb-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/100.png",
+      "sha": "6c16bf1ec27aaea226338449a0bb80122a8f471c"
+    },
+    {
+      "national_id": 101,
+      "name": "頑皮雷彈",
+      "file": "assets/reference/101-electrode-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/101.png",
+      "sha": "6ee73d8232064ca465eef4dc3a17c44325ef88d8"
     }
   ],
-  "next_national_id": 92,
+  "next_national_id": 102,
   "per_run": 10
 }
