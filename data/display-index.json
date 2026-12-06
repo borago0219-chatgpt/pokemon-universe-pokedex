@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-06",
   "entries": [
     {
       "national_id": 1,
@@ -181,6 +181,51 @@
           "special_defense": 50,
           "speed": 65,
           "total": 309
+        }
+      ]
+    },
+    {
+      "national_id": 5,
+      "guide_key": "5:main:profile",
+      "guide_checked_at": "2026-12-04",
+      "display_status": "selected_fields_verified",
+      "fields": [
+        "height_m",
+        "weight_kg",
+        "abilities",
+        "base_stats_from_generation_2"
+      ],
+      "evolution_ids": [
+        4,
+        5,
+        6
+      ],
+      "verified_at": "2026-12-05",
+      "source_urls": [
+        "https://tw.portal-pokemon.com/pokedex/0005/",
+        "https://pokemondb.net/pokedex/charmeleon"
+      ],
+      "note": "2026-12-05 獨立審核五篇通過；僅固定 key/fingerprint 的已審內容進入展示索引。",
+      "verified_values": [
+        1.1,
+        19,
+        {
+          "regular": [
+            "Blaze（猛火）"
+          ],
+          "hidden": [
+            "Solar Power（太陽之力）"
+          ],
+          "mechanics_note": "第1／2代及 Let's Go 不適用現代一般特性；第1代只有單一 Special 65。"
+        },
+        {
+          "hp": 58,
+          "attack": 64,
+          "defense": 58,
+          "special_attack": 80,
+          "special_defense": 65,
+          "speed": 80,
+          "total": 405
         }
       ]
     }
@@ -519,6 +564,56 @@
       "review_blob_sha": "bf544220560367a7f8217d10bc5293ec14934738",
       "guide_blob_sha": "7f695c1217fbada6e305cc38303a80e327a47f3a",
       "fingerprint": "48ee6881:7893"
+    },
+    {
+      "national_id": 5,
+      "key": "5:main:profile",
+      "decision": "passed",
+      "reviewed_at": "2026-12-05",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+      "review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756",
+      "guide_blob_sha": "b8d690f16641956ffaef283528de9c6e964946ef",
+      "fingerprint": "e0c00202:1081"
+    },
+    {
+      "national_id": 5,
+      "key": "5:main-series:availability",
+      "decision": "passed",
+      "reviewed_at": "2026-12-05",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+      "review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756",
+      "guide_blob_sha": "b8d690f16641956ffaef283528de9c6e964946ef",
+      "fingerprint": "4ac4a6ec:7933"
+    },
+    {
+      "national_id": 5,
+      "key": "5:main-series:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-12-05",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+      "review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756",
+      "guide_blob_sha": "b8d690f16641956ffaef283528de9c6e964946ef",
+      "fingerprint": "d7d9302a:6950"
+    },
+    {
+      "national_id": 5,
+      "key": "5:pokemon-go:capture",
+      "decision": "passed",
+      "reviewed_at": "2026-12-05",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+      "review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756",
+      "guide_blob_sha": "b8d690f16641956ffaef283528de9c6e964946ef",
+      "fingerprint": "fe6a206e:2118"
+    },
+    {
+      "national_id": 5,
+      "key": "5:pokemon-go:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-12-05",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+      "review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756",
+      "guide_blob_sha": "b8d690f16641956ffaef283528de9c6e964946ef",
+      "fingerprint": "44a222b7:2040"
     }
   ],
   "artworks": [
@@ -6089,6 +6184,879 @@
           "checked_at": "2026-12-01"
         }
       ]
+    },
+    {
+      "key": "5:main:profile",
+      "national_id": 5,
+      "game": "main",
+      "topic": "profile",
+      "content": {
+        "display_name": "火恐龍 Charmeleon",
+        "national_id": 5,
+        "name_zh": "火恐龍",
+        "name_en": "Charmeleon",
+        "name_ja": "リザード",
+        "category": "火焰寶可夢",
+        "types": [
+          "fire"
+        ],
+        "height_m": 1.1,
+        "weight_kg": 19,
+        "abilities": {
+          "regular": [
+            "Blaze（猛火）"
+          ],
+          "hidden": [
+            "Solar Power（太陽之力）"
+          ],
+          "mechanics_note": "第1／2代及 Let's Go 不適用現代一般特性；第1代只有單一 Special 65。"
+        },
+        "base_stats_from_generation_2": {
+          "hp": 58,
+          "attack": 64,
+          "defense": 58,
+          "special_attack": 80,
+          "special_defense": 65,
+          "speed": 80,
+          "total": 405
+        },
+        "generation_1_stat_note": "第1代以單一 Special 65 計算，不能把現代特攻 80／特防 65 一起套入。",
+        "evolution": "小火龍 Lv.16 → 火恐龍；火恐龍 Lv.36 → 噴火龍。",
+        "forms_note": "火恐龍本體無 Mega 或超極巨型態；支援作品可一般極巨化，Mega／超極巨能力屬進化後噴火龍。GO 特殊服裝、暗影／淨化個體另以特定條件註明。"
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0005/",
+          "title": "台灣官方圖鑑 #0005",
+          "type": "official_pokedex",
+          "version": "current",
+          "region": "Taiwan",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon",
+          "title": "Pokémon Database #005 基本能力、進化與歷代數值",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "checked_at": "2026-12-04"
+    },
+    {
+      "key": "5:main-series:availability",
+      "national_id": 5,
+      "game": "main-series",
+      "topic": "availability",
+      "content": {
+        "display_name": "火恐龍 Charmeleon",
+        "coverage": "固定查核表 G01–G19；逐組區分直接捕捉、前階進化、交換／轉入、DLC與不支援。未知精確生成率不杜撰。",
+        "version_groups": [
+          {
+            "group": "G01",
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)"
+            ],
+            "availability": "evolve_or_trade",
+            "method": "從初始小火龍升至 Lv.16 進化火恐龍；未選小火龍時以相容交換取得。",
+            "limits": "沒有核實火恐龍在本版可直接野生捕捉。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G02",
+            "versions": [
+              "Yellow"
+            ],
+            "availability": "evolve_or_trade",
+            "method": "跨過華藍市北方的金球橋後，在 24 號道路向訓練家領一次性贈送的小火龍，再升至 Lv.16 進化；亦可相容交換。",
+            "limits": "贈送的是小火龍，不是火恐龍。",
+            "source_url": "https://www.serebii.net/yellow/gift.shtml",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G03",
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "availability": "time_capsule_or_evolve",
+            "method": "透過時光膠囊與第1代交換火恐龍或小火龍；同代交換、繁殖取得小火龍後升至 Lv.16。",
+            "limits": "無已核實本地直接火恐龍野生點；舊硬體連線當前可用性未核。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G04",
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald"
+            ],
+            "availability": "trade_or_evolve",
+            "method": "由相容第3代遊戲（如火紅／葉綠）交換火恐龍，或交換小火龍後升至 Lv.16；持有進化鏈個體時亦可繁殖。",
+            "limits": "沒有核實豐緣版直接野生火恐龍。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G05",
+            "versions": [
+              "FireRed",
+              "LeafGreen"
+            ],
+            "availability": "evolve_or_trade",
+            "method": "真新鎮選小火龍初始夥伴後升至 Lv.16；未選時可相容交換。",
+            "limits": "小火龍初始來源不能寫成直接捕捉火恐龍。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G06",
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum"
+            ],
+            "availability": "pal_park_or_trade_or_evolve",
+            "method": "取得全國圖鑑後，經 221 號道路帕爾公園自相容 GBA 作品單向移入火恐龍／小火龍；亦可第4代交換、繁殖小火龍並升至 Lv.16。",
+            "limits": "帕爾公園接收不是神奧原生野生。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G07",
+            "versions": [
+              "HeartGold",
+              "SoulSilver"
+            ],
+            "availability": "postgame_evolve_or_trade",
+            "method": "擊敗赤紅後從大木博士取得三選一小火龍，再升至 Lv.16；也可第4代交換或帕爾公園移入。",
+            "limits": "關都初始贈送是通關後；沒有核實直接野生火恐龍。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G08",
+            "versions": [
+              "Black",
+              "White"
+            ],
+            "availability": "poke_transfer_or_trade_or_evolve",
+            "method": "取得全國圖鑑後由相容第4代透過寶可傳送移入火恐龍／小火龍，或同代交換、繁殖小火龍後 Lv.16 進化。",
+            "limits": "歷史服務及硬體可用性不作今日保證。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G09",
+            "versions": [
+              "Black 2",
+              "White 2"
+            ],
+            "availability": "poke_transfer_or_trade_or_evolve",
+            "method": "從相容第4代透過寶可傳送移入，或第5代交換、繁殖小火龍後升至 Lv.16。",
+            "limits": "沒有核實直接本地野生火恐龍。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G10",
+            "versions": [
+              "X",
+              "Y"
+            ],
+            "availability": "sycamore_gift_evolve_or_trade",
+            "method": "密阿雷市布拉塔諾博士贈送關都三選一初始小火龍，升至 Lv.16；亦可相容交換。",
+            "limits": "博士給的是小火龍，不能稱直接取得火恐龍。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G11",
+            "versions": [
+              "Omega Ruby",
+              "Alpha Sapphire"
+            ],
+            "availability": "trade_transfer_or_evolve",
+            "method": "由相容第6代交換／當時相容的 Bank 路線轉入火恐龍或小火龍；小火龍 Lv.16 進化。",
+            "limits": "沒有核實豐緣直接野生；Bank 即時可用性未核。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G12",
+            "versions": [
+              "Sun",
+              "Moon"
+            ],
+            "availability": "trade_transfer_or_evolve",
+            "method": "由相容第7代交換／當時相容的 Bank 路線轉入，或取得小火龍後 Lv.16 進化。",
+            "limits": "《究極日月》島嶼掃描不適用原《日月》。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G13",
+            "versions": [
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "availability": "island_scan_evolve_or_trade",
+            "method": "週日美樂美樂島 3 號道路島嶼掃描遇見小火龍，再升至 Lv.16；亦可相容交換火恐龍。",
+            "limits": "島嶼掃描需 QR 點數；捕獲對象是小火龍。",
+            "source_url": "https://www.serebii.net/pokedex-sm/location/004.shtml",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G14",
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "availability": "evolve_or_go_park_transfer_or_trade",
+            "method": "在 3／4 號道路、岩山隧道等地取得小火龍，或累計捕捉 50 隻後領 24 號道路贈送小火龍，再升至 Lv.16。另可將 Pokémon GO 已持有的關都火恐龍直接送至淺紅市 GO Park，於園內重新捕捉；相容交換亦可。",
+            "limits": "社群地點表未列火恐龍本地直接野生；GO Park 須先推進至淺紅市並連結 GO 與 Switch，傳送單向且不能先經 GO→HOME 再轉入 Let's Go。手機及 Switch 當期實際連線未實測。",
+            "source_url": "https://pokemonletsgo.pokemon.com/en-us/pokemon-go/",
+            "source_status": "official_and_community_checked_2026-12-05"
+          },
+          {
+            "group": "G15",
+            "versions": [
+              "Sword",
+              "Shield",
+              "Crown Tundra DLC"
+            ],
+            "availability": "direct_max_raid_or_evolve",
+            "method": "火恐龍可在 Hammerlocke Hills、Lake of Outrage 的指定極巨團體戰直接取得；《冠之雪原》極巨巢穴冒險亦有直接取得路線。也可領通關後丹帝贈送的小火龍再升至 Lv.16。",
+            "limits": "團體戰巢穴與輪替有限制，不能保證每天出現；小火龍極巨／超極巨因子不代表火恐龍可超極巨化。",
+            "source_url": "https://www.serebii.net/pokedex-swsh/charmeleon/",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G16",
+            "versions": [
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "availability": "grand_underground_evolve_or_trade",
+            "method": "取得全國圖鑑後在地下大洞窟火山類空洞遇見小火龍，升至 Lv.16；也可相容交換。",
+            "limits": "地下直遇來源是小火龍，未核實火恐龍直接出現。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G17",
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "availability": "unsupported",
+            "method": "本作不支援火恐龍進入圖鑑或經 HOME 轉入。",
+            "limits": "確定不支援，不是捕捉點未知。",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G18",
+            "versions": [
+              "Scarlet",
+              "Violet",
+              "The Indigo Disk DLC"
+            ],
+            "availability": "home_trade_or_dlc_evolve",
+            "method": "本篇可經相容 HOME／交換取得火恐龍或小火龍；《藍之圓盤》提升 Savanna Biome 生物多樣性後可遇小火龍並升至 Lv.16。",
+            "limits": "兩版本皆適用；DLC 野生小火龍需前置解鎖，未核實火恐龍直接野生。",
+            "source_url": "https://www.serebii.net/pokedex-sv/charmeleon/",
+            "source_status": "checked_2026-12-04"
+          },
+          {
+            "group": "G19",
+            "versions": [
+              "Legends: Z-A",
+              "Mega Dimension DLC"
+            ],
+            "availability": "base_evolve_dlc_direct",
+            "method": "本篇可從 Mable 支線贈送或野生區域 20 捕捉小火龍後升至 Lv.16；《超次元爆湧》DLC 的異次元密阿雷飛行 4★／火 3★、4★區可直接遇見火恐龍。",
+            "limits": "本篇與 DLC 直接路線分開；異次元等級／區域有進度門檻，具體生成率未核。",
+            "source_url": "https://www.serebii.net/pokedex-sv/charmeleon/",
+            "source_status": "checked_2026-12-04"
+          }
+        ],
+        "verification_required": [
+          "G14 社群地點表列本地無直接野生火恐龍；另有官方確認的 GO Park 轉入重捕路線。GO／Switch 即時連線未實機測試。",
+          "歷史硬體連線、Bank／HOME 即時服務狀態未實機測試，不保證今日仍可用。"
+        ]
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon",
+          "title": "Pokémon Database #005 遊戲地點摘要",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-swsh/charmeleon/",
+          "title": "Serebii #005 劍盾與冠之雪原取得",
+          "type": "community_game_database",
+          "version": "Sword/Shield and DLC",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-sv/charmeleon/",
+          "title": "Serebii #005 朱紫與傳說 Z-A／DLC 取得",
+          "type": "community_game_database",
+          "version": "SV, Legends Z-A and DLC",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-sm/location/004.shtml",
+          "title": "Serebii 小火龍究極版島嶼掃描地點",
+          "type": "community_game_database",
+          "version": "Ultra Sun/Ultra Moon",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmander/locations",
+          "title": "Pokémon Database 小火龍前階地點",
+          "type": "community_game_database",
+          "version": "multiple",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://www.serebii.net/yellow/gift.shtml",
+          "title": "Serebii 皮卡丘版贈送小火龍位置與前置",
+          "type": "community_game_database",
+          "version": "Yellow",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemonletsgo.pokemon.com/en-us/pokemon-go/",
+          "title": "Let's Go 官方 GO Park 轉入、淺紅市及重捕規則",
+          "type": "official_game_guide",
+          "version": "Let's Go Pikachu/Eevee",
+          "region": "all",
+          "checked_at": "2026-12-05"
+        },
+        {
+          "url": "https://support.pokemon.com/hc/en-us/articles/360049800792-Can-Pok%C3%A9mon-transferred-from-Pok%C3%A9mon-GO-to-Pok%C3%A9mon-HOME-be-brought-into-Pok%C3%A9mon-Let-s-Go-Pikachu-or-Pok%C3%A9mon-Let-s-Go-Eevee",
+          "title": "Pokémon Support GO→HOME 個體不能再轉入 Let's Go",
+          "type": "official_support",
+          "version": "Let's Go/Home",
+          "region": "all",
+          "checked_at": "2026-12-05"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-sm/location/005.shtml",
+          "title": "Serebii Let's Go #005 無本地野生地點",
+          "type": "community_game_database",
+          "version": "Let's Go Pikachu/Eevee",
+          "region": "all",
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "checked_at": "2026-12-05"
+    },
+    {
+      "key": "5:main-series:moveset",
+      "national_id": 5,
+      "game": "main-series",
+      "topic": "moveset",
+      "content": {
+        "display_name": "火恐龍 Charmeleon",
+        "scope": "依 #005 固定查核表 G01–G19；僅提供本體合法招式或明確標示前階保留的劇情代表配招。",
+        "version_groups": [
+          {
+            "groups": [
+              "G01",
+              "G02"
+            ],
+            "games": "紅／綠／藍、皮卡丘版",
+            "moves": [
+              "Ember（Lv.9，從小火龍前階保留）",
+              "Slash（Lv.33）",
+              "Flamethrower（Lv.42）",
+              "Dig（TM28）"
+            ],
+            "mode": "劇情單打",
+            "use": "火系特殊輸出、斬擊物理打點與地面補盲；第1代只有單一 Special，無特性、性格、攜帶道具及雙打。",
+            "stage": "火恐龍 Lv.36 可進化噴火龍；若要以火恐龍本體學 Lv.42 噴射火焰，須延遲進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/1"
+          },
+          {
+            "groups": [
+              "G03"
+            ],
+            "games": "金／銀／水晶",
+            "moves": [
+              "Smokescreen（Lv.13，從小火龍前階保留）",
+              "Scary Face（Lv.27）",
+              "Flamethrower（Lv.34）",
+              "Slash（Lv.41）"
+            ],
+            "mode": "劇情單打",
+            "use": "煙幕／可怕面孔控場，火系特殊與一般物理打點。",
+            "stage": "若要保留火恐龍至 Lv.41 學斬擊，須延遲 Lv.36 進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/2"
+          },
+          {
+            "groups": [
+              "G04"
+            ],
+            "games": "紅寶石／藍寶石／綠寶石",
+            "moves": [
+              "Smokescreen（Lv.13，從小火龍前階保留）",
+              "Scary Face（Lv.27）",
+              "Flamethrower（Lv.34）",
+              "Slash（Lv.41）"
+            ],
+            "mode": "劇情單打／一般雙打",
+            "use": "火系特殊輸出與控場；先由相容作品取得個體。",
+            "stage": "斬擊在 Lv.41，保留本體須延遲進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/3"
+          },
+          {
+            "groups": [
+              "G05"
+            ],
+            "games": "火紅／葉綠",
+            "moves": [
+              "Metal Claw（Lv.13 前階可保留）",
+              "Smokescreen（Lv.20）",
+              "Flamethrower（Lv.34）",
+              "Slash（Lv.41）"
+            ],
+            "mode": "劇情單打",
+            "use": "金屬爪為小火龍時學得並保留，煙幕控場，火系輸出與斬擊物理打點。",
+            "stage": "若進化個體沒有保留前階 Metal Claw，不假設火恐龍可重新學得；Lv.41 斬擊需延遲進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/3"
+          },
+          {
+            "groups": [
+              "G06",
+              "G07"
+            ],
+            "games": "鑽石／珍珠／白金、心金／魂銀",
+            "moves": [
+              "Dragon Rage（Lv.17）",
+              "Fire Fang（Lv.28）",
+              "Slash（Lv.32）",
+              "Flamethrower（Lv.39）"
+            ],
+            "mode": "劇情單打／一般雙打",
+            "use": "龍之怒固定傷害適合早中期；火之牙物理、噴射火焰特殊。",
+            "stage": "噴射火焰 Lv.39 超過 Lv.36 進化點，需延遲進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/4"
+          },
+          {
+            "groups": [
+              "G08",
+              "G09"
+            ],
+            "games": "黑／白、黑2／白2",
+            "moves": [
+              "Smokescreen（Lv.10 前階可保留）",
+              "Dragon Rage（Lv.17）",
+              "Flame Burst（Lv.32）",
+              "Flamethrower（Lv.43）"
+            ],
+            "mode": "劇情單打／一般雙打",
+            "use": "固定傷害與煙幕早期控場，烈焰濺射轉噴射火焰作火系特殊輸出。",
+            "stage": "前階招式需保留；Lv.43 噴射火焰須延遲進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/5"
+          },
+          {
+            "groups": [
+              "G10",
+              "G11"
+            ],
+            "games": "X／Y、歐米加紅寶石／阿爾法藍寶石",
+            "moves": [
+              "Smokescreen（Lv.10 前階可保留）",
+              "Dragon Rage（Lv.17）",
+              "Flame Burst（Lv.32）",
+              "Flamethrower（Lv.43）"
+            ],
+            "mode": "劇情單打／一般雙打",
+            "use": "固定傷害、煙幕與火系特殊輸出；超級進化僅屬噴火龍。",
+            "stage": "前階招式需保留；Lv.43 須延遲 Lv.36 進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/6"
+          },
+          {
+            "groups": [
+              "G12",
+              "G13"
+            ],
+            "games": "日／月、究極之日／究極之月",
+            "moves": [
+              "Smokescreen（Lv.10 前階可保留）",
+              "Dragon Rage（Lv.17）",
+              "Flame Burst（Lv.32）",
+              "Flamethrower（Lv.43）"
+            ],
+            "mode": "劇情單打／一般雙打",
+            "use": "烈焰濺射與噴射火焰特殊輸出；一般回合制雙打須留意己方配置。",
+            "stage": "前階招式需保留；Lv.43 須延遲進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/7"
+          },
+          {
+            "groups": [
+              "G14"
+            ],
+            "games": "Let's Go 皮卡丘／伊布",
+            "moves": [
+              "Smokescreen（Lv.9，從小火龍前階保留）",
+              "Fire Spin（Lv.33）",
+              "Flamethrower（Lv.46）",
+              "Dig（TM10）"
+            ],
+            "mode": "劇情單打",
+            "use": "火招作同屬性輸出、挖洞補盲；本作不使用一般特性與攜帶道具培育規則。",
+            "stage": "Lv.46 噴射火焰須延遲 Lv.36 進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/7"
+          },
+          {
+            "groups": [
+              "G15",
+              "G16"
+            ],
+            "games": "劍／盾、晶燦鑽石／明亮珍珠",
+            "moves": [
+              "Dragon Breath（Lv.12 前階可保留）",
+              "Fire Fang（Lv.19）",
+              "Slash（Lv.24）",
+              "Flamethrower（Lv.30）"
+            ],
+            "mode": "劇情單打／一般雙打",
+            "use": "龍息特殊打點、火之牙物理、斬擊一般物理與噴射火焰特殊。",
+            "stage": "龍息若來自小火龍，進化時須保留或用該版合法回憶方式取得；不把噴火龍超極巨招式套給火恐龍。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/8"
+          },
+          {
+            "groups": [
+              "G17"
+            ],
+            "games": "傳說 阿爾宙斯",
+            "moves": [],
+            "mode": "不適用",
+            "use": "火恐龍不受本作支援，不編造配招。",
+            "stage": "不適用。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon"
+          },
+          {
+            "groups": [
+              "G18"
+            ],
+            "games": "朱／紫及藍之圓盤",
+            "moves": [
+              "Dragon Breath（Lv.12 前階可保留）",
+              "Fire Fang（Lv.19）",
+              "Slash（Lv.24）",
+              "Flamethrower（Lv.30）"
+            ],
+            "mode": "劇情單打／一般雙打",
+            "use": "火系物理／特殊與龍系特殊配合；太晶屬性依實際個體，不預設火屬。",
+            "stage": "取得龍息需前階保留或依本作合法回憶；同一方案不宣稱競技排名。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/9"
+          },
+          {
+            "groups": [
+              "G19"
+            ],
+            "games": "傳說 Z-A 及超次元爆湧",
+            "moves": [
+              "Dragon Breath（Lv.12 前階可保留）",
+              "Fire Fang（Lv.17）",
+              "Slash（Lv.24）",
+              "Flamethrower（Lv.30）"
+            ],
+            "mode": "即時戰鬥劇情",
+            "use": "火／龍打點；即時走位與招式冷卻不同於傳統回合制，無固定回合配速結論。",
+            "stage": "前階招式須保留或依本作合法回憶；本體不能套用噴火龍專屬超級進化。",
+            "recommendation_type": "builder_story_example_not_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charmeleon/moves/9"
+          }
+        ],
+        "common_note": "上述是劇情代表方案，不是所有賽季的競技最優。第1代／Let's Go／Z-A 等機制各異；未給出的性格、道具、特性及努力值不應跨版本照抄。第3代起的特性及第4代起的招式物理／特殊分類依版本處理。"
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon/moves/1",
+          "title": "Pokémon Database #005 第1代招式表",
+          "type": "community_moves_database",
+          "version": "Generation 1",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon/moves/2",
+          "title": "Pokémon Database #005 第2代招式表",
+          "type": "community_moves_database",
+          "version": "Generation 2",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon/moves/3",
+          "title": "Pokémon Database #005 第3代招式表",
+          "type": "community_moves_database",
+          "version": "Generation 3",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon/moves/4",
+          "title": "Pokémon Database #005 第4代招式表",
+          "type": "community_moves_database",
+          "version": "Generation 4",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon/moves/5",
+          "title": "Pokémon Database #005 第5代招式表",
+          "type": "community_moves_database",
+          "version": "Generation 5",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon/moves/6",
+          "title": "Pokémon Database #005 第6代招式表",
+          "type": "community_moves_database",
+          "version": "Generation 6",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon/moves/7",
+          "title": "Pokémon Database #005 第7代招式表",
+          "type": "community_moves_database",
+          "version": "Generation 7",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon/moves/8",
+          "title": "Pokémon Database #005 第8代招式表",
+          "type": "community_moves_database",
+          "version": "Generation 8",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmeleon/moves/9",
+          "title": "Pokémon Database #005 第9代招式表",
+          "type": "community_moves_database",
+          "version": "Generation 9",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-swsh/charmeleon/",
+          "title": "Serebii #005 劍盾招式及取得",
+          "type": "community_moves_database",
+          "version": "Sword/Shield",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "checked_at": "2026-12-04"
+    },
+    {
+      "key": "5:pokemon-go:capture",
+      "national_id": 5,
+      "game": "pokemon-go",
+      "topic": "capture",
+      "content": {
+        "display_name": "火恐龍 Charmeleon",
+        "region": "Taiwan",
+        "current_availability": "截至 2026-12-04，若已持有小火龍及 25 顆小火龍糖果，可進化取得火恐龍。台灣目前是否能直接在野外、孵蛋、團體戰、調查或極巨戰獲得火恐龍，缺當期遊戲內與官方輪替證據；不可把歷史活動當成現況。",
+        "evolution": "小火龍用 25 顆同系糖果進化火恐龍；火恐龍用 100 顆進化噴火龍。",
+        "general_historical_methods": [
+          {
+            "method": "野外遭遇及部分歷史調查／活動",
+            "status": "historical_or_general_species_record_not_current_taiwan_pool",
+            "note": "Serebii 記載物種野外及過去調查來源；未核對 2026-12-04 台灣即時生成。"
+          }
+        ],
+        "historical_confirmed": [
+          {
+            "method": "弗里德護目鏡服裝小火龍進化",
+            "start": "2026-09-16",
+            "end": "2026-09-22",
+            "status": "ended",
+            "note": "官方活動公告確認服裝小火龍可進化成同服裝火恐龍；非當期可直接領取。",
+            "source": "https://pokemongo.com/en/news/pokemon-horizons-celebration-event-2026?pubDate=20260902"
+          }
+        ],
+        "future_announced": [
+          {
+            "method": "由小火龍進化",
+            "start": "2026-12-08",
+            "end": "2026-12-14",
+            "status": "future_at_check_date",
+            "note": "官方預告該活動小火龍野外出現；不是火恐龍直接野外出現的證據。",
+            "source": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026"
+          }
+        ],
+        "channels": {
+          "wild": "曾有物種野外紀錄；台灣當期直接出現未核實。",
+          "eggs": "社群頁面未列當期火恐龍孵蛋；台灣蛋池未實機核。",
+          "raids": "過往活動與社群紀錄不可推定今天的團體戰輪替。",
+          "research": "歷史田野／特殊調查紀錄屬舊活動；當期台灣個別任務未核。",
+          "max_battles": "當期火恐龍極巨戰輪替未核實，不作直接來源保證。"
+        },
+        "verification_required": [
+          "台灣遊戲內或官方當期輪替確認火恐龍是否直接野外／蛋／團體戰／調查／極巨取得。",
+          "特殊服裝小火龍是否仍可透過交換等方式持有，與活動期間直接領取分開。"
+        ]
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/005.shtml",
+          "title": "Serebii GO #005 取得來源與歷史調查",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://www.serebii.net/pokemongo/evolution.shtml",
+          "title": "Serebii GO 進化糖果成本",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemongo.com/en/news/pokemon-horizons-celebration-event-2026?pubDate=20260902",
+          "title": "Pokémon GO 官方 2026 地平線活動服裝進化",
+          "type": "official_announcement",
+          "version": "2026-09-16 to 2026-09-22",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026",
+          "title": "Pokémon GO 官方 2026-12-08 起小火龍活動預告",
+          "type": "official_announcement",
+          "version": "2026-12-08 to 2026-12-14",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        }
+      ],
+      "checked_at": "2026-12-04"
+    },
+    {
+      "key": "5:pokemon-go:moveset",
+      "national_id": 5,
+      "game": "pokemon-go",
+      "topic": "moveset",
+      "content": {
+        "display_name": "火恐龍 Charmeleon",
+        "scope": "一般 #005 火恐龍；暗影／淨化另列。不可把噴火龍限定招式直接放入火恐龍招式池。",
+        "fast_attacks": [
+          "Ember（火花；一般招式）",
+          "Fire Fang（火之牙；一般招式）",
+          "Scratch（抓；2017-02-16 從一般招式池移除，屬舊招式，通常需菁英一般招式學習器）"
+        ],
+        "charged_attacks": [
+          "Fire Punch（火焰拳）",
+          "Flame Burst（烈焰濺射）",
+          "Flamethrower（噴射火焰）"
+        ],
+        "variant_moves_note": "Scratch（抓）是 #005 的舊一般招式：Bulbapedia 記錄 2017-02-16 移出一般池，GO Hub 也標為 Legacy；不能以一般招式學習器保證取得。暗影個體可有 Frustration（遷怒），淨化個體可有 Return（報恩）；報恩不是普通火恐龍通用蓄力招式。其他 #005 專屬限定招式未核實。",
+        "pve": {
+          "recommended": [
+            "Fire Fang",
+            "Flamethrower"
+          ],
+          "use": "GO Hub #005 團體戰模型的火系輸出組合；中階進化種族值與 CP 有限，宜視為進化培育階段，非高階團體戰主力。"
+        },
+        "pvp": {
+          "great": "一般個體可試 Ember＋Fire Punch，第二蓄力位以 Flamethrower 作合法火系輸出；這是根據招式池推導的入門方案，不是當季頂級排名。",
+          "ultra_master": "#005 本體 CP 上限及輸出較低，沒有足夠證據稱為主流；若投入資源須先看當期賽制。",
+          "little_cups": "依每期限定盃實際資格而定，未核實當前適用盃賽。",
+          "purified_note": "GO Hub 模擬例含 Return 時僅適用已淨化個體，不可套一般火恐龍。"
+        },
+        "other_use": "主要作為進化成噴火龍的過渡階段；服裝個體及暗影／淨化限制另計。",
+        "verification_required": [
+          "若要取得 Scratch，核對當期遊戲內菁英一般招式學習器選單；歷史個體可能保留舊招式，不保證一般招式學習器可教。",
+          "GO 招式平衡與對戰盃賽依版本更新，建議日期為 2026-12-04。"
+        ]
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/005.shtml",
+          "title": "Serebii GO #005 招式與取得",
+          "type": "community_moves_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/5/moves",
+          "title": "GO Hub #005 團體戰招式與 DPS 比較",
+          "type": "community_strategy",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/5/pvp",
+          "title": "GO Hub #005 PvP 模擬與淨化招式條件",
+          "type": "community_strategy",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Charmeleon_(GO)",
+          "title": "Bulbapedia GO #005 Scratch 移除日期與 Elite Fast TM 條件",
+          "type": "community_moves_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-05"
+        },
+        {
+          "url": "https://db.pokemongohub.net/move/220",
+          "title": "GO Hub Scratch 招式表 #005 標 Legacy",
+          "type": "community_moves_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-05"
+        }
+      ],
+      "checked_at": "2026-12-05"
     }
   ],
   "guide_snapshot_source": {
@@ -15869,6 +16837,22 @@
       "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/63296b589f77c148dce4778fa481154eef3e0bc3/reviews/2026-12-03.md",
       "excluded_keys": [],
       "note": "五篇逐 key 獨立審核通過；#0005 仍待審，不隨本批發布。"
+    },
+    {
+      "national_id": 5,
+      "keys": [
+        "5:main:profile",
+        "5:main-series:availability",
+        "5:main-series:moveset",
+        "5:pokemon-go:capture",
+        "5:pokemon-go:moveset"
+      ],
+      "reviewed_guide_blob_sha": "b8d690f16641956ffaef283528de9c6e964946ef",
+      "selected_at": "2026-12-06",
+      "review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+      "excluded_keys": [],
+      "note": "五篇逐 key 獨立審核通過；#0006 仍待審，不隨本批發布。"
     }
   ]
 }
