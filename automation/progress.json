@@ -444,6 +444,28 @@
       "content_checks": "C1-C7 passed; 5/5 #005 guides passed; major gaps 0",
       "c8": "not_verified_technical_backlog_remains_with_visualization_role",
       "fixed_scope_next": "reviews/006-fixed-scope-2026-12-05.md"
+    },
+    {
+      "run_id": "2026-12-06-work-build-charizard-006",
+      "date": "2026-12-06",
+      "action": "fixed_scope_research_saved_for_independent_review",
+      "national_id": 6,
+      "branch": "work/builder-main-rescue-20261126",
+      "branch_base_sha": "f14be93bc133f4b05defc3adc78179ef9ea7f675",
+      "guide_commit": "77a0d9de8723d478e63d22453da9dc5f90522fdc",
+      "guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+      "guide_keys": [
+        "6:main:profile",
+        "6:main-series:availability",
+        "6:main-series:moveset",
+        "6:pokemon-go:capture",
+        "6:pokemon-go:moveset"
+      ],
+      "version_group_count": 19,
+      "image_briefs": 0,
+      "reference_image_sha": "4c4fb9175e8eacfa83d4f64b47fdbb92cf09f902",
+      "c8": "not_verified_visualization_backlog",
+      "notes": "No second national ID, main write, deployment, or Visit; five guides are needs_review pending independent review."
     }
   ],
   "blockers": [
@@ -486,22 +508,22 @@
     "name_en": "Charizard",
     "status": "incomplete",
     "completed": false,
-    "research_status": "fixed_scope_read_research_pending",
-    "image_status": "reference_artwork_evidence_pending_for_006",
+    "research_status": "five_fixed_scope_guides_saved_pending_independent_review",
+    "image_status": "reference_artwork_quality_pass_2026-11-28_rights_separate",
     "preview_status": "not_verified_visualization_role",
-    "review_status": "awaiting_006_independent_review",
+    "review_status": "awaiting_006_independent_report",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C1–C5、C7：#006事前固定表已讀，指南研究及來源尚未保存。",
-      "C6：#006既有官方參考圖實檔、metadata、固定SHA與先前品質審核待逐項核對；展示權利／接線／發布分開。",
-      "C8：#006私人網站驗收未驗證，交視覺化端；#005 C8 仍為獨立技術待辦，不阻止本日依序接力。",
-      "獨立審核：#006 尚無當日逐 key 結論。"
+      "C1–C5、C7：#006 五篇needs_review指南已保存，仍缺對 guides blob 53ae2cbbfd5428d77a5be467f76d35fa15af0c41 的當日獨立逐key審核；不可報已完整通過。",
+      "C5 時效性：2026-12-06台灣噴火龍直接野外／蛋／團體戰／調查／極巨輪替缺當期逐種證據，明記未知；依固定表屬可後續更新，不把歷史當現況。",
+      "C6：#006 官方參考圖固定SHA 4c4fb9175e8eacfa83d4f64b47fdbb92cf09f902 於11/28審核品質通過；非AI生成，第三方展示依據、存取與接線仍是獨立發布判定。",
+      "C8：#006私人網站驗收未驗證，交視覺化端；#005 C8技術待辦保留，均不可冒稱通過。"
     ],
     "source_checked_at": "2026-12-06",
     "selected_reason": "2026-12-05 獨立審核 reviews/2026-12-05.md 對 #005 guides blob b8d690f16641956ffaef283528de9c6e964946ef 判五篇全過、C1–C7達標、重大缺口0；C8未驗證留視覺化技術待辦。跨至2026-12-06依連續順序設#006，且已先讀006固定表v1。",
     "handoff": {
       "construction": {
-        "status": "fixed_scope_read_research_pending",
+        "status": "fixed_scope_guides_saved_for_independent_review",
         "last_updated_at": "2026-12-06",
         "fixed_scope": {
           "path": "reviews/006-fixed-scope-2026-12-05.md",
@@ -518,10 +540,36 @@
           "c1_c7": "passed",
           "major_gaps": 0
         },
-        "guide_keys": [],
-        "review_gap_keys_pending": [],
-        "notes": "#005 C8未驗證維持技術待辦；建設者不操作Visit、main或部署。#006研究前已讀固定表。",
-        "preview_test": "not_performed_by_builder"
+        "guide_keys": [
+          "6:main:profile",
+          "6:main-series:availability",
+          "6:main-series:moveset",
+          "6:pokemon-go:capture",
+          "6:pokemon-go:moveset"
+        ],
+        "review_gap_keys_pending": [
+          "6:main:profile",
+          "6:main-series:availability",
+          "6:main-series:moveset",
+          "6:pokemon-go:capture",
+          "6:pokemon-go:moveset"
+        ],
+        "notes": "五篇 #006 指南按固定表G01–G19與GO查補，皆needs_review。Let's Go通關後空中直接稀有遇見與GO Park轉入、Z-A DLC直接捕捉、GO 2026 Mega X/Y能量分流均獨立記載。未操作main、Visit或部署。",
+        "preview_test": "建設者不操作Visit、部署或網站驗收。",
+        "guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+        "guide_commit": "77a0d9de8723d478e63d22453da9dc5f90522fdc",
+        "version_group_count": 19,
+        "image_evidence": {
+          "path": "assets/reference/006-charizard-official.png",
+          "branch": "work/reference-artwork",
+          "blob_sha": "4c4fb9175e8eacfa83d4f64b47fdbb92cf09f902",
+          "metadata_path": "assets/reference/006-charizard-official.json",
+          "metadata_blob_sha": "8ec504453dfb61dda61f7e726bfbad023e4e16c0",
+          "quality_review": "reviews/2026-11-28.md",
+          "quality_status": "passed_existing_sha",
+          "generated_by_ai": false,
+          "publication_rights": "separate_not_approved_by_builder"
+        }
       },
       "previous_focus_technical_backlog": {
         "national_id": 5,
@@ -530,18 +578,19 @@
         "owner": "visualization",
         "review_path": "reviews/2026-12-05.md",
         "note": "#005 五篇內容已審通過，網站接線、登入後畫面與直接素材保護待視覺化端驗證。"
-      }
+      },
+      "next_day_action": "下個台灣日先讀#006最新獨立審核，對固定 guides blob 53ae2cbbfd5428d77a5be467f76d35fa15af0c41 逐key核實；C1–C7有重大缺口則續#006，若均過且跨日，C8單獨未驗證可依序設#007，但研究前須先有#007事前固定表。"
     },
     "completion_checks": {
-      "profile": "pending",
-      "main_series_availability": "pending_G01_G19",
-      "version_capture": "pending",
-      "main_series_movesets": "pending",
-      "pokemon_go": "pending",
-      "generated_or_saved_candidate_image": "existing_reference_evidence_pending_verification_not_ai_generated",
-      "sources": "pending",
-      "website_private_preview": "not_verified_visualization_role",
-      "independent_review": "pending_006"
+      "profile": "saved_pending_independent_review",
+      "main_series_availability": "G01_G19_saved_pending_independent_review",
+      "version_capture": "main_routes_saved_pending_independent_review",
+      "main_series_movesets": "G01_G19_legal_story_sets_saved_pending_independent_review",
+      "pokemon_go": "capture_moves_uses_saved_current_taiwan_direct_pool_unknown_pending_review",
+      "generated_or_saved_candidate_image": "official_reference_quality_pass_existing_sha_not_ai_generated_rights_separate",
+      "sources": "official_and_community_sources_checked_2026_12_06_pending_review",
+      "website_private_preview": "not_verified_visualization_technical",
+      "independent_review": "awaiting_006_report"
     }
   },
   "focus_policy": {
