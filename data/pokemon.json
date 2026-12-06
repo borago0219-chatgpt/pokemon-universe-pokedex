@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29",
+  "updated_at": "2026-12-06",
   "pokemon": [
     {
       "id": 1,
@@ -350,6 +350,143 @@
       "updated_at": "2026-11-23"
     },
     {
+      "id": 38,
+      "name_zh": "Ninetales",
+      "name_en": "Ninetales",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": 39,
+      "name_zh": "Jigglypuff",
+      "name_en": "Jigglypuff",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": 40,
+      "name_zh": "Wigglytuff",
+      "name_en": "Wigglytuff",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": 41,
+      "name_zh": "Zubat",
+      "name_en": "Zubat",
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": 42,
+      "name_zh": "Golbat",
+      "name_en": "Golbat",
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "updated_at": "2026-11-30"
+    },
+    {
+      "id": 43,
+      "name_zh": "Oddish",
+      "name_en": "Oddish",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": 44,
+      "name_zh": "Gloom",
+      "name_en": "Gloom",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": 45,
+      "name_zh": "Vileplume",
+      "name_en": "Vileplume",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": 46,
+      "name_zh": "Paras",
+      "name_en": "Paras",
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": 47,
+      "name_zh": "Parasect",
+      "name_en": "Parasect",
+      "types": [
+        "bug",
+        "grass"
+      ],
+      "updated_at": "2026-12-01"
+    },
+    {
+      "id": 48,
+      "name_zh": "Venonat",
+      "name_en": "Venonat",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": 49,
+      "name_zh": "Venomoth",
+      "name_en": "Venomoth",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": 50,
+      "name_zh": "Diglett",
+      "name_en": "Diglett",
+      "types": [
+        "ground"
+      ],
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": 51,
+      "name_zh": "Dugtrio",
+      "name_en": "Dugtrio",
+      "types": [
+        "ground"
+      ],
+      "updated_at": "2026-12-02"
+    },
+    {
       "id": 52,
       "name_zh": "喵喵",
       "name_en": "Meowth",
@@ -357,6 +494,201 @@
         "normal"
       ],
       "updated_at": "2026-11-23"
+    },
+    {
+      "id": 53,
+      "name_zh": "Persian",
+      "name_en": "Persian",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-02"
+    },
+    {
+      "id": 54,
+      "name_zh": "Psyduck",
+      "name_en": "Psyduck",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": 55,
+      "name_zh": "Golduck",
+      "name_en": "Golduck",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": 56,
+      "name_zh": "Mankey",
+      "name_en": "Mankey",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": 57,
+      "name_zh": "Primeape",
+      "name_en": "Primeape",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": 58,
+      "name_zh": "Growlithe",
+      "name_en": "Growlithe",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-03"
+    },
+    {
+      "id": 59,
+      "name_zh": "Arcanine",
+      "name_en": "Arcanine",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": 60,
+      "name_zh": "Poliwag",
+      "name_en": "Poliwag",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": 61,
+      "name_zh": "Poliwhirl",
+      "name_en": "Poliwhirl",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": 62,
+      "name_zh": "Poliwrath",
+      "name_en": "Poliwrath",
+      "types": [
+        "water",
+        "fighting"
+      ],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": 63,
+      "name_zh": "Abra",
+      "name_en": "Abra",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-04"
+    },
+    {
+      "id": 64,
+      "name_zh": "Kadabra",
+      "name_en": "Kadabra",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": 65,
+      "name_zh": "Alakazam",
+      "name_en": "Alakazam",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": 66,
+      "name_zh": "Machop",
+      "name_en": "Machop",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": 67,
+      "name_zh": "Machoke",
+      "name_en": "Machoke",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": 68,
+      "name_zh": "Machamp",
+      "name_en": "Machamp",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-05"
+    },
+    {
+      "id": 69,
+      "name_zh": "Bellsprout",
+      "name_en": "Bellsprout",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
+    },
+    {
+      "id": 70,
+      "name_zh": "Weepinbell",
+      "name_en": "Weepinbell",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
+    },
+    {
+      "id": 71,
+      "name_zh": "Victreebel",
+      "name_en": "Victreebel",
+      "types": [
+        "grass",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
+    },
+    {
+      "id": 72,
+      "name_zh": "Tentacool",
+      "name_en": "Tentacool",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
+    },
+    {
+      "id": 73,
+      "name_zh": "Tentacruel",
+      "name_en": "Tentacruel",
+      "types": [
+        "water",
+        "poison"
+      ],
+      "updated_at": "2026-12-06"
     },
     {
       "id": 94,
