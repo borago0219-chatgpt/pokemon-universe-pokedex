@@ -16854,5 +16854,17 @@
       "excluded_keys": [],
       "note": "五篇逐 key 獨立審核通過；#0006 仍待審，不隨本批發布。"
     }
+  ],
+  "artwork_holds": [
+    {
+      "national_id": 10,
+      "status": "quality_failed",
+      "asset": "assets/reference/010-caterpie-official.png",
+      "blob_sha": "b9a9b71dc52ec35e2f79342a99b2b42cbf7d63e2",
+      "reviewed_at": "2026-11-29",
+      "review_blob_sha": "49e23c2b184b3b8b033c817b1573ac8b867d5263",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba890d12b67ccf716c9bc3fa872c30420b6e/reviews/2026-11-29.md",
+      "reason": "原檔頭部右後方有延伸至透明背景的筆直綠線，審核判為畫面瑕疵"
+    }
   ]
 }

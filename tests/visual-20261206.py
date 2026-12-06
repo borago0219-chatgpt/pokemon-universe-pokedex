@@ -44,13 +44,20 @@ with sync_playwright() as playwright:
         page.locator('#game-select').select_option('main-series')
         assert page.locator('#guide-content .approved-guide').count() == 0
         page.locator('#close').click()
+        card = page.locator('.poke[data-id="10"]')
+        assert '圖片品質待複核' in card.inner_text()
+        assert card.locator('img').count() == 0
+        card.click()
+        assert '筆直綠線' in page.locator('#detailbody .artwork-hold').inner_text()
+        assert page.locator('#detailbody .detail-artwork').count() == 0
+        page.locator('#close').click()
         page.locator('#q').fill('火恐龍')
         assert page.locator('.poke').count() == 1
         page.locator('#q').fill('')
         page.locator('#type').select_option('fire')
         assert page.locator('.poke[data-id="5"]').count() == 1
         assert not errors, errors
-        print(f'{mode}: #0005 profile/art/main-series/GO/source/date, #0006 isolation, search/filter passed')
+        print(f'{mode}: #0005 profile/art/main-series/GO/source/date, #0006 isolation, #0010 image hold, search/filter passed')
         page.close()
     browser.close()
 server.shutdown()
