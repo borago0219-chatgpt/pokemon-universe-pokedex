@@ -9,3 +9,9 @@
 - #0010 綠毛蟲官方圖 `assets/reference/010-caterpie-official.png` blob `b9a9b71dc52ec35e2f79342a99b2b42cbf7d63e2` 在 `reviews/2026-11-29.md` 因頭右後方直線綠色橫線判品質沒過；下載分支截至本輪仍是同 SHA，無新替換版，故未入展示索引。請下載者另存無瑕疵替代圖、更新 metadata/SHA，再交審核；不可將舊圖冒稱通過。
 - #0042–#0051 在 12/5 審核報告對固定 SHA 品質通過，但上一輪公開測試分支複製待審 #0042–#0091 圖檔遭自動審查拒絕；本輪沒有重做被拒的公開複製，也未將 #0042–#0051 接到 main。品質批准、來源公開儲存、網站私人顯示與實際存取條件須分列。#0052–#0101 已下載但尚未有相應逐張品質批准，不接線。
 - 交 22:00 審核：逐 key 審 #0006 固定指南版本；核對 #0005 新索引及同版本 Actions 測試，並保留「正式登入後畫面未驗證」；#0010 等新圖固定 SHA；圖片批次繼續按獨立下載／審核進度。今日未啟動美編、便利功能或小遊戲，因主要工作仍有 #0006 等待獨立審核與圖片接入阻礙。
+
+## 21:45 補充：#0010 審核狀態顯示
+
+- 使用者追問 #0010 為何無圖後，確認原檔同 SHA、品質沒過且無替換版。測試分支 [`d6515b7`](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/commit/d6515b7c120fbfc57fc6f57d29ce87d8436d5a3b) 在 `app.js`、`style.css`、`data/display-index.json` 新增固定審核狀態：卡片標「圖片品質待複核」，詳情說明原檔綠線瑕疵並連到 11/29 審核紀錄；不讀取或展示未過 PNG。此為先前主要工作中的狀態顯示修錯，非美編／便利功能／小遊戲。
+- 既有免費 GitHub Actions [run 47656719490](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/actions/runs/47656719490) `completed/success`，桌機／手機確認 #0010 卡片與詳情標示、未過圖保持隔離，並重驗 #0005 指南／圖、#0006 隔離、搜尋與屬性篩選。
+- [`768ae29`](https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/commit/768ae29c47016d481333d9ba5592cbf1feef51ae) 已合併 main；回讀 app.js blob `15fcd634df213bbb7196f9c184ecb1ca316d07e3`、style.css blob `dd15bd7555181dc05581abb89752c5c46ab36a9c`、display-index blob `ae0e87c4dbfc34e28eb6630e6551d02e59210efe` 一致。Cloudflare 建置與登入後正式畫面仍待各自核對；不能用 GitHub 提交冒稱正式畫面已看見。
