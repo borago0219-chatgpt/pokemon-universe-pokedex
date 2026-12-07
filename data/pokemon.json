@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "pokemon": [
     {
       "id": 1,
@@ -689,6 +689,54 @@
         "poison"
       ],
       "updated_at": "2026-12-06"
+    },
+    {
+      "id": 74,
+      "name_zh": "Geodude",
+      "name_en": "Geodude",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "updated_at": "2026-12-07"
+    },
+    {
+      "id": 75,
+      "name_zh": "Graveler",
+      "name_en": "Graveler",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "updated_at": "2026-12-07"
+    },
+    {
+      "id": 76,
+      "name_zh": "Golem",
+      "name_en": "Golem",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "updated_at": "2026-12-07"
+    },
+    {
+      "id": 77,
+      "name_zh": "Ponyta",
+      "name_en": "Ponyta",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-07"
+    },
+    {
+      "id": 78,
+      "name_zh": "Rapidash",
+      "name_en": "Rapidash",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-07"
     },
     {
       "id": 94,
