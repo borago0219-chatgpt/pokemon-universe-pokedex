@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-07",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -702,8 +702,78 @@
       "file": "assets/reference/101-electrode-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/101.png",
       "sha": "6ee73d8232064ca465eef4dc3a17c44325ef88d8"
+    },
+    {
+      "national_id": 102,
+      "name": "蛋蛋",
+      "file": "assets/reference/102-exeggcute-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/102.png",
+      "sha": "b590a3fb0dc59c8f4fa9f401fa699b4d9e2c9d7e"
+    },
+    {
+      "national_id": 103,
+      "name": "椰蛋樹",
+      "file": "assets/reference/103-exeggutor-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/103.png",
+      "sha": "03016717265906eb54b0656b7bb7d044698ae9a8"
+    },
+    {
+      "national_id": 104,
+      "name": "卡拉卡拉",
+      "file": "assets/reference/104-cubone-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/104.png",
+      "sha": "5293f3d29989dff8fcdd77fbeadc1b1da725bc04"
+    },
+    {
+      "national_id": 105,
+      "name": "嘎啦嘎啦",
+      "file": "assets/reference/105-marowak-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/105.png",
+      "sha": "b1c5a30971a2133f503467e0ca7f300ae3f40621"
+    },
+    {
+      "national_id": 106,
+      "name": "飛腿郎",
+      "file": "assets/reference/106-hitmonlee-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/106.png",
+      "sha": "f226485ca051e9dd6c8c2ebf3272ed7ee388a71b"
+    },
+    {
+      "national_id": 107,
+      "name": "快拳郎",
+      "file": "assets/reference/107-hitmonchan-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/107.png",
+      "sha": "732eaf5a2f7266c6d73a62c4b941578dedbe65f9"
+    },
+    {
+      "national_id": 108,
+      "name": "大舌頭",
+      "file": "assets/reference/108-lickitung-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/108.png",
+      "sha": "cf66fc889c7840a18335f4638341acce8a46bc4a"
+    },
+    {
+      "national_id": 109,
+      "name": "瓦斯彈",
+      "file": "assets/reference/109-koffing-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/109.png",
+      "sha": "5d8eefd098543bda3128406b6aa0fd2443a6a1dc"
+    },
+    {
+      "national_id": 110,
+      "name": "雙彈瓦斯",
+      "file": "assets/reference/110-weezing-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/110.png",
+      "sha": "745c6f818c42ad880e833f2da07070379e0e6f74"
+    },
+    {
+      "national_id": 111,
+      "name": "獨角犀牛",
+      "file": "assets/reference/111-rhyhorn-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/111.png",
+      "sha": "3840b6cc848a5331d40a3aa1003e3388b3eb5a16"
     }
   ],
-  "next_national_id": 102,
+  "next_national_id": 112,
   "per_run": 10
 }
