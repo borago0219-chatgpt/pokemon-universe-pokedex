@@ -1,0 +1,1679 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-08",
+  "entries": [
+    {
+      "national_id": 6,
+      "guide_key": "6:main:profile",
+      "guide_checked_at": "2026-12-06",
+      "display_status": "selected_fields_verified",
+      "fields": [
+        "height_m",
+        "weight_kg",
+        "abilities",
+        "base_stats_from_generation_2"
+      ],
+      "evolution_ids": [
+        4,
+        5,
+        6
+      ],
+      "verified_at": "2026-12-07",
+      "source_urls": [
+        "https://tw.portal-pokemon.com/pokedex/0006/",
+        "https://pokemondb.net/pokedex/charizard",
+        "https://tw.portal-pokemon.com/pokedex/0006_1/",
+        "https://tw.portal-pokemon.com/pokedex/0006_2/",
+        "https://tw.portal-pokemon.com/pokedex/0006_3/"
+      ],
+      "note": "2026-12-07 獨立審核五篇通過；僅固定 key/fingerprint 的已審內容進入展示索引。",
+      "verified_values": [
+        1.7,
+        90.5,
+        {
+          "regular": [
+            "Blaze（猛火）"
+          ],
+          "hidden": [
+            "Solar Power（太陽之力）"
+          ],
+          "mechanics_note": "第1／2代與Let's Go不套現代一般特性；第1代單一Special為85。"
+        },
+        {
+          "hp": 78,
+          "attack": 84,
+          "defense": 78,
+          "special_attack": 109,
+          "special_defense": 85,
+          "speed": 100,
+          "total": 534
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "reviewed_guides": [
+    {
+      "national_id": 6,
+      "key": "6:main:profile",
+      "decision": "passed",
+      "reviewed_at": "2026-12-07",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+      "review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6",
+      "guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+      "fingerprint": "b0b2391d:2249"
+    },
+    {
+      "national_id": 6,
+      "key": "6:main-series:availability",
+      "decision": "passed",
+      "reviewed_at": "2026-12-07",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+      "review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6",
+      "guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+      "fingerprint": "e85401b3:7688"
+    },
+    {
+      "national_id": 6,
+      "key": "6:main-series:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-12-07",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+      "review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6",
+      "guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+      "fingerprint": "3f1bd6c3:8770"
+    },
+    {
+      "national_id": 6,
+      "key": "6:pokemon-go:capture",
+      "decision": "passed",
+      "reviewed_at": "2026-12-07",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+      "review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6",
+      "guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+      "fingerprint": "a6d970ba:2954"
+    },
+    {
+      "national_id": 6,
+      "key": "6:pokemon-go:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-12-07",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+      "review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6",
+      "guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+      "fingerprint": "ef9ca380:3031"
+    }
+  ],
+  "guide_snapshots": [
+    {
+      "key": "6:main:profile",
+      "national_id": 6,
+      "game": "main",
+      "topic": "profile",
+      "content": {
+        "display_name": "噴火龍 Charizard",
+        "national_id": 6,
+        "name_zh": "噴火龍",
+        "name_en": "Charizard",
+        "name_ja": "リザードン",
+        "category": "火焰寶可夢",
+        "types": [
+          "fire",
+          "flying"
+        ],
+        "height_m": 1.7,
+        "weight_kg": 90.5,
+        "abilities": {
+          "regular": [
+            "Blaze（猛火）"
+          ],
+          "hidden": [
+            "Solar Power（太陽之力）"
+          ],
+          "mechanics_note": "第1／2代與Let's Go不套現代一般特性；第1代單一Special為85。"
+        },
+        "base_stats_from_generation_2": {
+          "hp": 78,
+          "attack": 84,
+          "defense": 78,
+          "special_attack": 109,
+          "special_defense": 85,
+          "speed": 100,
+          "total": 534
+        },
+        "generation_1_stat_note": "第1代只有單一Special 85，不能把現代特攻109／特防85直接套入。",
+        "evolution": "小火龍Lv.16→火恐龍；火恐龍Lv.36→噴火龍。",
+        "forms": [
+          {
+            "form": "Mega Charizard X（超級噴火龍X）",
+            "types": [
+              "fire",
+              "dragon"
+            ],
+            "ability": "Tough Claws（硬爪）",
+            "height_m": 1.7,
+            "weight_kg": 110.5,
+            "stats": {
+              "hp": 78,
+              "attack": 130,
+              "defense": 111,
+              "special_attack": 130,
+              "special_defense": 85,
+              "speed": 100,
+              "total": 634
+            },
+            "condition": "僅支援Mega的作品，需相應Charizardite X；非普通噴火龍常駐屬性。"
+          },
+          {
+            "form": "Mega Charizard Y（超級噴火龍Y）",
+            "types": [
+              "fire",
+              "flying"
+            ],
+            "ability": "Drought（日照）",
+            "height_m": 1.7,
+            "weight_kg": 100.5,
+            "stats": {
+              "hp": 78,
+              "attack": 104,
+              "defense": 78,
+              "special_attack": 159,
+              "special_defense": 115,
+              "speed": 100,
+              "total": 634
+            },
+            "condition": "僅支援Mega的作品，需相應Charizardite Y。"
+          },
+          {
+            "form": "Gigantamax Charizard（超極巨化）",
+            "types": [
+              "fire",
+              "flying"
+            ],
+            "condition": "劍／盾持超極巨化因子的噴火龍才有G-Max Wildfire；不是永久進化，也不能套所有作品。"
+          }
+        ],
+        "game_scope_note": "GO的超級進化與極巨／超極巨取得及資源機制另列，不與主系列寶可夢持有石及Max Soup混用。"
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0006/",
+          "title": "台灣官方#0006噴火龍",
+          "type": "official_pokedex",
+          "version": "current",
+          "region": "Taiwan",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charizard",
+          "title": "Pokémon Database #006 能力與進化",
+          "type": "community_game_database",
+          "version": "Generations I–IX",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0006_1/",
+          "title": "台灣官方超級噴火龍X",
+          "type": "official_pokedex",
+          "version": "Mega X",
+          "region": "Taiwan",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0006_2/",
+          "title": "台灣官方超級噴火龍Y",
+          "type": "official_pokedex",
+          "version": "Mega Y",
+          "region": "Taiwan",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0006_3/",
+          "title": "台灣官方超極巨噴火龍",
+          "type": "official_pokedex",
+          "version": "Gigantamax",
+          "region": "Taiwan",
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "checked_at": "2026-12-06"
+    },
+    {
+      "key": "6:main-series:availability",
+      "national_id": 6,
+      "game": "main-series",
+      "topic": "availability",
+      "content": {
+        "display_name": "噴火龍 Charizard",
+        "coverage": "固定查核表G01–G19，19組逐組區分前階進化、直接捕捉、交換／轉入、不支援及DLC；未見證據的精確生成率不杜撰。",
+        "version_groups": [
+          {
+            "group": "G01",
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)"
+            ],
+            "availability": "evolve_or_trade",
+            "method": "真新鎮三選一選小火龍，升 Lv.16 成火恐龍，再升 Lv.36 成噴火龍；未選則相容交換。",
+            "limits": "沒有已核實本地直接野生噴火龍；第1代紅／綠／藍版本差異以當地版交換相容性為準。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G02",
+            "versions": [
+              "Yellow"
+            ],
+            "availability": "evolve_or_trade",
+            "method": "華藍市北方金球橋後，於 24 號道路取得一次性贈送小火龍，Lv.16／36 逐階進化；亦可交換。",
+            "limits": "贈送的是小火龍，不是噴火龍。",
+            "source_url": "https://pokemondb.net/pokedex/charmander/locations",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G03",
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "availability": "trade_or_evolve",
+            "method": "由相容第1代透過時光膠囊交換噴火龍或前階；同代交換、繁殖小火龍後進化亦可。",
+            "limits": "沒有已核實金／銀／水晶本地直接野生噴火龍；舊硬體連線現況不保證。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G04",
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald"
+            ],
+            "availability": "trade_or_evolve",
+            "method": "由火紅／葉綠等相容第3代交換噴火龍或前階；繁殖及逐階進化可得。",
+            "limits": "紅寶石／藍寶石／綠寶石未核實原生野生噴火龍，跨版來源須先可用。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G05",
+            "versions": [
+              "FireRed",
+              "LeafGreen"
+            ],
+            "availability": "evolve_or_trade",
+            "method": "真新鎮三選一小火龍，Lv.16→火恐龍、Lv.36→噴火龍；未選則交換。",
+            "limits": "沒有把小火龍初始來源記成直接噴火龍。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G06",
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum"
+            ],
+            "availability": "pal_park_trade_or_evolve",
+            "method": "取得全國圖鑑後，從相容GBA作品經221號道路帕爾公園單向移入噴火龍／前階，或第4代交換／孵蛋／進化。",
+            "limits": "帕爾公園是移入再捕獲，不等於神奧原生野生。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G07",
+            "versions": [
+              "HeartGold",
+              "SoulSilver"
+            ],
+            "availability": "postgame_gift_evolve_or_trade",
+            "method": "擊敗赤紅後於真新鎮大木博士處三選一領小火龍，再Lv.16／36進化；亦可相容交換或帕爾公園移入噴火龍。",
+            "limits": "贈送在後期；領到的不是噴火龍。",
+            "source_url": "https://pokemondb.net/pokedex/charmander/locations",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G08",
+            "versions": [
+              "Black",
+              "White"
+            ],
+            "availability": "transfer_trade_or_evolve",
+            "method": "通關並有全國圖鑑後，透過寶可傳送從相容第4代移入噴火龍／前階，或同代交換、繁殖並進化。",
+            "limits": "沒有已核實黑／白原生直接捕捉噴火龍。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G09",
+            "versions": [
+              "Black 2",
+              "White 2"
+            ],
+            "availability": "transfer_trade_or_evolve",
+            "method": "由相容第4代寶可傳送移入噴火龍／前階，或第5代交換／繁殖／進化。",
+            "limits": "歷史配信不當作現行可領途徑；沒有已核實本地野生噴火龍。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G10",
+            "versions": [
+              "X",
+              "Y"
+            ],
+            "availability": "gift_evolve_or_trade",
+            "method": "密阿雷市布拉塔諾博士贈送關都初始小火龍三選一，Lv.16／36進化；可相容交換。噴火龍持有對應石才可戰鬥中Mega X／Y。",
+            "limits": "博士贈送不是直接噴火龍；X／Y對應石及取得方法不能互換。",
+            "source_url": "https://www.serebii.net/xy/megaevolutions.shtml",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G11",
+            "versions": [
+              "Omega Ruby",
+              "Alpha Sapphire"
+            ],
+            "availability": "trade_bank_or_evolve",
+            "method": "由相容第6代交換或歷史 Bank 路線取得噴火龍／前階，前階可逐階進化；有對應石時可Mega。",
+            "limits": "歐米加紅寶石／阿爾法藍寶石沒有已核實本地通常野生噴火龍；Bank即時服務未核。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G12",
+            "versions": [
+              "Sun",
+              "Moon"
+            ],
+            "availability": "trade_bank_or_evolve",
+            "method": "由相容第7代交換或當時相容Bank路線取得噴火龍／前階，亦可培育進化。",
+            "limits": "不可把究極版島嶼掃描套到原日／月；Bank當前服務未核。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G13",
+            "versions": [
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "availability": "island_scan_evolve_or_trade",
+            "method": "週日美樂美樂島3號道路島嶼掃描捕捉小火龍，Lv.16／36進化；也可交換噴火龍。",
+            "limits": "掃描需QR點數；直接捕捉的是小火龍，不是噴火龍。",
+            "source_url": "https://pokemondb.net/pokedex/charmander/locations",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G14",
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "availability": "rare_sky_wild_evolve_go_park",
+            "method": "通關成為冠軍後，空中稀有遭遇可直接捕捉噴火龍；亦可從野生／贈送小火龍進化。已持有的關都噴火龍可由GO單向送至淺紅市GO Park並於園內重捕。",
+            "limits": "空中稀有遭遇不是常駐保證；GO Park須先到淺紅市並連結裝置。兩版均有上述路線；不把GO→HOME誤作GO Park。",
+            "source_url": "https://www.serebii.net/letsgopikachueevee/sky.shtml",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G15",
+            "versions": [
+              "Sword",
+              "Shield",
+              "Crown Tundra DLC"
+            ],
+            "availability": "raid_or_gift_evolve",
+            "method": "劍／盾可在Hammerlocke Hills指定極巨巢穴直接捕捉噴火龍、Lake of Outrage指定巢穴可遇超極巨噴火龍；鎧之孤島Fields of Honor／Challenge Beach／Loop Lagoon／Potbottom Desert另有指定巢穴。通關後丹帝家贈送小火龍可進化噴火龍；合資格個體可用鎧之孤島Max Soup取得超極巨化因子。",
+            "limits": "巢穴／輪替有門檻，非每次必出。超極巨化因子與一般極巨化不同，G-Max Wildfire只適用超極巨個體。",
+            "source_url": "https://www.serebii.net/pokedex-swsh/charizard/",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G16",
+            "versions": [
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "availability": "underground_starter_evolve_or_trade",
+            "method": "取得全國圖鑑後，地下大洞窟火山類生態空洞捕捉小火龍，Lv.16／36進化噴火龍；亦可相容交換。",
+            "limits": "捕獲對象是小火龍，未核實地下直接野生噴火龍。",
+            "source_url": "https://pokemondb.net/pokedex/charmander/locations",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G17",
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "availability": "unsupported",
+            "method": "《傳說 阿爾宙斯》不支援噴火龍進入圖鑑，不能以HOME轉入。",
+            "limits": "屬作品支援名單外，不是捕捉地點未知；配招不適用。",
+            "source_url": "https://pokemondb.net/pokedex/charizard",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G18",
+            "versions": [
+              "Scarlet",
+              "Violet",
+              "The Indigo Disk DLC"
+            ],
+            "availability": "home_trade_or_dlc_evolve",
+            "method": "朱／紫本篇可透過相容HOME或玩家交換取得噴火龍／前階；《藍之圓盤》提升Savanna Biome生物多樣性後可捕捉小火龍，Lv.16／36進化。",
+            "limits": "歷史最強團體戰屬限時活動，不能當本日常駐直接取得；DLC小火龍兩版適用且有前置。",
+            "source_url": "https://www.serebii.net/pokedex-sv/charizard/",
+            "source_status": "checked_2026-12-06"
+          },
+          {
+            "group": "G19",
+            "versions": [
+              "Legends: Z-A",
+              "Mega Dimension DLC"
+            ],
+            "availability": "base_evolve_dlc_direct",
+            "method": "《傳說Z-A》本篇可由Mable支線三選一小火龍或野生區域20小火龍逐階進化；《超次元爆湧》DLC異次元密阿雷飛行4★、火4★／5★區可直接遇見噴火龍。",
+            "limits": "本篇與DLC直接遭遇分開；異次元區星級與進度有門檻，精確生成率未核。",
+            "source_url": "https://www.serebii.net/pokedex-sv/charizard/",
+            "source_status": "checked_2026-12-06"
+          }
+        ],
+        "transfer_note": "跨世代舊服務／硬體與HOME支援依該代規則；沒有實測今日Bank或舊主機連線。GO Park直接轉入、捕捉關都噴火龍僅Let's Go適用。",
+        "form_availability_note": "Mega X／Y是支援作品持對應石的戰鬥形態；超極巨化僅劍／盾有因子及場地條件；朱／紫使用太晶化，不能把Mega或超極巨寫成其常規玩法。"
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/charizard",
+          "title": "Pokémon Database噴火龍歷代取得摘要",
+          "type": "community_game_database",
+          "version": "G01–G19",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charmander/locations",
+          "title": "Pokémon Database小火龍版本地點",
+          "type": "community_game_database",
+          "version": "G01–G19",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-swsh/charizard/",
+          "title": "Serebii劍盾噴火龍地點／巢穴",
+          "type": "community_game_database",
+          "version": "G15",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-sv/charizard/",
+          "title": "Serebii朱紫與Z-A噴火龍地點",
+          "type": "community_game_database",
+          "version": "G18–G19",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://www.serebii.net/letsgopikachueevee/sky.shtml",
+          "title": "Serebii Let's Go通關後空中遭遇",
+          "type": "community_game_database",
+          "version": "G14",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://support.pokemon.com/hc/en-us/articles/360001445363-How-do-I-link-games-and-transfer-Pok%C3%A9mon-from-Pok%C3%A9mon-GO-to-Pok%C3%A9mon-Let-s-Go-Pikachu-and-Pok%C3%A9mon-Let-s-Go-Eevee",
+          "title": "寶可夢支援：GO轉入Let's Go GO Park",
+          "type": "official_support",
+          "version": "G14",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://swordshield.pokemon.com/en-au/expansionpass/features/",
+          "title": "劍盾官方DLC Max Soup條件",
+          "type": "official_game_site",
+          "version": "G15",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-sv/charmander/",
+          "title": "Serebii小火龍SV／Z-A取得地點",
+          "type": "community_game_database",
+          "version": "G18–G19",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "checked_at": "2026-12-06"
+    },
+    {
+      "key": "6:main-series:moveset",
+      "national_id": 6,
+      "game": "main-series",
+      "topic": "moveset",
+      "content": {
+        "display_name": "噴火龍 Charizard",
+        "scope": "固定表G01–G19；提供各適用作品合法招式與劇情代表配置。社群建議，不宣稱賽季最優。",
+        "version_groups": [
+          {
+            "groups": [
+              "G01"
+            ],
+            "games": "紅／綠／藍",
+            "moves": [
+              "Flamethrower（噴射火焰；噴火龍Lv.46或合法前階保留）",
+              "Slash（劈開；Lv.36）",
+              "Dig（挖洞；TM28）",
+              "Fire Blast（大字爆炎；TM38）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "火系特殊輸出、一般物理與地面補盲；第1代單一Special，不套物特分家後的規則。",
+            "stage": "若用前階較早學火招須保留；本體Lv.46可學噴射火焰。紅／藍不寫Fly。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/1"
+          },
+          {
+            "groups": [
+              "G02"
+            ],
+            "games": "皮卡丘版",
+            "moves": [
+              "Flamethrower（噴射火焰）",
+              "Slash（劈開）",
+              "Dig（挖洞；TM28）",
+              "Fly（飛翔；HM02）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "劇情火系、一般與地面補盲及飛行移動用途。",
+            "stage": "皮卡丘版的飛翔相容性須與紅／藍分開；從贈送小火龍逐階培育。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/1"
+          },
+          {
+            "groups": [
+              "G03"
+            ],
+            "games": "金／銀／水晶",
+            "moves": [
+              "Flamethrower（噴射火焰）",
+              "Fly（飛翔；HM02）",
+              "Earthquake（地震；TM26）",
+              "Slash（劈開）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "火系特殊、飛行與地面物理補盲；第2代尚無現代物特分家。",
+            "stage": "先由交換或培育取得；本體／前階招式依學習階段保留。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/2"
+          },
+          {
+            "groups": [
+              "G04",
+              "G05"
+            ],
+            "games": "紅寶石／藍寶石／綠寶石、火紅／葉綠",
+            "moves": [
+              "Flamethrower（噴射火焰；等級／TM35）",
+              "Fly（飛翔；HM02）",
+              "Dragon Claw（龍爪；TM02）",
+              "Earthquake（地震；TM26）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "第3代火／龍以屬性判為特殊，飛行／地面為物理；適用劇情補盲。",
+            "stage": "豐緣需先交換；火紅／葉綠可由初始小火龍進化。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/3"
+          },
+          {
+            "groups": [
+              "G06",
+              "G07"
+            ],
+            "games": "鑽石／珍珠／白金、心金／魂銀",
+            "moves": [
+              "Flamethrower（噴射火焰；等級／TM35）",
+              "Air Slash（空氣斬）",
+              "Dragon Pulse（龍之波動；TM59）",
+              "Earthquake（地震；TM26）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "物特分家後火／飛／龍以特殊輸出為主，地震補盲但為物理。",
+            "stage": "空氣斬若本體Lv.1招式需依該作回憶／前階取得規則補學；沒有把四招當成升級即可同時自動學齊。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/4"
+          },
+          {
+            "groups": [
+              "G08",
+              "G09"
+            ],
+            "games": "黑／白、黑2／白2",
+            "moves": [
+              "Flamethrower（噴射火焰；Lv.47或TM35）",
+              "Air Slash（空氣斬；本體Lv.1回憶）",
+              "Dragon Claw（龍爪；TM02）",
+              "Earthquake（地震；TM26）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "火／飛雙屬輸出與龍、地面補盲，劇情隊伍使用；不是當季競技排名。",
+            "stage": "先從相容作品轉入／交換；Lv.1招式可能須用招式回憶，火恐龍保留招式可依來源個體調整。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/5"
+          },
+          {
+            "groups": [
+              "G10",
+              "G11"
+            ],
+            "games": "X／Y、歐米加紅寶石／阿爾法藍寶石",
+            "moves": [
+              "Flamethrower（噴射火焰）",
+              "Air Slash（空氣斬）",
+              "Dragon Claw（龍爪）",
+              "Earthquake（地震）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "普通噴火龍劇情混合輸出；Mega X偏物理、Mega Y偏特攻，須先取得對應石。",
+            "stage": "噴火龍取得及石頭依版本分開；不得把普通本體火／飛屬性寫成Mega X火／龍。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/6"
+          },
+          {
+            "groups": [
+              "G10",
+              "G11"
+            ],
+            "games": "X／Y、歐米加紅寶石／阿爾法藍寶石",
+            "moves": [
+              "Flare Blitz（閃焰衝鋒；高等級／回憶）",
+              "Dragon Claw（龍爪）",
+              "Earthquake（地震）",
+              "Dragon Dance（龍之舞；合法培育前階取得）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "Mega X硬爪物理進攻示例；龍之舞須由合適的遺傳／前階來源建立合法個體。",
+            "stage": "需持Charizardite X並在可Mega的對戰中使用；非所有新得到噴火龍都已有龍之舞。",
+            "form": "mega_x",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/6"
+          },
+          {
+            "groups": [
+              "G10",
+              "G11"
+            ],
+            "games": "X／Y、歐米加紅寶石／阿爾法藍寶石",
+            "moves": [
+              "Flamethrower（噴射火焰）",
+              "Air Slash（空氣斬）",
+              "Solar Beam（日光束；TM22）",
+              "Heat Wave（熱風；本體回憶／合法來源）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "Mega Y日照特攻與日光束補水岩地面，熱風可供一般雙打。",
+            "stage": "需持Charizardite Y；日照僅Mega Y有效。",
+            "form": "mega_y",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/6"
+          },
+          {
+            "groups": [
+              "G12",
+              "G13"
+            ],
+            "games": "太陽／月亮、究極之日／究極之月",
+            "moves": [
+              "Flamethrower（噴射火焰）",
+              "Air Slash（空氣斬）",
+              "Dragon Pulse（龍之波動）",
+              "Earthquake（地震）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "一般劇情混合補盲；若該版本實際取得Mega石才用Mega對應配置，不能無條件套用。",
+            "stage": "《究極》版可從島嶼掃描小火龍培育；《日／月》需交換／轉入。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/7"
+          },
+          {
+            "groups": [
+              "G14"
+            ],
+            "games": "Let's Go皮卡丘／伊布",
+            "moves": [
+              "Flamethrower（噴射火焰；Lv.54）",
+              "Wing Attack（翅膀攻擊；進化時）",
+              "Dig（挖洞；TM10）",
+              "Will-O-Wisp（鬼火；TM11）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "劇情火系主攻、飛行打點與地面補盲／灼傷；可依可得Mega石變X或Y。",
+            "stage": "本作無一般特性與攜帶道具；不可搬用SM的TM編號或Mega能力效果。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/7"
+          },
+          {
+            "groups": [
+              "G15"
+            ],
+            "games": "劍／盾及DLC",
+            "moves": [
+              "Flamethrower（噴射火焰；Lv.30）",
+              "Air Slash（空氣斬；進化時）",
+              "Dragon Pulse（龍之波動；TR）",
+              "Heat Wave（熱風；回憶／TR）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "火／飛特攻；極巨化時火系招轉Max Flare，具超極巨因子的噴火龍火系招轉G-Max Wildfire。",
+            "stage": "普通噴火龍不能使用G-Max Wildfire；Max Soup或具因子個體／可極巨場地條件要滿足。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/8"
+          },
+          {
+            "groups": [
+              "G16"
+            ],
+            "games": "晶燦鑽石／明亮珍珠",
+            "moves": [
+              "Flamethrower（噴射火焰；Lv.30）",
+              "Air Slash（空氣斬；進化時）",
+              "Dragon Claw（龍爪；TM02）",
+              "Heat Wave（熱風；回憶）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "劇情火／飛輸出與龍屬補盲，沒有極巨或Mega。",
+            "stage": "地下大洞窟小火龍在解鎖全國圖鑑後取得；本體Lv.1熱風如需補學依回憶機制。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/8"
+          },
+          {
+            "groups": [
+              "G18"
+            ],
+            "games": "朱／紫及藍之圓盤",
+            "moves": [
+              "Flamethrower（噴射火焰；Lv.30）",
+              "Air Slash（空氣斬；進化時）",
+              "Dragon Pulse（龍之波動；TM115）",
+              "Heat Wave（熱風；本體回憶／TM118）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "火／飛特攻與龍補盲；太晶化依實際太晶屬性調整抗性與輸出，不是Mega／超極巨。",
+            "stage": "藍之圓盤可培育小火龍；歷史最強團體戰不是當期固定來源。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/9"
+          },
+          {
+            "groups": [
+              "G19"
+            ],
+            "games": "傳說Z-A及超次元爆湧",
+            "moves": [
+              "Flamethrower（噴射火焰；Lv.30）",
+              "Air Slash（空氣斬；進化時）",
+              "Dragon Claw（龍爪；TM02）",
+              "Fire Blast（大字爆炎；進化時／TM38）"
+            ],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "即時動作戰鬥以火、飛、龍打點搭配；有相應石時Mega X偏物理、Mega Y偏特殊，依形態調整招式。",
+            "stage": "Z-A以招式冷卻與走位為主，不能套一般回合制配速；本作不繁殖，沒有把龍之舞遺傳方案套入。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/9"
+          },
+          {
+            "groups": [
+              "G17"
+            ],
+            "games": "傳說阿爾宙斯",
+            "moves": [],
+            "mode": "劇情單打／適用時一般雙打代表方案",
+            "use": "不適用：本作不支援噴火龍。",
+            "stage": "不可用HOME轉入噴火龍，因此沒有本作合法配招。",
+            "form": "regular",
+            "recommendation_type": "builder_story_example_not_seasonal_competitive_ranking",
+            "source_url": "https://pokemondb.net/pokedex/charizard/moves/8"
+          }
+        ],
+        "form_mechanics": "Mega X／Y在支援作品持對應石；Let's Go無一般特性／攜帶道具。劍盾普通極巨與超極巨因子／G-Max Wildfire有別。朱紫太晶化，Z-A動作戰鬥另列。",
+        "ability_item_nature_ev_note": "第1代無特性／性格／EV分配現代格式。第3代起普通特攻劇情可用猛火＋偏特攻性格與特攻／速度努力值；Mega X物理路線改偏攻擊／速度並需合法龍之舞前階；Mega Y特攻路線可偏特攻／速度。這是建設者示範，不是每版必須精確配置。"
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/charizard/moves/1",
+          "title": "Charizard第1代招式表",
+          "type": "community_game_database",
+          "version": "G01–G02",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charizard/moves/2",
+          "title": "Charizard第2代招式表",
+          "type": "community_game_database",
+          "version": "G03",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charizard/moves/3",
+          "title": "Charizard第3代招式表",
+          "type": "community_game_database",
+          "version": "G04–G05",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charizard/moves/4",
+          "title": "Charizard第4代招式表",
+          "type": "community_game_database",
+          "version": "G06–G07",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charizard/moves/5",
+          "title": "Charizard第5代招式表",
+          "type": "community_game_database",
+          "version": "G08–G09",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charizard/moves/6",
+          "title": "Charizard第6代招式表",
+          "type": "community_game_database",
+          "version": "G10–G11",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charizard/moves/7",
+          "title": "Charizard第7代與Let's Go招式表",
+          "type": "community_game_database",
+          "version": "G12–G14",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charizard/moves/8",
+          "title": "Charizard劍盾／BDSP／PLA招式表",
+          "type": "community_game_database",
+          "version": "G15–G17",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/charizard/moves/9",
+          "title": "Charizard朱紫／Z-A招式表",
+          "type": "community_game_database",
+          "version": "G18–G19",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://swordshield.pokemon.com/en-au/gameplay/gigantamax/",
+          "title": "劍盾官方超極巨與專屬招式機制",
+          "type": "official_game_site",
+          "version": "G15",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "checked_at": "2026-12-06"
+    },
+    {
+      "key": "6:pokemon-go:capture",
+      "national_id": 6,
+      "game": "pokemon-go",
+      "topic": "capture",
+      "content": {
+        "display_name": "噴火龍 Charizard",
+        "region": "Taiwan",
+        "current_availability": "截至2026-12-06，已持有火恐龍者可使用100顆小火龍糖果進化噴火龍；若從小火龍開始需先25顆進化火恐龍，再100顆進化噴火龍。台灣當期噴火龍直接野外／孵蛋／團體戰／調查／極巨戰輪替缺官方或實機逐種證據，維持未知，不把過去紀錄當本日保證。",
+        "evolution": "小火龍→火恐龍25顆同系糖果；火恐龍→噴火龍100顆。",
+        "channels": {
+          "wild": "Serebii列物種曾可野外取得；2026-12-06台灣是否生成未核實。",
+          "eggs": "Serebii物種頁標Not in Eggs；當期蛋池無實機逐檔核驗，不能據此保證所有活動永無孵蛋。",
+          "raids": "歷史噴火龍／超級噴火龍團體戰可查，2026-12-06台灣輪替未核實。",
+          "research": "物種頁列過去特殊／限時調查遭遇；若非帳戶已持有舊調查，不視作今日新取得保證。",
+          "max_battles": "歷史超極巨噴火龍在Power Spot極巨戰登場；當期是否輪替未核實。",
+          "evolution": "持有火恐龍及100顆同系糖果可進化，與當季直接出現分開。"
+        },
+        "historical_confirmed": [
+          {
+            "route": "2026-09護目鏡服裝火恐龍進化",
+            "status": "ended",
+            "period": "2026-09-16–2026-09-22",
+            "detail": "官方公告確認服裝小火龍25糖→火恐龍，再100糖→噴火龍；活動已結束，不代表現在能直接領取。",
+            "source": "https://pokemongo.com/en/news/pokemon-horizons-celebration-event-2026?pubDate=20260902"
+          },
+          {
+            "route": "2026年9月亞太30週年超極巨戰",
+            "status": "ended",
+            "detail": "官方歷史活動列超極巨噴火龍極巨對戰；不是本日輪替。",
+            "source": "https://pokemongo.com/news/event-apac-30th-anniversary-2026"
+          }
+        ],
+        "future_announced": [
+          {
+            "route": "小火龍野外活動→培育進化",
+            "period": "2026-12-08 10:00–2026-12-14 20:00 local",
+            "status": "future_at_check_date",
+            "detail": "官方預告小火龍野外出現；未公告噴火龍直接野外／團體戰，亦非12/6現況。",
+            "source": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026"
+          }
+        ],
+        "mega": {
+          "forms": [
+            "Mega Charizard X",
+            "Mega Charizard Y"
+          ],
+          "condition": "只有已持有噴火龍且取得對應的超級能量才可首次超級進化；2026官方規則分X與Y能量。超級團體戰與曾超級進化後同行夥伴可作能量來源，實際輪替與獎勵依當期。",
+          "source": "https://pokemongo.com/news/more-mega-updates-2026"
+        },
+        "max_forms": {
+          "dynamax": "極巨個體須沿極巨玩法來源取得，普通噴火龍不因一般進化自動成極巨個體。",
+          "gigantamax": "超極巨噴火龍由指定Power Spot極巨戰捕捉；有專屬G-Max招式，與超級進化不同。",
+          "source": "https://pokemongo.com/en/max-pokemon-battle"
+        },
+        "verification_required": [
+          "若要宣稱台灣當期噴火龍直接出現，需官方當期輪替或帳戶內對應遊戲證據。",
+          "活動特殊服裝、暗影、極巨／超極巨形態不可與一般進化互換。"
+        ]
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/006.shtml",
+          "title": "Serebii GO #006 歷史取得／蛋／極巨",
+          "type": "community_game_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemongo.com/news/pokemon-champions-celebration-event-2026",
+          "title": "GO官方2026-12-08小火龍活動預告",
+          "type": "official_event",
+          "version": "2026-12-08–14",
+          "region": "global/local time",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemongo.com/en/news/pokemon-horizons-celebration-event-2026?pubDate=20260902",
+          "title": "GO官方2026地平線活動服裝進化",
+          "type": "official_historical_event",
+          "version": "2026-09",
+          "region": "global",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemongo.com/news/event-apac-30th-anniversary-2026",
+          "title": "GO官方亞太30週年超極巨噴火龍歷史場次",
+          "type": "official_historical_event",
+          "version": "2026-09",
+          "region": "APAC",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemongo.com/news/more-mega-updates-2026",
+          "title": "GO官方Mega能量X／Y分流",
+          "type": "official_mechanics",
+          "version": "2026",
+          "region": "global",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemongo.com/en/max-pokemon-battle",
+          "title": "GO官方極巨／超極巨玩法",
+          "type": "official_mechanics",
+          "version": "current",
+          "region": "global",
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "checked_at": "2026-12-06"
+    },
+    {
+      "key": "6:pokemon-go:moveset",
+      "national_id": 6,
+      "game": "pokemon-go",
+      "topic": "moveset",
+      "content": {
+        "display_name": "噴火龍 Charizard",
+        "scope": "一般#0006噴火龍；限定／舊招、暗影／淨化、Mega X／Y、極巨與超極巨分開。招式與用途查核日2026-12-06；對戰平衡與盃賽會改。",
+        "fast_attacks_regular": [
+          "Fire Spin（火焰旋渦）",
+          "Air Slash（空氣斬）"
+        ],
+        "fast_attacks_limited_or_legacy": [
+          "Dragon Breath（龍息；歷史社群日限定）",
+          "Ember（火花；舊招）",
+          "Wing Attack（翅膀攻擊；舊招）"
+        ],
+        "charged_attacks_regular": [
+          "Fire Blast（大字爆炎）",
+          "Dragon Claw（龍爪）",
+          "Overheat（過熱）",
+          "Air Cutter（空氣利刃）"
+        ],
+        "charged_attacks_limited_or_legacy": [
+          "Blast Burn（爆炸烈焰；歷史社群日／指定活動限定）",
+          "Flamethrower（噴射火焰；舊招）"
+        ],
+        "legacy_note": "GO Hub完整可學列表混合現行及Legacy；其Legacy清單、Bulbapedia與Serebii分類交叉核對。一般招式學習器不得保證教會龍息、火花、翅膀攻擊或爆炸烈焰；菁英學習器通常可選相應舊／活動招式，但實際個體選單須當時遊戲內核實。",
+        "pve": {
+          "standard_recommended": [
+            "Fire Spin",
+            "Blast Burn（限定；缺此招可暫用Overheat）"
+          ],
+          "use": "火系團體戰／道館攻擊，依目標弱點與環境使用；GO Hub 2026模型排序僅作社群參考，不宣稱永久名次。",
+          "mega": "Mega X與Y可作火系團體戰輸出及同屬捕捉糖果支援，需X／Y相應能量；Mega Y特攻取向較強屬主系列敘述，GO以實際模型與對手為準。",
+          "max": "極巨／超極巨只在Max Battle適用；具超極巨能力的噴火龍可用G-Max Wildfire，並可培養Max Spirit／Guard，非普通團體戰招式。"
+        },
+        "pvp": {
+          "great": "一般賽制若CP符合可用Fire Spin＋Dragon Claw＋Blast Burn（限定）作火系壓力與龍爪補盲；依當季對手、盾與招式平衡，不保證排名。",
+          "ultra": "同樣可試Fire Spin／Dragon Breath（限定）＋Dragon Claw＋Blast Burn（限定），需核對CP、資源與當期賽制。",
+          "master": "本體即使可參戰，沒有證據稱當季頂級；優先依實際對手與可用資源判斷。",
+          "mega_restriction": "Mega形態是否可上場依特定Mega版聯盟規則；不能把通常GL／UL資格套Mega形態。"
+        },
+        "variant_moves_note": "暗影個體有Frustration（遷怒）及指定改招限制；淨化個體可有Return（報恩），不屬一般噴火龍通用招式。",
+        "other_use": "可作圖鑑收藏及Mega資源養成；極巨／超極巨個體屬另一玩法資格，不由一般噴火龍直接進化保證。",
+        "verification_required": [
+          "2026-12-06當季招式平衡與GO Hub／Serebii可更新；若需推薦當季聯盟排名另查當期賽制。",
+          "特殊招式實際Elite TM選單、既有個體招式與活動期間進化獎勵依遊戲內為準。"
+        ]
+      },
+      "status": "needs_review",
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/006.shtml",
+          "title": "Serebii GO #006 普通／活動招式、極巨",
+          "type": "community_moves_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/6/moves",
+          "title": "GO Hub #006 完整招式與團體戰模型",
+          "type": "community_moves_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://db.pokemongohub.net/tools/legacy-moves",
+          "title": "GO Hub Legacy招式清單",
+          "type": "community_moves_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://bulbapedia.bulbagarden.net/wiki/Charizard_(GO)",
+          "title": "Bulbapedia GO #006 舊招日期",
+          "type": "community_moves_database",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/2511-what-are-elite-tms/",
+          "title": "GO支援：菁英招式學習器",
+          "type": "official_support",
+          "version": "Pokémon GO",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemongo.com/news/community-day-december-2023",
+          "title": "GO官方歷史社群日進化龍息／爆炸烈焰",
+          "type": "official_historical_event",
+          "version": "2023-12",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemongo.com/news/more-mega-updates-2026",
+          "title": "GO官方2026 Mega能量X／Y",
+          "type": "official_mechanics",
+          "version": "2026",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        },
+        {
+          "url": "https://pokemongo.com/en/max-pokemon-battle",
+          "title": "GO官方極巨／超極巨",
+          "type": "official_mechanics",
+          "version": "current",
+          "region": "all",
+          "checked_at": "2026-12-06"
+        }
+      ],
+      "checked_at": "2026-12-06"
+    }
+  ],
+  "artworks": [
+    {
+      "national_id": 42,
+      "kind": "official_reference",
+      "asset": "assets/reference/042-golbat-official.png",
+      "blob_sha": "f71f7a5a682e9e4abc5dac573ef5c7bd41087f01",
+      "metadata_blob_sha": "c605dd98459e71a9ad473051148eeb89d3c37e3d",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/42.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 43,
+      "kind": "official_reference",
+      "asset": "assets/reference/043-oddish-official.png",
+      "blob_sha": "38a3f71472ad690e059d67f0587da2c589681f5c",
+      "metadata_blob_sha": "230eb670ba58a2d39695b94713b3f0fdc92774e0",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/43.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 44,
+      "kind": "official_reference",
+      "asset": "assets/reference/044-gloom-official.png",
+      "blob_sha": "d051c44f3927e31f5d4c764dc9c34b64db6f54a2",
+      "metadata_blob_sha": "6fcc8c44f0d792cfd173280b23f0be6c365e691b",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/44.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 45,
+      "kind": "official_reference",
+      "asset": "assets/reference/045-vileplume-official.png",
+      "blob_sha": "0118cf6bceca00273eeb0bd94debc99cfa419432",
+      "metadata_blob_sha": "a8b8c2d3d84a4980a34ba728f515ec358db6fb20",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/45.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 46,
+      "kind": "official_reference",
+      "asset": "assets/reference/046-paras-official.png",
+      "blob_sha": "87258e332ea12d82dec51e044b9ae43f0c23e1c0",
+      "metadata_blob_sha": "e0f216f4e08adef31e26adca50b516e0fc0c7b99",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/46.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 47,
+      "kind": "official_reference",
+      "asset": "assets/reference/047-parasect-official.png",
+      "blob_sha": "e9b96ca607370bc0f6d5026d582e62fc24165211",
+      "metadata_blob_sha": "dcd93ec4b47408d1048c474a6ee3f6c37c1410dd",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/47.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 48,
+      "kind": "official_reference",
+      "asset": "assets/reference/048-venonat-official.png",
+      "blob_sha": "0eb9d0714923fd0668b23e5a9175abdf44ed5300",
+      "metadata_blob_sha": "50cff3e75ae61f0762716ca3174828be5ada6987",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/48.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 49,
+      "kind": "official_reference",
+      "asset": "assets/reference/049-venomoth-official.png",
+      "blob_sha": "6eccb7440d000173ed68198510285054be7da6a5",
+      "metadata_blob_sha": "15416e3f2d36661b19559276d7b4fb3430382991",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/49.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 50,
+      "kind": "official_reference",
+      "asset": "assets/reference/050-diglett-official.png",
+      "blob_sha": "fc3e8137b222575f03383e1a820b16a9dfe45c1f",
+      "metadata_blob_sha": "9ee3124e29feb4b9e999a966cf4a5207b6e1bd10",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/50.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 51,
+      "kind": "official_reference",
+      "asset": "assets/reference/051-dugtrio-official.png",
+      "blob_sha": "80d4d5bb0904c0e5958787c168bbd5960fdfc797",
+      "metadata_blob_sha": "e79a11277fd66a1ed79a001756680c8cbcbdbe74",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/51.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-05 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-05",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/91fcba8/reviews/2026-12-05.md",
+        "quality_review_blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756"
+      }
+    },
+    {
+      "national_id": 52,
+      "kind": "official_reference",
+      "asset": "assets/reference/052-meowth-official.png",
+      "blob_sha": "a5034bc81122fa769b2aea02588eb8ab4fdeed8d",
+      "metadata_blob_sha": "23f6a1bfd580d46e7cc97fc27f650b47ef0dd0f3",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/52.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    },
+    {
+      "national_id": 53,
+      "kind": "official_reference",
+      "asset": "assets/reference/053-persian-official.png",
+      "blob_sha": "6192c9d8a766cd119ce8308767008cd7280c7318",
+      "metadata_blob_sha": "29b5f2dcd062fd5abe23871bb7c25ff62b53d197",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/53.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    },
+    {
+      "national_id": 54,
+      "kind": "official_reference",
+      "asset": "assets/reference/054-psyduck-official.png",
+      "blob_sha": "4609316faeb18bdc0fac0aa2c93994c5716fc41c",
+      "metadata_blob_sha": "f89ee53825e2f0c81e69f5321eb90793ad7bb86e",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/54.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    },
+    {
+      "national_id": 55,
+      "kind": "official_reference",
+      "asset": "assets/reference/055-golduck-official.png",
+      "blob_sha": "b7902ececa96a974d4ea3ccba4f037e72b918fbc",
+      "metadata_blob_sha": "fb21715d2f59d8072c784a363d711770ace69ad1",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/55.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    },
+    {
+      "national_id": 56,
+      "kind": "official_reference",
+      "asset": "assets/reference/056-mankey-official.png",
+      "blob_sha": "82d8f0b6748ac80c02f225dc58f6af0f68a0879a",
+      "metadata_blob_sha": "e1d191bdf7e037147bd7efa14d6bd6962dd09903",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/56.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    },
+    {
+      "national_id": 57,
+      "kind": "official_reference",
+      "asset": "assets/reference/057-primeape-official.png",
+      "blob_sha": "b1451740e0eae2b727969cd97b7c943e5c020d89",
+      "metadata_blob_sha": "3438452926d895e3b439a2529fa596ef9d2a3750",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/57.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    },
+    {
+      "national_id": 58,
+      "kind": "official_reference",
+      "asset": "assets/reference/058-growlithe-official.png",
+      "blob_sha": "3f2a0b43ceedbc2066028105210852001badf331",
+      "metadata_blob_sha": "c0590de36f9c51331001ae5c50eaf318d07ebb87",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/58.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    },
+    {
+      "national_id": 59,
+      "kind": "official_reference",
+      "asset": "assets/reference/059-arcanine-official.png",
+      "blob_sha": "b35ca181c43ef239bffbf1c8249b1b7357ee2c61",
+      "metadata_blob_sha": "01116f6473a4426ec59813444bf2ef219c2753cd",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/59.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    },
+    {
+      "national_id": 60,
+      "kind": "official_reference",
+      "asset": "assets/reference/060-poliwag-official.png",
+      "blob_sha": "94fc4d50c1ab017dac564f3f5f78d8ba98cee8bc",
+      "metadata_blob_sha": "f7467f41957c1b9857321f27be7a7d15cc667b53",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/60.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    },
+    {
+      "national_id": 61,
+      "kind": "official_reference",
+      "asset": "assets/reference/061-poliwhirl-official.png",
+      "blob_sha": "b0bb7b4d4eac427380b29a37d8d9d06fdd4156fb",
+      "metadata_blob_sha": "7953b85730570d91f6a5233e176642dc7951d081",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/61.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-07 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-07",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+        "quality_review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6"
+      }
+    }
+  ],
+  "guide_snapshot_batches": [
+    {
+      "national_id": 6,
+      "keys": [
+        "6:main:profile",
+        "6:main-series:availability",
+        "6:main-series:moveset",
+        "6:pokemon-go:capture",
+        "6:pokemon-go:moveset"
+      ],
+      "reviewed_guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+      "selected_at": "2026-12-08",
+      "review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/ef89540/reviews/2026-12-07.md",
+      "excluded_keys": [],
+      "note": "五篇逐 key 獨立審核通過；#0007 仍待審，不隨本批發布。"
+    }
+  ]
+}
