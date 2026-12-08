@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "pokemon": [
     {
       "id": 1,
@@ -737,6 +737,56 @@
         "fire"
       ],
       "updated_at": "2026-12-07"
+    },
+    {
+      "id": 79,
+      "name_zh": "Slowpoke",
+      "name_en": "Slowpoke",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": 80,
+      "name_zh": "Slowbro",
+      "name_en": "Slowbro",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": 81,
+      "name_zh": "Magnemite",
+      "name_en": "Magnemite",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": 82,
+      "name_zh": "Magneton",
+      "name_en": "Magneton",
+      "types": [
+        "electric",
+        "steel"
+      ],
+      "updated_at": "2026-12-08"
+    },
+    {
+      "id": 83,
+      "name_zh": "Farfetch’d",
+      "name_en": "Farfetch’d",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "updated_at": "2026-12-08"
     },
     {
       "id": 94,
