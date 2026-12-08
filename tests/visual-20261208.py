@@ -67,7 +67,7 @@ with sync_playwright() as playwright:
         for national_id in range(42, 62):
             card_image = page.locator(f'.poke[data-id="{national_id}"] img')
             card_image.scroll_into_view_if_needed()
-            assert card_image.evaluate('(el) => el.complete && el.naturalWidth > 0')
+            assert card_image.evaluate('(el) => el.decode().then(() => el.naturalWidth > 0)')
 
         for national_id in (42, 61):
             page.locator(f'.poke[data-id="{national_id}"]').click()
