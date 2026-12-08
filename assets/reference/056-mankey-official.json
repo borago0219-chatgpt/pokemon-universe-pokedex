@@ -1,0 +1,19 @@
+{
+  "national_id": 56,
+  "name": "猴怪",
+  "english_name": "mankey",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/056-mankey-official.png",
+  "format": "PNG",
+  "size_bytes": 101437,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/56.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "82d8f0b6748ac80c02f225dc58f6af0f68a0879a",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-02",
+  "generated_by_ai": false
+}
