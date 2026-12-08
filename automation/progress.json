@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "PokéVerse",
   "last_research_run": "2026-12-06",
-  "last_successful_write": "2026-12-07",
+  "last_successful_write": "2026-12-08",
   "daily_limits": {
     "max_distinct_national_ids": 1,
     "image_prompts_per_focus": 1,
@@ -481,6 +481,21 @@
       "fixed_scope_path": "reviews/006-fixed-scope-2026-12-05.md",
       "c8": "not_verified_visualization_backlog",
       "notes": "No new guide or image changes; no #007 research, main write, deployment or Visit."
+    },
+    {
+      "run_id": "2026-12-08-work-build-focus-transition-006-to-007",
+      "date": "2026-12-08",
+      "action": "advance_content_focus_after_fixed_scope_review",
+      "national_id": 6,
+      "next_national_id": 7,
+      "branch": "work/builder-main-rescue-20261126",
+      "branch_base_sha": "b01fe17c46d5d27e01cd05409f03787c29afa592",
+      "review_path": "reviews/2026-12-07.md",
+      "review_blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6",
+      "guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+      "content_checks": "C1-C7 passed; 5/5 #006 guides passed; major gaps 0",
+      "c8": "not_verified_technical_backlog_remains_with_visualization_role",
+      "fixed_scope_next": "reviews/007-fixed-scope-2026-12-07.md"
     }
   ],
   "blockers": [
@@ -517,95 +532,76 @@
     }
   ],
   "daily_focus": {
-    "date": "2026-12-07",
-    "national_id": 6,
-    "name_zh": "噴火龍",
-    "name_en": "Charizard",
+    "date": "2026-12-08",
+    "national_id": 7,
+    "name_zh": "傑尼龜",
+    "name_en": "Squirtle",
     "status": "incomplete",
     "completed": false,
-    "research_status": "five_fixed_scope_guides_saved_2026-12-06_awaiting_independent_review",
-    "image_status": "reference_artwork_quality_pass_2026-11-28_rights_separate",
+    "research_status": "fixed_scope_research_pending",
+    "image_status": "existing_reference_artwork_pending_same_sha_evidence_check",
     "preview_status": "not_verified_visualization_role",
-    "review_status": "awaiting_006_independent_report",
+    "review_status": "awaiting_007_independent_report",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C1–C5、C7：#006 五篇needs_review指南已保存於 guides blob 53ae2cbbfd5428d77a5be467f76d35fa15af0c41；截至2026-12-07建設分支 reviews/ 尚無對此blob的#006獨立逐key報告，不能判C1–C7通過或換#007。",
-      "C5 時效性：12/6資料已標台灣噴火龍當期直接野外／蛋／團體戰／調查／極巨輪替未知；按固定表屬可後續更新，不把歷史當現況。",
-      "C6：#006官方參考圖SHA 4c4fb9175e8eacfa83d4f64b47fdbb92cf09f902 的既有品質審核通過；非AI生成，第三方展示依據、存取與網站接線均未由建設者批准。",
-      "C8：#006私人網站驗收未驗證；#005 C8亦保留視覺化技術待辦，皆不可冒稱通過。"
+      "C1–C5、C7：#007尚無按事前固定表G01–G19及GO建立並獨立審核的指南。",
+      "C6：需核實#007已保存官方參考圖的實檔、metadata、固定SHA及既有品質審核；權利與展示另列。",
+      "C8：#007同內容版本私人網站驗收未驗證；不以此單項阻擋未來C1–C7通過後的隔日接力。"
     ],
-    "source_checked_at": "2026-12-06",
-    "selected_reason": "2026-12-07 讀回非main建設分支：#006 5篇指南仍是12/6固定blob 53ae2cbbfd5428d77a5be467f76d35fa15af0c41；reviews/最新為12/5 #005，無#006逐key獨立報告。C1–C7未能核實通過，故跨日沿用#006，不設#007。#005及#006 C8維持視覺化技術待辦。",
+    "source_checked_at": null,
+    "selected_reason": "2026-12-07獨立報告 reviews/2026-12-07.md 對#006固定guides blob 53ae2cbbfd5428d77a5be467f76d35fa15af0c41 判5/5篇通過、C1–C7通過且無critical/high；C8單獨未驗證留視覺化端。跨至12/8依序設#007，且已先讀007事前固定表v1。",
     "handoff": {
       "construction": {
-        "status": "awaiting_independent_006_fixed_blob_review",
-        "last_updated_at": "2026-12-07",
+        "status": "focus_set_fixed_scope_research_next",
+        "last_updated_at": "2026-12-08",
         "fixed_scope": {
-          "path": "reviews/006-fixed-scope-2026-12-05.md",
-          "blob_sha": "febf319eadd31a080ec36be65d19007659193882",
+          "path": "reviews/007-fixed-scope-2026-12-07.md",
+          "blob_sha": "a3d6afbccf6a643c4d193af7545433dfa5f5225e",
           "version": "v1",
-          "focus_id": 6,
+          "focus_id": 7,
           "branch": "work/builder-main-rescue-20261126"
         },
         "prior_review": {
-          "path": "reviews/2026-12-05.md",
-          "blob_sha": "e2f8a4c9b5e58981a24782535f04231f716df756",
-          "adjudicated_guide_blob_sha": "b8d690f16641956ffaef283528de9c6e964946ef",
-          "prior_focus_id": 5,
+          "path": "reviews/2026-12-07.md",
+          "blob_sha": "703f5986f9e9774cd982f447c9cee3ae4b8e20f6",
+          "adjudicated_guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
+          "prior_focus_id": 6,
           "c1_c7": "passed",
           "major_gaps": 0
         },
-        "guide_keys": [
-          "6:main:profile",
-          "6:main-series:availability",
-          "6:main-series:moveset",
-          "6:pokemon-go:capture",
-          "6:pokemon-go:moveset"
-        ],
-        "review_gap_keys_pending": [
-          "6:main:profile",
-          "6:main-series:availability",
-          "6:main-series:moveset",
-          "6:pokemon-go:capture",
-          "6:pokemon-go:moveset"
-        ],
-        "notes": "2026-12-07重讀固定表v1、指南blob、官方參考圖metadata及reviews/；僅見12/5 #005報告，無#006獨立審核。沿用12/6已查來源，不每日重查或擴張條件；未操作main/Visit/部署。",
-        "preview_test": "建設者不操作Visit、部署或網站驗收。",
-        "guide_blob_sha": "53ae2cbbfd5428d77a5be467f76d35fa15af0c41",
-        "guide_commit": "77a0d9de8723d478e63d22453da9dc5f90522fdc",
-        "version_group_count": 19,
-        "image_evidence": {
-          "path": "assets/reference/006-charizard-official.png",
-          "branch": "work/reference-artwork",
-          "blob_sha": "4c4fb9175e8eacfa83d4f64b47fdbb92cf09f902",
-          "metadata_path": "assets/reference/006-charizard-official.json",
-          "metadata_blob_sha": "8ec504453dfb61dda61f7e726bfbad023e4e16c0",
-          "quality_review": "reviews/2026-11-28.md",
-          "quality_status": "passed_existing_sha",
-          "generated_by_ai": false,
-          "publication_rights": "separate_not_approved_by_builder"
-        }
+        "guide_keys": [],
+        "review_gap_keys_pending": [],
+        "notes": "先依#007事前固定表研究，所有新攻略維持needs_review，不操作main/Visit/部署。",
+        "preview_test": "建設者不操作Visit、部署或網站驗收。"
       },
       "previous_focus_technical_backlog": {
-        "national_id": 5,
+        "national_id": 6,
         "section": "C8",
         "status": "unverified",
         "owner": "visualization",
-        "review_path": "reviews/2026-12-05.md",
-        "note": "#005 五篇內容已審通過，網站接線、登入後畫面與直接素材保護待視覺化端驗證。"
+        "review_path": "reviews/2026-12-07.md",
+        "note": "#006內容C1–C7通過，網站接線及私人預覽待視覺化端驗證。",
+        "prior_backlog": {
+          "national_id": 5,
+          "section": "C8",
+          "status": "unverified",
+          "owner": "visualization",
+          "review_path": "reviews/2026-12-05.md",
+          "note": "#005 五篇內容已審通過，網站接線、登入後畫面與直接素材保護待視覺化端驗證。"
+        }
       },
-      "next_day_action": "下個台灣日先核實#006獨立審核是否對固定guides blob 53ae2cbbfd5428d77a5be467f76d35fa15af0c41 逐key判定；有具體重大缺口則在原key修補並續#006。C1–C7全過且跨日才可考慮#007，實質研究前須讀#007事前固定表；#005/#006 C8留視覺化技術待辦。"
+      "next_day_action": "今日只研究#007；獨立審核後下個台灣日再核實是否接力。"
     },
     "completion_checks": {
-      "profile": "saved_pending_independent_review",
-      "main_series_availability": "G01_G19_saved_pending_independent_review",
-      "version_capture": "main_routes_saved_pending_independent_review",
-      "main_series_movesets": "G01_G19_legal_story_sets_saved_pending_independent_review",
-      "pokemon_go": "capture_moves_uses_saved_current_taiwan_direct_pool_unknown_pending_review",
-      "generated_or_saved_candidate_image": "official_reference_quality_pass_existing_sha_not_ai_generated_rights_separate",
-      "sources": "official_and_community_sources_checked_2026_12_06_pending_review",
+      "profile": "pending",
+      "main_series_availability": "pending",
+      "version_capture": "pending",
+      "main_series_movesets": "pending",
+      "pokemon_go": "pending",
+      "generated_or_saved_candidate_image": "pending_existing_reference_evidence",
+      "sources": "pending",
       "website_private_preview": "not_verified_visualization_technical",
-      "independent_review": "awaiting_006_report"
+      "independent_review": "awaiting_007_report"
     }
   },
   "focus_policy": {
@@ -619,8 +615,8 @@
     "on_unfinished_next_day": "carry_same_national_id unless only C8 technical preview check remains after C1-C7 and independent content review pass",
     "on_finished_same_day": "stop_without_selecting_next",
     "backfill_rule": "舊寶可夢因版本更新而需修訂時，只記入 update_backfill 待辦，保留原始主流程編號；三個主流程排程不得因此跳號或同日處理第二隻。回補需另行安排不破壞主流程的處理時段。",
-    "last_content_completed_national_id": 5,
-    "last_advanced_national_id": 5,
+    "last_content_completed_national_id": 6,
+    "last_advanced_national_id": 6,
     "advance_condition": "C1-C7 and independent content review pass; C8 alone may remain a tracked technical backlog under fixed-scope v2"
   }
 }
