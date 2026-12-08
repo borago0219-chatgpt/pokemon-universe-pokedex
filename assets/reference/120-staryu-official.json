@@ -1,0 +1,19 @@
+{
+  "national_id": 120,
+  "name": "海星星",
+  "english_name": "staryu",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/120-staryu-official.png",
+  "format": "PNG",
+  "size_bytes": 157316,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/120.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "f933d1c2e4f05b4a5fd0f1a1b73de0353f3cec41",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-08",
+  "generated_by_ai": false
+}

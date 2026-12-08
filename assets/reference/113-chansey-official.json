@@ -1,0 +1,19 @@
+{
+  "national_id": 113,
+  "name": "吉利蛋",
+  "english_name": "chansey",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/113-chansey-official.png",
+  "format": "PNG",
+  "size_bytes": 153542,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/113.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "ac8d37b8f34e958211a20b0efb4e83147955eb0d",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-08",
+  "generated_by_ai": false
+}

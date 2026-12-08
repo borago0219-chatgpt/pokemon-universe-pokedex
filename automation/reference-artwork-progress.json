@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -772,8 +772,78 @@
       "file": "assets/reference/111-rhyhorn-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/111.png",
       "sha": "3840b6cc848a5331d40a3aa1003e3388b3eb5a16"
+    },
+    {
+      "national_id": 112,
+      "name": "鑽角犀獸",
+      "file": "assets/reference/112-rhydon-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/112.png",
+      "sha": "fc06599d74a4b0386629f625f29a7f0a91870206"
+    },
+    {
+      "national_id": 113,
+      "name": "吉利蛋",
+      "file": "assets/reference/113-chansey-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/113.png",
+      "sha": "ac8d37b8f34e958211a20b0efb4e83147955eb0d"
+    },
+    {
+      "national_id": 114,
+      "name": "蔓藤怪",
+      "file": "assets/reference/114-tangela-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/114.png",
+      "sha": "6831cbd35913a7414a7d04dbf461ed37bd1d6a40"
+    },
+    {
+      "national_id": 115,
+      "name": "袋獸",
+      "file": "assets/reference/115-kangaskhan-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/115.png",
+      "sha": "7453e49804e6fc5503ff5675c639f1a385cd0489"
+    },
+    {
+      "national_id": 116,
+      "name": "墨海馬",
+      "file": "assets/reference/116-horsea-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/116.png",
+      "sha": "aec31e6eea420c10b29946c0166f1ba3238959f5"
+    },
+    {
+      "national_id": 117,
+      "name": "海刺龍",
+      "file": "assets/reference/117-seadra-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/117.png",
+      "sha": "17e4f807fc74b940515f26b76cc1b0df9d2ef61e"
+    },
+    {
+      "national_id": 118,
+      "name": "角金魚",
+      "file": "assets/reference/118-goldeen-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/118.png",
+      "sha": "f55a4da185b0f7aed95fd13f6af6f1506c15afb9"
+    },
+    {
+      "national_id": 119,
+      "name": "金魚王",
+      "file": "assets/reference/119-seaking-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/119.png",
+      "sha": "f12b0f57fe86a1e1cb4bc2e7e86f318fa78c9b4d"
+    },
+    {
+      "national_id": 120,
+      "name": "海星星",
+      "file": "assets/reference/120-staryu-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/120.png",
+      "sha": "f933d1c2e4f05b4a5fd0f1a1b73de0353f3cec41"
+    },
+    {
+      "national_id": 121,
+      "name": "寶石海星",
+      "file": "assets/reference/121-starmie-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/121.png",
+      "sha": "d46a630e498198dd1517ffeb6ed8041056a34c61"
     }
   ],
-  "next_national_id": 112,
+  "next_national_id": 122,
   "per_run": 10
 }

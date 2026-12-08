@@ -1,0 +1,19 @@
+{
+  "national_id": 117,
+  "name": "海刺龍",
+  "english_name": "seadra",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/117-seadra-official.png",
+  "format": "PNG",
+  "size_bytes": 127820,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/117.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "17e4f807fc74b940515f26b76cc1b0df9d2ef61e",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-08",
+  "generated_by_ai": false
+}
