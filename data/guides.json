@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06",
+  "updated_at": "2026-12-08",
   "guides": [
     {
       "key": "25:pokemon-go:capture",
@@ -6873,6 +6873,893 @@
         }
       ],
       "checked_at": "2026-12-06"
+    },
+    {
+      "national_id": 7,
+      "checked_at": "2026-12-08",
+      "status": "needs_review",
+      "key": "7:main:profile",
+      "game": "main",
+      "topic": "profile",
+      "content": {
+        "display_name": "傑尼龜 Squirtle",
+        "national_id": 7,
+        "name_zh": "傑尼龜",
+        "name_en": "Squirtle",
+        "name_ja": "ゼニガメ",
+        "category": "小龜寶可夢",
+        "types": [
+          "water"
+        ],
+        "height_m": 0.5,
+        "weight_kg": 9,
+        "abilities": {
+          "regular": [
+            "Torrent（激流）"
+          ],
+          "hidden": [
+            "Rain Dish（雨盤）"
+          ],
+          "mechanics_note": "第1／2代與Let's Go不套用現代一般特性；GO另有自己的機制。"
+        },
+        "base_stats_from_generation_2": {
+          "hp": 44,
+          "attack": 48,
+          "defense": 65,
+          "special_attack": 50,
+          "special_defense": 64,
+          "speed": 43,
+          "total": 314
+        },
+        "generation_1_stat_note": "第1代單一Special=50，不把第2代起的特攻50／特防64兩欄套回去。",
+        "evolution": "傑尼龜Lv.16→卡咪龜，卡咪龜Lv.36→水箭龜；GO改用糖果，另列。",
+        "forms": "傑尼龜本體無已核實地區型態／自身Mega／超極巨；Mega與超極巨屬進化後水箭龜，不能冒稱本體型態。",
+        "game_scope_note": "各作品贈送／DLC／轉入與合法招式各列。"
+      },
+      "sources": [
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0007/",
+          "title": "台灣寶可夢官方圖鑑#0007",
+          "type": "official_pokedex",
+          "version": "national",
+          "region": "Taiwan",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle",
+          "title": "Pokémon Database Squirtle species/statistics",
+          "type": "community_game_database",
+          "version": "multi_generation",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "national_id": 7,
+      "checked_at": "2026-12-08",
+      "status": "needs_review",
+      "key": "7:main-series:availability",
+      "game": "main-series",
+      "topic": "availability",
+      "content": {
+        "display_name": "傑尼龜 Squirtle",
+        "coverage": "依#007固定表G01–G19，19組逐組區分初始／贈送／野生／交換轉入／不支援與DLC；僅把有據條件列為事實，精確生成率未查不杜撰。",
+        "version_groups": [
+          {
+            "group": "G01",
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)"
+            ],
+            "availability": "starter_or_trade",
+            "method": "真新鎮大木博士處三選一領傑尼龜；未選則與相容第1代版本交換。",
+            "limits": "領到的是傑尼龜，無本地一般野生點；日版綠／藍與國際藍依版本區分。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G02",
+            "versions": [
+              "Yellow"
+            ],
+            "availability": "post_badge_gift_or_trade",
+            "method": "先打敗枯葉道館馬志士取得橘色徽章（Thunder Badge），再向枯葉市君莎領傑尼龜；亦可相容交換。",
+            "limits": "與Let's Go版的累計捕捉60隻門檻不同。",
+            "source_url": "https://www.serebii.net/yellow/Walkthrough/18-vermillion_city.shtml",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G03",
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "availability": "time_capsule_trade_or_breed",
+            "method": "從相容第1代用時光膠囊交換傑尼龜，或同代交換、以相容親代孵蛋。",
+            "limits": "無已核實本地野生點；舊硬體連線今日可行性未實測。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G04",
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald"
+            ],
+            "availability": "cross_game_trade_or_breed",
+            "method": "從《火紅／葉綠》等相容第3代作品交換傑尼龜／可孵蛋親代；跨作交換須完成相應連線前置。",
+            "limits": "三版本本篇未列一般原生野生傑尼龜。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G05",
+            "versions": [
+              "FireRed",
+              "LeafGreen"
+            ],
+            "availability": "starter_or_trade",
+            "method": "真新鎮大木博士三選一領傑尼龜；未選則與相容作品交換或由相容親代孵蛋。",
+            "limits": "不是野生捕捉。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G06",
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum"
+            ],
+            "availability": "pal_park_transfer_trade_or_breed",
+            "method": "先取得全國圖鑑，再由相容GBA卡匣經221號道路帕爾公園單向移入並在園內接收；也可第4代交換或孵蛋。",
+            "limits": "帕爾公園為跨代移入，不是神奧原生野生。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G07",
+            "versions": [
+              "HeartGold",
+              "SoulSilver"
+            ],
+            "availability": "postgame_gift_or_trade",
+            "method": "擊敗赤紅後，於真新鎮大木博士處三選一領傑尼龜；也可相容交換或孵蛋。",
+            "limits": "這是後期贈送；不是起始三選一。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G08",
+            "versions": [
+              "Black",
+              "White"
+            ],
+            "availability": "poke_transfer_trade_or_breed",
+            "method": "通關且取得全國圖鑑後，經寶可傳送由相容第4代移入，或同代交換／孵蛋。",
+            "limits": "沒有已核實本地野生傑尼龜。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G09",
+            "versions": [
+              "Black 2",
+              "White 2"
+            ],
+            "availability": "poke_transfer_trade_or_breed",
+            "method": "經寶可傳送由相容第4代移入，或第5代相容交換／孵蛋。",
+            "limits": "歷史配信不冒稱今日可領。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G10",
+            "versions": [
+              "X",
+              "Y"
+            ],
+            "availability": "sycamore_gift_or_trade",
+            "method": "密阿雷市與布拉塔諾博士對戰後，從關都三隻初始寶可夢中選傑尼龜；未選則交換／孵蛋。",
+            "limits": "博士贈送一次三選一；水箭龜Mega石屬進化後機制。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G11",
+            "versions": [
+              "Omega Ruby",
+              "Alpha Sapphire"
+            ],
+            "availability": "trade_bank_or_breed",
+            "method": "由相容第6代交換傑尼龜／親代，或使用當年相容Bank轉入；可孵蛋。",
+            "limits": "未列豐緣本篇一般野生點；Bank現行服務未實測。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G12",
+            "versions": [
+              "Sun",
+              "Moon"
+            ],
+            "availability": "trade_bank_or_breed",
+            "method": "由相容第7代交換或當年相容Bank路線轉入傑尼龜／親代並孵蛋。",
+            "limits": "原《日／月》不可套用《究極》版星期一島嶼掃描；Bank現況未核。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G13",
+            "versions": [
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "availability": "monday_island_scan",
+            "method": "累積100 QR點，星期一在美樂美樂島海繞洞窟（Seaward Cave）啟動島嶼掃描，找Lv.12傑尼龜捕捉；亦可交換。",
+            "limits": "島嶼掃描與一般野生遇敵不同，期限／點數須依遊戲規則；不以搜尋結果的100%誤寫一般出現率。",
+            "source_url": "https://www.serebii.net/ultrasunultramoon/islandscan.shtml",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G14",
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "availability": "wild_gift_or_go_park",
+            "method": "兩版於24／25號道路、雙子島有野生遭遇；枯葉市君莎在玩家累計捕捉至少60隻後贈送Lv.16傑尼龜。亦可將GO的傑尼龜單向送入淺紅市GO Park並重捕。",
+            "limits": "贈送門檻與黃版橘色徽章不同；野生點不保證每次刷出，GO Park須先解鎖園區並完成連結。",
+            "source_url": "https://www.serebii.net/letsgopikachueevee/gift.shtml",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G15",
+            "versions": [
+              "Sword",
+              "Shield",
+              "Isle of Armor DLC"
+            ],
+            "availability": "dojo_gift_trade_or_home",
+            "method": "持《鎧之孤島》DLC，在馬師傅武館完成第一試煉後，從妙蛙種子與傑尼龜中二選一領取；亦可相容交換／HOME轉入。",
+            "limits": "劍盾本篇不可把鎧島贈送說成基礎版原生野生。超極巨因子只關乎進化後水箭龜。",
+            "source_url": "https://www.serebii.net/swordshield/gift.shtml",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G16",
+            "versions": [
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "availability": "national_dex_underground_wild",
+            "method": "取得全國圖鑑後，於地下大洞窟泉源空洞、河岸空洞或靜水空洞捕捉；亦可相容交換。",
+            "limits": "兩版均可；地下捕捉需後期解鎖，未核實精確刷新率。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G17",
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "availability": "unsupported",
+            "method": "作品不支援傑尼龜，亦不可用HOME將其帶入。",
+            "limits": "不適用本作捕捉與配招，不等於地點未知。",
+            "source_url": "https://pokemondb.net/pokedex/squirtle",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G18",
+            "versions": [
+              "Scarlet",
+              "Violet",
+              "The Indigo Disk DLC"
+            ],
+            "availability": "home_trade_or_terarium_wild",
+            "method": "朱／紫相容HOME轉入或玩家交換可取得；持《藍之圓盤》後進入藍莓學園聯盟社，以3,000 BP解鎖峽谷生態區生物多樣性，於峽谷區野外尋找傑尼龜。",
+            "limits": "本篇與DLC野生分開；未解鎖峽谷升級不可將其列為通常野生。",
+            "source_url": "https://www.serebii.net/scarletviolet/terariumstarters.shtml",
+            "source_status": "checked_2026-12-08"
+          },
+          {
+            "group": "G19",
+            "versions": [
+              "Legends: Z-A",
+              "Mega Dimension DLC"
+            ],
+            "availability": "mable_gift_wild_zone_20_dlc",
+            "method": "本篇支線22〈A Call from Mable〉：主線8進度解鎖、圖鑑登錄30隻後於研究所三選一領Lv.5傑尼龜；主線39解鎖第20野生區亦可捕捉。《超次元爆湧》DLC另有水屬性2★異次元野生區傑尼龜。",
+            "limits": "本篇支線與野生區、DLC分開；《超次元爆湧》需先通關Z-A主線並推進DLC，異次元區星級／時限按實際遭遇，未推定必定刷出。",
+            "source_url": "https://www.serebii.net/legendsz-a/sidemissions/acallfrommable.shtml",
+            "source_status": "checked_2026-12-08"
+          }
+        ],
+        "transfer_note": "早代時光膠囊、帕爾公園、寶可傳送與Bank／HOME是不同世代機制；舊連線與Bank當前可用性未實測。GO Park僅Let's Go單向移入並重捕。",
+        "form_availability_note": "傑尼龜自身非Mega或超極巨形態；水箭龜的Mega／Gmax資格不可套用到#007。"
+      },
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle",
+          "title": "Pokémon Database Squirtle version location summary",
+          "type": "community_game_database",
+          "version": "G01-G17",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.serebii.net/yellow/Walkthrough/18-vermillion_city.shtml",
+          "title": "Serebii Yellow Vermilion gift",
+          "type": "community_game_guide",
+          "version": "G02",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.serebii.net/ultrasunultramoon/islandscan.shtml",
+          "title": "Serebii USUM Island Scan",
+          "type": "community_game_database",
+          "version": "G13",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.serebii.net/letsgopikachueevee/gift.shtml",
+          "title": "Serebii Let's Go gifts",
+          "type": "community_game_database",
+          "version": "G14",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.serebii.net/swordshield/gift.shtml",
+          "title": "Serebii Sword/Shield gifts",
+          "type": "community_game_database",
+          "version": "G15",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.serebii.net/scarletviolet/terariumstarters.shtml",
+          "title": "Serebii Terarium starters",
+          "type": "community_game_database",
+          "version": "G18",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.serebii.net/legendsz-a/sidemissions/acallfrommable.shtml",
+          "title": "Serebii Z-A Mable gift unlock",
+          "type": "community_game_database",
+          "version": "G19",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.serebii.net/legendsz-a/wildzones.shtml",
+          "title": "Serebii Z-A Wild Zone 20 unlock",
+          "type": "community_game_database",
+          "version": "G19",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.serebii.net/legendsz-a/hyperspacewildzone/water.shtml",
+          "title": "Serebii Z-A Mega Dimension Water zones",
+          "type": "community_game_database",
+          "version": "G19",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://legends.pokemon.com/en-ca/news/mega-dimension-launch",
+          "title": "官方Z-A超次元爆湧DLC發售及主線前置",
+          "type": "official_announcement",
+          "version": "G19",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "national_id": 7,
+      "checked_at": "2026-12-08",
+      "status": "needs_review",
+      "key": "7:main-series:moveset",
+      "game": "main-series",
+      "topic": "moveset",
+      "content": {
+        "display_name": "傑尼龜 Squirtle",
+        "scope": "G01–G19適用作品的本體合法招式範例；依世代／Let's Go／Z-A機制分組。社群招式資料與建設者劇情示例，不代表官方或當季競技排名。",
+        "version_groups": [
+          {
+            "groups": [
+              "G01",
+              "G02"
+            ],
+            "games": "紅／綠／藍、皮卡丘版",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Body Slam（泰山壓頂；TM08）",
+              "Hydro Pump（水炮；傑尼龜延後進化至Lv.42可學）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "第1代水／冰均用單一Special，岩地火對手用衝浪；水炮高威力低命中。",
+            "stage": "若在Lv.16進化成卡咪龜，勿把傑尼龜Lv.42直接學招當作自動保留；TM/HM需各作取得。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/1"
+          },
+          {
+            "groups": [
+              "G03"
+            ],
+            "games": "金／銀／水晶",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Icy Wind（冰凍之風；TM16）",
+              "Bite（咬住；傑尼龜Lv.18，需延後進化或由合法來源帶入）",
+              "Protect（守住；TM17或傑尼龜Lv.28）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "第2代水／冰／惡按屬性判特殊；守住用於回合判斷。",
+            "stage": "交換／孵蛋先取得；若要求本體Lv.18咬住須延後Lv.16進化。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/2"
+          },
+          {
+            "groups": [
+              "G04",
+              "G05"
+            ],
+            "games": "紅寶石／藍寶石／綠寶石、火紅／葉綠",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Bite（咬住；傑尼龜Lv.18，延後進化）",
+              "Protect（守住；TM17或Lv.28）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "第3代水／冰／惡仍按屬性判特殊，適合劇情打點。",
+            "stage": "豐緣先跨作交換；想要本體18級咬住須延後進化，HM/TM需取得。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/3"
+          },
+          {
+            "groups": [
+              "G06",
+              "G07"
+            ],
+            "games": "鑽石／珍珠／白金、心金／魂銀",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Bite（咬住；Lv.16，延後進化或合法前階保留）",
+              "Protect（守住；TM17或Lv.22）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "第4代後物特分家：咬住是物理，衝浪與冰凍光束特殊；雙打衝浪會涉及隊友，需注意。",
+            "stage": "Pal Park／贈送取得途徑分開；保留傑尼龜學招需依進化時點。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/4"
+          },
+          {
+            "groups": [
+              "G08",
+              "G09"
+            ],
+            "games": "黑／白、黑2／白2",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Water Pulse（水之波動；傑尼龜Lv.25，延後進化）",
+              "Protect（守住；TM17或Lv.22）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "劇情特殊水系與冰系補盲；守住可供雙打節奏。",
+            "stage": "先轉入／交換；想以傑尼龜Lv.25學水之波動須延後Lv.16進化。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/5"
+          },
+          {
+            "groups": [
+              "G10",
+              "G11"
+            ],
+            "games": "X／Y、歐米加紅寶石／阿爾法藍寶石",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Water Pulse（水之波動；傑尼龜Lv.25或合法TM／導師依作品）",
+              "Protect（守住；TM17）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "特殊水系／冰系劇情補盲；雙打衝浪會打隊友，需配隊。",
+            "stage": "XY博士贈送，ORAS先交換；若靠傑尼龜Lv.25學招須延後進化。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/6"
+          },
+          {
+            "groups": [
+              "G12",
+              "G13"
+            ],
+            "games": "日／月、究極之日／究極之月",
+            "moves": [
+              "Scald（熱水；TM55）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；傑尼龜Lv.16，延後進化）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "熱水兼水系輸出與灼傷機會，守住供雙打；社群示例。",
+            "stage": "日／月須外部取得；究極版可島嶼掃描。TM按本代；無常駐Mega等本體型態。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/7"
+          },
+          {
+            "groups": [
+              "G14"
+            ],
+            "games": "Let's Go皮卡丘／伊布",
+            "moves": [
+              "Scald（熱水；TM29）",
+              "Bubble Beam（泡沫光線；傑尼龜Lv.27，延後進化）",
+              "Dig（挖洞；TM10）",
+              "Protect（守住；TM07）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "故事水系與地面補盲、守住；Let's Go無一般特性／攜帶道具。",
+            "stage": "若需要傑尼龜Lv.27泡沫光線，要延後進化；勿沿用日／月TM編號。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/7"
+          },
+          {
+            "groups": [
+              "G15"
+            ],
+            "games": "劍／盾及鎧之孤島",
+            "moves": [
+              "Water Pulse（水之波動；Lv.15）",
+              "Ice Beam（冰凍光束；TR）",
+              "Protect（守住；TM）",
+              "Shell Smash（破殼；傑尼龜Lv.27，延後進化）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "破殼提升進攻與速度但降低防禦；劇情及合法小盃個體示例。可極巨個體在相應場地以水招轉極巨水流。",
+            "stage": "需鎧島贈送／交換或轉入；Lv.27破殼要求延後進化或核實進化後回憶。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/8"
+          },
+          {
+            "groups": [
+              "G16"
+            ],
+            "games": "晶燦鑽石／明亮珍珠",
+            "moves": [
+              "Water Pulse（水之波動；Lv.15）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17或Lv.18）",
+              "Shell Smash（破殼；傑尼龜Lv.27，延後進化）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "物特分家後以特殊水／冰輸出，破殼作有風險強化。",
+            "stage": "取得全國圖鑑後才有本地野生；欲以傑尼龜Lv.27學破殼須延後進化。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/8"
+          },
+          {
+            "groups": [
+              "G18"
+            ],
+            "games": "朱／紫及藍之圓盤",
+            "moves": [
+              "Water Pulse（水之波動；Lv.15或TM11）",
+              "Chilling Water（冷水；TM22）",
+              "Protect（守住；TM07或Lv.18）",
+              "Shell Smash（破殼；傑尼龜Lv.27，延後進化）"
+            ],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "水招劇情輸出、冷水降低物攻、守住雙打節奏；太晶化依實際太晶屬性，不能當Mega。",
+            "stage": "峽谷生態區升級取得；破殼須延後進化或核實本作回憶，TM要取得。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/9"
+          },
+          {
+            "groups": [
+              "G19"
+            ],
+            "games": "傳說Z-A及超次元爆湧",
+            "moves": [
+              "Bubble Beam（泡沫光線；Lv.15）",
+              "Icy Wind（冰凍之風；Lv.20）",
+              "Flip Turn（快速折返；TM09）",
+              "Ice Beam（冰凍光束；TM13）"
+            ],
+            "mode": "即時動作戰鬥；傳統回合制單打／雙打不適用",
+            "use": "即時戰鬥水／冰打點並留意招式冷卻與走位，非回合制雙打配置。",
+            "stage": "要傑尼龜自身Lv.20冰凍之風可延後進化；本作不繁殖，不能引入遺傳招。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle/moves/9"
+          },
+          {
+            "groups": [
+              "G17"
+            ],
+            "games": "傳說阿爾宙斯",
+            "moves": [],
+            "mode": "劇情單打；雙打視作品是否提供該玩法及隊伍調整",
+            "use": "不適用：作品不支援傑尼龜。",
+            "stage": "無合法本作招式配置。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/squirtle"
+          }
+        ],
+        "form_mechanics": "第1–3代按屬性決定物特，第四代起依招式分類；Let's Go無普通特性／攜帶道具；劍盾才有極巨機制，朱紫為太晶化，Z-A為即時冷卻戰鬥。Mega／Gmax屬進化後水箭龜，不是傑尼龜本體配招。",
+        "ability_item_nature_ev_note": "早代無現代性格／EV格式。第3代後若作小盃代表，可選激流或合法雨盤、偏特攻或耐久性格，努力值依玩法分配；破殼路線偏特攻／速度但犧牲防禦。這是策略示例，作品不提供時不套用。"
+      },
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle/moves/1",
+          "title": "Pokémon Database Squirtle generation 1 learnset",
+          "type": "community_move_database",
+          "version": "generation_1",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle/moves/2",
+          "title": "Pokémon Database Squirtle generation 2 learnset",
+          "type": "community_move_database",
+          "version": "generation_2",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle/moves/3",
+          "title": "Pokémon Database Squirtle generation 3 learnset",
+          "type": "community_move_database",
+          "version": "generation_3",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle/moves/4",
+          "title": "Pokémon Database Squirtle generation 4 learnset",
+          "type": "community_move_database",
+          "version": "generation_4",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle/moves/5",
+          "title": "Pokémon Database Squirtle generation 5 learnset",
+          "type": "community_move_database",
+          "version": "generation_5",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle/moves/6",
+          "title": "Pokémon Database Squirtle generation 6 learnset",
+          "type": "community_move_database",
+          "version": "generation_6",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle/moves/7",
+          "title": "Pokémon Database Squirtle generation 7 learnset",
+          "type": "community_move_database",
+          "version": "generation_7",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle/moves/8",
+          "title": "Pokémon Database Squirtle generation 8 learnset",
+          "type": "community_move_database",
+          "version": "generation_8",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle/moves/9",
+          "title": "Pokémon Database Squirtle generation 9 learnset",
+          "type": "community_move_database",
+          "version": "generation_9",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "national_id": 7,
+      "checked_at": "2026-12-08",
+      "status": "needs_review",
+      "key": "7:pokemon-go:capture",
+      "game": "pokemon-go",
+      "topic": "capture",
+      "content": {
+        "display_name": "傑尼龜 Squirtle",
+        "region": "Taiwan",
+        "current_availability": "截至2026-12-08，已持有傑尼龜可留作圖鑑、培育或以25顆傑尼龜糖果進化卡咪龜；台灣當天野生／蛋／團體戰／調查／極巨對戰輪替未取得逐項官方或帳戶實證，狀態unknown，不能把歷史活動或其他地區預告當台灣現況。",
+        "evolution": "傑尼龜→卡咪龜25顆同系糖果；卡咪龜→水箭龜100顆。社群日限定加農水炮是在指定期間進化後的水箭龜招式，不是傑尼龜自身可學招。",
+        "channels": {
+          "wild": "歷史活動與物種資料證明曾野生出現；台灣12/8即時生成未知。",
+          "eggs": "物種資料列歷史蛋池；現行台灣蛋池未知，不保證今日可孵。",
+          "raids": "歷史傑尼龜／特殊服裝團體戰有資料；今日台灣輪替未知。",
+          "research": "歷史田野／特殊／限時調查曾獎勵傑尼龜；是否仍可領取依持有任務與當期公告。",
+          "max_battles": "歷史極巨傑尼龜Power Spot極巨對戰有官方公告；只有取得的極巨資格個體及其進化系可參加，普通個體不自動極巨。",
+          "rocket_shadow": "歷史暗影傑尼龜由GO火箭隊輪替；今日台灣輪替未知。"
+        },
+        "historical_confirmed": [
+          {
+            "route": "2023傑尼龜經典社群日",
+            "status": "ended",
+            "detail": "官方公告野生傑尼龜與活動進化水箭龜的加農水炮；已結束，非今日保證來源。",
+            "source": "https://pokemongo.com/news/community-day-classic-squirtle-july-2023"
+          },
+          {
+            "route": "2024極巨化首次推出",
+            "status": "historical",
+            "detail": "官方曾列極巨傑尼龜；當期極巨戰輪替另查。",
+            "source": "https://pokemongo.com/news/go-big-dynamax"
+          }
+        ],
+        "regional_future_notes": [
+          {
+            "route": "南半球2026/12–2027/1活動",
+            "status": "not_taiwan_current",
+            "detail": "官方限區活動的派對帽傑尼龜限時調查於12/21階段開放，不當作台灣12/8來源。",
+            "source": "https://pokemongo.com/news/pokemon-go-summer-splash-2026"
+          },
+          {
+            "route": "日本ANA藍活動",
+            "status": "future_at_check_date_not_taiwan",
+            "detail": "日本指定機場傑尼龜團體戰從12/11起；不是台灣12/8。",
+            "source": "https://pokemongo.com/en/news/2026_ana_blue"
+          }
+        ],
+        "verification_required": [
+          "台灣12/8直接取得池（野生、蛋、團體戰、田野調查、極巨戰、火箭隊）須當期官方或遊戲內證據。",
+          "服裝、暗影、極巨個體與普通傑尼龜取得及進化資格分開核對。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pokemongo.com/news/community-day-classic-squirtle-july-2023",
+          "title": "GO官方傑尼龜經典社群日",
+          "type": "official_announcement",
+          "version": "historical",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemongo.com/news/go-big-dynamax",
+          "title": "GO官方極巨化推出",
+          "type": "official_announcement",
+          "version": "historical",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemongo.com/news/pokemon-go-summer-splash-2026",
+          "title": "GO官方南半球限定活動",
+          "type": "official_announcement",
+          "version": "future_region_limited",
+          "region": "Southern Hemisphere",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemongo.com/en/news/2026_ana_blue",
+          "title": "GO官方日本ANA限定活動",
+          "type": "official_announcement",
+          "version": "future_region_limited",
+          "region": "Japan",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/007.shtml",
+          "title": "Serebii GO #007 event and move history",
+          "type": "community_game_database",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "national_id": 7,
+      "checked_at": "2026-12-08",
+      "status": "needs_review",
+      "key": "7:pokemon-go:moveset",
+      "game": "pokemon-go",
+      "topic": "moveset",
+      "content": {
+        "display_name": "傑尼龜 Squirtle",
+        "scope": "一般傑尼龜；暗影／淨化／極巨資格與進化後水箭龜限定招式分開。2026-12-08查核；對戰平衡會變。",
+        "fast_attacks_regular": [
+          "Bubble（泡泡）",
+          "Tackle（撞擊）"
+        ],
+        "charged_attacks_regular": [
+          "Aqua Jet（水流噴射）",
+          "Aqua Tail（水流尾）",
+          "Water Pulse（水之波動）"
+        ],
+        "charged_attacks_limited_or_legacy": "未在本體一般招式表核實有活動限定招；加農水炮屬水箭龜活動進化招，不能列為傑尼龜招式。",
+        "pve": {
+          "example": [
+            "Bubble",
+            "Aqua Tail"
+          ],
+          "use": "作一般水系道館／團體戰示例；GO Hub模型給此組合但未進化傑尼龜輸出有限，不宣稱頂級攻擊手。進化養成水箭龜通常更實用。"
+        },
+        "pvp": {
+          "little_cup": "若當期盃賽允許且CP符合，Bubble＋Aqua Tail／Aqua Jet可作社群代表配置；先核對當季規則與招式能量。",
+          "great": "CP符合時可參加開放超級聯盟，但不把其列當季高排名；可視對手實測。",
+          "ultra_master": "本體CP與角色定位限制強，不提供未經驗證的高階聯盟排名／最優配招。"
+        },
+        "variant_moves_note": "暗影傑尼龜可能有Frustration（遷怒）及改招限制；淨化可有Return（報恩）。極巨招式只適用有Max資格的個體且在Max Battle；普通個體不因學泡泡自動有極巨資格。",
+        "other_use": "圖鑑／閃光／服裝收藏、進化水箭龜及特殊玩法培育；服裝可否進化按該活動個別限制。",
+        "verification_required": [
+          "台灣當季PvP杯規與招式平衡可能變動，若要最新排名需另外核實。",
+          "暗影／淨化個體當下招式與Elite TM選單由實際帳戶確認。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/007.shtml",
+          "title": "Serebii GO Squirtle moves",
+          "type": "community_move_database",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/7/moves",
+          "title": "GO Hub Squirtle move pool and raid model",
+          "type": "community_move_database",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/7",
+          "title": "GO Hub Squirtle PvP and PvE context",
+          "type": "community_strategy",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        },
+        {
+          "url": "https://pokemongo.com/news/community-day-classic-squirtle-july-2023",
+          "title": "GO official Squirtle event move scope",
+          "type": "official_announcement",
+          "version": "historical",
+          "region": "global",
+          "checked_at": "2026-12-08"
+        }
+      ]
     }
   ]
 }
