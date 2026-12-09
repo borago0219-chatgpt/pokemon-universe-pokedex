@@ -1,0 +1,19 @@
+{
+  "national_id": 127,
+  "name": "凱羅斯",
+  "english_name": "pinsir",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/127-pinsir-official.png",
+  "format": "PNG",
+  "size_bytes": 142435,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/127.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "758d92acabcbce2e72a78f09bd15024eefa23860",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-09",
+  "generated_by_ai": false
+}

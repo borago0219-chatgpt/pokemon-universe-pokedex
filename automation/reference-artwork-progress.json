@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -842,8 +842,78 @@
       "file": "assets/reference/121-starmie-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/121.png",
       "sha": "d46a630e498198dd1517ffeb6ed8041056a34c61"
+    },
+    {
+      "national_id": 122,
+      "name": "魔牆人偶",
+      "file": "assets/reference/122-mr-mime-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/122.png",
+      "sha": "808f351a30fbe8b74c173f33d5c642c8f5f47bdc"
+    },
+    {
+      "national_id": 123,
+      "name": "飛天螳螂",
+      "file": "assets/reference/123-scyther-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/123.png",
+      "sha": "92d1c554b6a673078e16f3a6f9b82580c7cd98a4"
+    },
+    {
+      "national_id": 124,
+      "name": "迷唇姐",
+      "file": "assets/reference/124-jynx-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/124.png",
+      "sha": "4f8faf7ccc63fe995e2872e0033b84d2df601a81"
+    },
+    {
+      "national_id": 125,
+      "name": "電擊獸",
+      "file": "assets/reference/125-electabuzz-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/125.png",
+      "sha": "5e9780fb1680e46f687391ab1f1a4564e5024ca7"
+    },
+    {
+      "national_id": 126,
+      "name": "鴨嘴火獸",
+      "file": "assets/reference/126-magmar-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/126.png",
+      "sha": "4bef3fc677cc35807ae0cf8edcead117c01f6984"
+    },
+    {
+      "national_id": 127,
+      "name": "凱羅斯",
+      "file": "assets/reference/127-pinsir-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/127.png",
+      "sha": "758d92acabcbce2e72a78f09bd15024eefa23860"
+    },
+    {
+      "national_id": 128,
+      "name": "肯泰羅",
+      "file": "assets/reference/128-tauros-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/128.png",
+      "sha": "45fdd93405edcb786831e2d48552d81c04015493"
+    },
+    {
+      "national_id": 129,
+      "name": "鯉魚王",
+      "file": "assets/reference/129-magikarp-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/129.png",
+      "sha": "f748e547f06feb9d036e83042765cef02845faa4"
+    },
+    {
+      "national_id": 130,
+      "name": "暴鯉龍",
+      "file": "assets/reference/130-gyarados-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/130.png",
+      "sha": "4e81f5e0e176b816f84b072bd804919c0a855d91"
+    },
+    {
+      "national_id": 131,
+      "name": "拉普拉斯",
+      "file": "assets/reference/131-lapras-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/131.png",
+      "sha": "477b30424b258576e107add7cddbea0f19d98373"
     }
   ],
-  "next_national_id": 122,
+  "next_national_id": 132,
   "per_run": 10
 }
