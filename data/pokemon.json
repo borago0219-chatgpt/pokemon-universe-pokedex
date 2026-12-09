@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "pokemon": [
     {
       "id": 1,
@@ -787,6 +787,54 @@
         "flying"
       ],
       "updated_at": "2026-12-08"
+    },
+    {
+      "id": 84,
+      "name_zh": "Doduo",
+      "name_en": "Doduo",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": 85,
+      "name_zh": "Dodrio",
+      "name_en": "Dodrio",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": 86,
+      "name_zh": "Seel",
+      "name_en": "Seel",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": 87,
+      "name_zh": "Dewgong",
+      "name_en": "Dewgong",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "updated_at": "2026-12-09"
+    },
+    {
+      "id": 88,
+      "name_zh": "Grimer",
+      "name_en": "Grimer",
+      "types": [
+        "poison"
+      ],
+      "updated_at": "2026-12-09"
     },
     {
       "id": 94,
