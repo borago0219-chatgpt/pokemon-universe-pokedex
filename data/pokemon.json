@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "pokemon": [
     {
       "id": 1,
@@ -835,6 +835,54 @@
         "poison"
       ],
       "updated_at": "2026-12-09"
+    },
+    {
+      "id": 89,
+      "name_zh": "Muk",
+      "name_en": "Muk",
+      "types": [
+        "poison"
+      ],
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": 90,
+      "name_zh": "Shellder",
+      "name_en": "Shellder",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": 91,
+      "name_zh": "Cloyster",
+      "name_en": "Cloyster",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": 92,
+      "name_zh": "Gastly",
+      "name_en": "Gastly",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "updated_at": "2026-12-10"
+    },
+    {
+      "id": 93,
+      "name_zh": "Haunter",
+      "name_en": "Haunter",
+      "types": [
+        "ghost",
+        "poison"
+      ],
+      "updated_at": "2026-12-10"
     },
     {
       "id": 94,
