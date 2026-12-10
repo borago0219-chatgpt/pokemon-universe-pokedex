@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -912,8 +912,78 @@
       "file": "assets/reference/131-lapras-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/131.png",
       "sha": "477b30424b258576e107add7cddbea0f19d98373"
+    },
+    {
+      "national_id": 132,
+      "name": "百變怪",
+      "file": "assets/reference/132-ditto-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/132.png",
+      "sha": "7013ce45a94c793adbf8ba8a48130d9b2807cd7d"
+    },
+    {
+      "national_id": 133,
+      "name": "伊布",
+      "file": "assets/reference/133-eevee-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/133.png",
+      "sha": "4406687944d912eebb1436425ab443bd31f24491"
+    },
+    {
+      "national_id": 134,
+      "name": "水伊布",
+      "file": "assets/reference/134-vaporeon-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/134.png",
+      "sha": "6748ae79e8f5780592c98df12d051045412f0163"
+    },
+    {
+      "national_id": 135,
+      "name": "雷伊布",
+      "file": "assets/reference/135-jolteon-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/135.png",
+      "sha": "883e1c7c1e0b5dd72a12bdf7bb0bf7f820609276"
+    },
+    {
+      "national_id": 136,
+      "name": "火伊布",
+      "file": "assets/reference/136-flareon-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/136.png",
+      "sha": "2e8d72cded51202f2f70505f5003f8f9b10c83dc"
+    },
+    {
+      "national_id": 137,
+      "name": "多邊獸",
+      "file": "assets/reference/137-porygon-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/137.png",
+      "sha": "6a2121ef43b195717799bcd55e82c57b2e924191"
+    },
+    {
+      "national_id": 138,
+      "name": "菊石獸",
+      "file": "assets/reference/138-omanyte-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/138.png",
+      "sha": "3e94444b04a26d2eaef17c796f3a06439afe4ca8"
+    },
+    {
+      "national_id": 139,
+      "name": "多刺菊石獸",
+      "file": "assets/reference/139-omastar-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/139.png",
+      "sha": "14947a126cace4f45da4aa56e37f300cfe1ef051"
+    },
+    {
+      "national_id": 140,
+      "name": "化石盔",
+      "file": "assets/reference/140-kabuto-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/140.png",
+      "sha": "aa627225cd1235965a7cd8c47180d0ff3ff661f1"
+    },
+    {
+      "national_id": 141,
+      "name": "鐮刀盔",
+      "file": "assets/reference/141-kabutops-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/141.png",
+      "sha": "2b70b36ed78932b36a88ea33db6eebeb4b1d727f"
     }
   ],
-  "next_national_id": 132,
+  "next_national_id": 142,
   "per_run": 10
 }
