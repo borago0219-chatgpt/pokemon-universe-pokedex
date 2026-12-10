@@ -66,10 +66,10 @@ with sync_playwright() as playwright:
         assert '#0008' in page.locator('#detail-next').inner_text()
         page.locator('#detail-next').click()
         assert '卡咪龜' in page.locator('#detail-title').inner_text()
-        assert page.locator('#detail-next').is_focused()
+        assert page.locator('#detail-next').evaluate('(element) => document.activeElement === element')
         page.locator('#detail-prev').click()
         assert '傑尼龜' in page.locator('#detail-title').inner_text()
-        assert page.locator('#detail-prev').is_focused()
+        assert page.locator('#detail-prev').evaluate('(element) => document.activeElement === element')
         page.locator('#game-select').select_option('main-series')
         assert page.locator('#guide-content .approved-guide').count() == 2
         assert 'G19' in page.locator('#guide-content').inner_text()
