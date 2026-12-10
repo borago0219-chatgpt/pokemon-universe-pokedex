@@ -536,6 +536,31 @@
       "content_checks": "C1-C7 passed; 5/5 #007 guides passed; major gaps 0",
       "c8": "unverified_authenticated_preview_technical_backlog",
       "fixed_scope_next": "reviews/008-fixed-scope-2026-12-09.md"
+    },
+    {
+      "run_id": "2026-12-10-work-build-008-fixed-scope-guides",
+      "date": "2026-12-10",
+      "action": "save_fixed_scope_research",
+      "national_id": 8,
+      "branch": "work/builder-main-rescue-20261126",
+      "branch_base_sha": "a7eb12d083bb0a04344f863c6b0cdc8ad8b21a0d",
+      "fixed_scope_path": "reviews/008-fixed-scope-2026-12-09.md",
+      "fixed_scope_blob_sha": "2c103ea7703d0b77b68aedaabca9e7cd34e992e4",
+      "guide_commit_sha": "a7eb12d083bb0a04344f863c6b0cdc8ad8b21a0d",
+      "guide_blob_sha": "e4d02ac86ca02fed6fbd816b6f2a3e0a54dc6fb5",
+      "guide_keys": [
+        "8:main:profile",
+        "8:main-series:availability",
+        "8:main-series:moveset",
+        "8:pokemon-go:capture",
+        "8:pokemon-go:moveset"
+      ],
+      "version_groups": "G01-G19",
+      "image_sha": "88d620cea24eef7622b5a25106fbca94b88c4141",
+      "image_quality": "prior_review_pass_non_ai",
+      "review": "pending",
+      "c8": "unverified_visualization_backlog",
+      "notes": "No main/Visit/deployment; same #008 focus only."
     }
   ],
   "blockers": [
@@ -578,21 +603,21 @@
     "name_en": "Wartortle",
     "status": "incomplete",
     "completed": false,
-    "research_status": "fixed_scope_read_research_in_progress",
+    "research_status": "five_fixed_scope_guides_saved_needs_independent_review",
     "image_status": "official_reference_quality_pass_2026-11-29_sha_88d620cea24eef7622b5a25106fbca94b88c4141_rights_separate",
     "preview_status": "not_verified_visualization_role",
-    "review_status": "awaiting_008_guides_and_independent_report",
+    "review_status": "awaiting_008_independent_report_on_guides_blob_e4d02ac86ca02fed6fbd816b6f2a3e0a54dc6fb5",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C1–C5、C7：#008事前固定表已核對，五篇指南待保存及獨立審核。",
-      "C8：#008同內容版本私人網站驗收未驗證，交視覺化端；不單獨阻斷內容達標後隔日換號。",
-      "圖片展示／發布：#008官方參考圖固定SHA品質已過；權利依據、存取與網站接線另行判定。"
+      "C1–C5、C7：#008五篇固定範圍指南已保存，但尚待獨立審核逐key核實；未通過前不能報完成或隔日換號。",
+      "C8：#008同內容版本的私人網站驗收未驗證，交視覺化端技術待辦；若C1–C7與獨立審核通過，C8單獨不鎖號。",
+      "圖片展示／發布：#008官方參考圖固定SHA品質已過；權利依據、私人存取與網站接線另行判定，不由建設者批准。"
     ],
     "source_checked_at": "2026-12-10",
     "selected_reason": "2026-12-09獨立報告及晚間增量報告對#007固定guides blob 25de95110376e3128e17039995ec57cb0cc3460f判五篇全過、C1–C7通過且無critical/high；C8未驗證單列技術待辦。跨至12/10，先讀#008事前固定表v1，依序設#008。",
     "handoff": {
       "construction": {
-        "status": "fixed_scope_read_research_in_progress",
+        "status": "five_fixed_scope_guides_saved_needs_independent_review",
         "last_updated_at": "2026-12-10",
         "fixed_scope": {
           "path": "reviews/008-fixed-scope-2026-12-09.md",
@@ -619,7 +644,7 @@
           "8:pokemon-go:moveset"
         ],
         "review_gap_keys_pending": [],
-        "notes": "#008固定表G01–G19；官方圖品質沿用11/29固定SHA，不重審。研究及五篇指南進行中。只寫非main建設分支。",
+        "notes": "#008事前固定表v1逐項研究；五篇攻略原key已保存。冠雪Max Lair卡咪龜直接遭遇與Z-A DLC水3★/4★直接遭遇，已與前階進化路線區分。GO台灣當日輪替未核實標unknown，非核心缺漏自動擴張。既有官方參考圖同SHA品質結果沿用；權利及發布另論。",
         "preview_test": "建設者不操作Visit、部署或網站驗收。",
         "image_evidence": {
           "file": "assets/reference/008-wartortle-official.png",
@@ -631,7 +656,12 @@
           "generated_by_ai": false,
           "publication": "not_verified_by_builder"
         },
-        "next_step": "保存#008五篇固定範圍指南，交審核員逐key審核；C8交視覺化端。"
+        "next_step": "審核員依#008固定表對五個guide key及blob e4d02ac86ca02fed6fbd816b6f2a3e0a54dc6fb5逐項審核，僅寫reviews/。C8由視覺化AI按每日一次嘗試和技術待辦處理；建設者不操作Visit/部署。",
+        "guide_commit_sha": "a7eb12d083bb0a04344f863c6b0cdc8ad8b21a0d",
+        "guide_blob_sha": "e4d02ac86ca02fed6fbd816b6f2a3e0a54dc6fb5",
+        "version_groups": "G01-G19 (19 groups; generations 1-9 incl. remake/Let's Go/Legends/DLC)",
+        "guide_status": "needs_review; no independent #008 content audit yet",
+        "source_checked_at": "2026-12-10"
       },
       "previous_focus_technical_backlog": {
         "national_id": 7,
@@ -657,7 +687,18 @@
           }
         }
       },
-      "next_day_action": "今日只處理#008；獨立審核後下個台灣日核實是否接力。"
+      "next_day_action": "今日只處理#008；獨立審核後下個台灣日核實是否接力。",
+      "completion_checks": {
+        "profile": "saved_needs_independent_review",
+        "main_series_availability": "G01-G19_saved_needs_independent_review",
+        "version_capture": "G01-G19_saved_needs_independent_review",
+        "main_series_movesets": "13_mechanics_groups_saved_needs_independent_review",
+        "pokemon_go": "capture_and_moveset_saved_needs_independent_review_current_rotations_unknown",
+        "generated_or_saved_candidate_image": "existing_official_reference_quality_pass_non_ai_rights_separate",
+        "sources": "url_type_version_region_checked_at_saved_needs_independent_review",
+        "website_private_preview": "not_verified_visualization_technical",
+        "independent_review": "awaiting_008_report"
+      }
     },
     "completion_checks": {
       "profile": "research_in_progress",
