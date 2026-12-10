@@ -62,6 +62,14 @@ with sync_playwright() as playwright:
         detail = page.locator('#detailbody').inner_text()
         assert '傑尼龜' in detail and '0.5' in detail and '9' in detail
         assert '2026-12-09' in detail and '資料來源' in detail
+        assert '#0006' in page.locator('#detail-prev').inner_text()
+        assert '#0008' in page.locator('#detail-next').inner_text()
+        page.locator('#detail-next').click()
+        assert '卡咪龜' in page.locator('#detail-title').inner_text()
+        assert page.locator('#detail-next').is_focused()
+        page.locator('#detail-prev').click()
+        assert '傑尼龜' in page.locator('#detail-title').inner_text()
+        assert page.locator('#detail-prev').is_focused()
         page.locator('#game-select').select_option('main-series')
         assert page.locator('#guide-content .approved-guide').count() == 2
         assert 'G19' in page.locator('#guide-content').inner_text()
@@ -97,7 +105,7 @@ with sync_playwright() as playwright:
         page.locator('#type').select_option('water')
         assert page.locator('.poke[data-id="7"]').count() == 1
         assert not errors, errors
-        print(f'{mode}: #0007 reviewed profile/main-series/GO/source/date; #0008 isolated; #0062-#0071 art; #0010 hold; search/filter passed')
+        print(f'{mode}: #0007 reviewed profile/main-series/GO/source/date; adjacent entry navigation; #0008 isolated; #0062-#0071 art; #0010 hold; search/filter passed')
         page.close()
     browser.close()
 server.shutdown()
