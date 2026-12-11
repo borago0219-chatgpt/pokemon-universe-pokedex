@@ -99,11 +99,11 @@ with sync_playwright() as playwright:
         assert '2026-12-10' in wartortle_detail and '資料來源' in wartortle_detail
         page.locator('#game-select').select_option('main-series')
         assert page.locator('#guide-content .approved-guide').count() == 1
-        assert '取得方式' in page.locator('#guide-content').inner_text()
+        assert '版本總覽' in page.locator('#guide-content').inner_text()
         assert '推薦配招' not in page.locator('#guide-content').inner_text()
         page.locator('#game-select').select_option('pokemon-go')
         assert page.locator('#guide-content .approved-guide').count() == 1
-        assert '取得方式' in page.locator('#guide-content').inner_text()
+        assert '捕捉與取得' in page.locator('#guide-content').inner_text()
         assert '推薦配招' not in page.locator('#guide-content').inner_text()
         page.locator('#close').click()
 
