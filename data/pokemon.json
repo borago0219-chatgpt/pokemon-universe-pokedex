@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "pokemon": [
     {
       "id": 1,
@@ -893,6 +893,52 @@
         "poison"
       ],
       "updated_at": "2026-11-23"
+    },
+    {
+      "id": 95,
+      "name_zh": "Onix",
+      "name_en": "Onix",
+      "types": [
+        "rock",
+        "ground"
+      ],
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": 96,
+      "name_zh": "Drowzee",
+      "name_en": "Drowzee",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": 97,
+      "name_zh": "Hypno",
+      "name_en": "Hypno",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": 98,
+      "name_zh": "Krabby",
+      "name_en": "Krabby",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-11"
+    },
+    {
+      "id": 99,
+      "name_zh": "Kingler",
+      "name_en": "Kingler",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-11"
     },
     {
       "id": 133,
