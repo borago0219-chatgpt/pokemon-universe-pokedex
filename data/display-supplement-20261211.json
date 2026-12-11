@@ -1,0 +1,750 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-11",
+  "entries": [
+    {
+      "national_id": 8,
+      "guide_key": "8:main:profile",
+      "guide_checked_at": "2026-12-10",
+      "display_status": "selected_fields_verified",
+      "fields": [
+        "height_m",
+        "weight_kg",
+        "abilities",
+        "base_stats_from_generation_2"
+      ],
+      "evolution_ids": [
+        7,
+        8,
+        9
+      ],
+      "verified_at": "2026-12-10",
+      "source_urls": [
+        "https://tw.portal-pokemon.com/pokedex/0008/",
+        "https://pokemondb.net/pokedex/wartortle"
+      ],
+      "note": "2026-12-10 獨立審核五篇中三篇通過；僅固定 key/fingerprint 的已審內容進入展示索引，兩篇配招修正版待複審。",
+      "verified_values": [
+        1,
+        22.5,
+        {
+          "regular": [
+            "Torrent（激流）"
+          ],
+          "hidden": [
+            "Rain Dish（雨盤）"
+          ],
+          "mechanics_note": "第1／2代與Let's Go不套用現代特性；Pokémon GO另有系統。"
+        },
+        {
+          "hp": 59,
+          "attack": 63,
+          "defense": 80,
+          "special_attack": 65,
+          "special_defense": 80,
+          "speed": 58,
+          "total": 405
+        }
+      ]
+    }
+  ],
+  "facts": [],
+  "reviewed_guides": [
+    {
+      "national_id": 8,
+      "key": "8:main:profile",
+      "decision": "passed",
+      "reviewed_at": "2026-12-10",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+      "review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741",
+      "guide_blob_sha": "e4d02ac86ca02fed6fbd816b6f2a3e0a54dc6fb5",
+      "fingerprint": "999bfc16:1142"
+    },
+    {
+      "national_id": 8,
+      "key": "8:main-series:availability",
+      "decision": "passed",
+      "reviewed_at": "2026-12-10",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+      "review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741",
+      "guide_blob_sha": "e4d02ac86ca02fed6fbd816b6f2a3e0a54dc6fb5",
+      "fingerprint": "ed55e6c3:7810"
+    },
+    {
+      "national_id": 8,
+      "key": "8:pokemon-go:capture",
+      "decision": "passed",
+      "reviewed_at": "2026-12-10",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+      "review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741",
+      "guide_blob_sha": "e4d02ac86ca02fed6fbd816b6f2a3e0a54dc6fb5",
+      "fingerprint": "c9b7e497:1455"
+    }
+  ],
+  "guide_snapshots": [
+    {
+      "national_id": 8,
+      "checked_at": "2026-12-10",
+      "status": "needs_review",
+      "key": "8:main:profile",
+      "game": "main",
+      "topic": "profile",
+      "content": {
+        "display_name": "卡咪龜 Wartortle",
+        "national_id": 8,
+        "name_zh": "卡咪龜",
+        "name_en": "Wartortle",
+        "name_ja": "カメール",
+        "category": "龜寶可夢",
+        "types": [
+          "water"
+        ],
+        "height_m": 1,
+        "weight_kg": 22.5,
+        "abilities": {
+          "regular": [
+            "Torrent（激流）"
+          ],
+          "hidden": [
+            "Rain Dish（雨盤）"
+          ],
+          "mechanics_note": "第1／2代與Let's Go不套用現代特性；Pokémon GO另有系統。"
+        },
+        "base_stats_from_generation_2": {
+          "hp": 59,
+          "attack": 63,
+          "defense": 80,
+          "special_attack": 65,
+          "special_defense": 80,
+          "speed": 58,
+          "total": 405
+        },
+        "generation_1_stat_note": "第1代單一Special=65；不可把後世特攻65／特防80套回第1代。",
+        "evolution": "傑尼龜Lv.16→卡咪龜Lv.36→水箭龜；Pokémon GO以25／100顆同系糖果進化，另列。",
+        "forms": "卡咪龜本體未核實地區型態、自身Mega或超極巨；Mega／超極巨屬進化後水箭龜。可遇暗影／淨化、服裝或極巨資格個體者屬GO系統，另列。",
+        "game_scope_note": "各版本的本地捕捉、前階進化、交換／轉入、DLC及不支援分別列明。"
+      },
+      "sources": [
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0008/",
+          "title": "台灣官方圖鑑 #0008",
+          "type": "official_pokedex",
+          "version": "national",
+          "region": "Taiwan",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle",
+          "title": "Pokémon Database Wartortle species / evolution / base stats",
+          "type": "community_game_database",
+          "version": "G01-G19",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "national_id": 8,
+      "checked_at": "2026-12-10",
+      "status": "needs_review",
+      "key": "8:main-series:availability",
+      "game": "main-series",
+      "topic": "availability",
+      "content": {
+        "display_name": "卡咪龜 Wartortle",
+        "coverage": "依#008固定表G01–G19逐組列主要取得路線；前階升級與卡咪龜本體直接遭遇不同，不把未知或過去配信寫為現況。",
+        "version_groups": [
+          {
+            "group": "G01",
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)"
+            ],
+            "availability": "evolve_starter_or_trade",
+            "method": "真新鎮大木博士三選一先領傑尼龜，養至Lv.16進化卡咪龜；未選可與相容第1代版本直接交換卡咪龜或傑尼龜後進化。",
+            "limits": "本地無已核實一般野生卡咪龜；進化不是直接捕捉。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G02",
+            "versions": [
+              "Yellow"
+            ],
+            "availability": "evolve_gift_or_trade",
+            "method": "先擊敗枯葉市馬志士取得橘色徽章，再向君莎領傑尼龜，養至Lv.16進化；也可與相容第1代交換卡咪龜。",
+            "limits": "黃版贈送條件與Let's Go累計捕捉60隻不同。",
+            "source_url": "https://www.serebii.net/yellow/Walkthrough/18-vermillion_city.shtml",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G03",
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "availability": "trade_or_breed_then_evolve",
+            "method": "由相容第1代透過時光膠囊轉入卡咪龜／傑尼龜，或同代交換；取得可生蛋親代後孵傑尼龜，再養至Lv.16。",
+            "limits": "無已核實本地野生；歷史連線今日可用性未實測。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G04",
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald"
+            ],
+            "availability": "cross_game_trade_or_breed_then_evolve",
+            "method": "從相容第3代（如火紅／葉綠）交換卡咪龜，或交換傑尼龜後養至Lv.16；有相容親代可孵傑尼龜再進化。",
+            "limits": "紅寶石／藍寶石／綠寶石本篇無已核實一般原生野生卡咪龜。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G05",
+            "versions": [
+              "FireRed",
+              "LeafGreen"
+            ],
+            "availability": "evolve_starter_or_trade",
+            "method": "真新鎮大木博士三選一領傑尼龜，養至Lv.16進化卡咪龜；也可相容交換卡咪龜／前階，或孵蛋後進化。",
+            "limits": "不是直接野生捕捉卡咪龜。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G06",
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum"
+            ],
+            "availability": "pal_park_transfer_trade_or_evolve",
+            "method": "取得全國圖鑑後，從相容GBA卡匣用221號道路帕爾公園單向移入卡咪龜；亦可第4代交換，或孵傑尼龜養至Lv.16。",
+            "limits": "帕爾公園為跨代接收，非神奧原生野生。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G07",
+            "versions": [
+              "HeartGold",
+              "SoulSilver"
+            ],
+            "availability": "postgame_starter_then_evolve_or_trade",
+            "method": "打敗赤紅後在真新鎮大木博士處三選一領傑尼龜，養至Lv.16；也可相容交換卡咪龜、孵蛋後進化。",
+            "limits": "大木贈送為後期取得，不是遊戲一開始的初始寶可夢。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G08",
+            "versions": [
+              "Black",
+              "White"
+            ],
+            "availability": "poke_transfer_trade_or_breed_then_evolve",
+            "method": "通關並取得全國圖鑑後，經寶可傳送由相容第4代移入卡咪龜；或同代交換，或孵傑尼龜養至Lv.16。",
+            "limits": "沒有已核實本地野生卡咪龜。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G09",
+            "versions": [
+              "Black 2",
+              "White 2"
+            ],
+            "availability": "poke_transfer_trade_or_breed_then_evolve",
+            "method": "可由相容第4代寶可傳送卡咪龜，或第5代相容交換；孵傑尼龜後升到Lv.16也是路線。",
+            "limits": "歷史配信不冒稱現時可領。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G10",
+            "versions": [
+              "X",
+              "Y"
+            ],
+            "availability": "sycamore_gift_then_evolve_or_trade",
+            "method": "密阿雷市與布拉塔諾博士對戰後三選一領傑尼龜，養至Lv.16進化卡咪龜；也可相容交換卡咪龜。",
+            "limits": "博士直接贈送的是傑尼龜；水箭龜Mega石不是卡咪龜自身型態。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G11",
+            "versions": [
+              "Omega Ruby",
+              "Alpha Sapphire"
+            ],
+            "availability": "trade_bank_or_breed_then_evolve",
+            "method": "由相容第6代交換卡咪龜／傑尼龜，或透過當年相容Bank路線轉入；傑尼龜養至Lv.16。",
+            "limits": "未核實豐緣本篇一般野生卡咪龜；Bank當前服務可用性未實測。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G12",
+            "versions": [
+              "Sun",
+              "Moon"
+            ],
+            "availability": "trade_bank_or_breed_then_evolve",
+            "method": "由相容第7代交換卡咪龜／傑尼龜，或由相容Bank轉入，將傑尼龜養至Lv.16。",
+            "limits": "原日／月不套用究極版星期一島嶼掃描；Bank現況未實測。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G13",
+            "versions": [
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "availability": "island_scan_squirtle_then_evolve",
+            "method": "在究極之日／究極之月累積100 QR點，星期一於美樂美樂島海繞洞窟（Seaward Cave）使用島嶼掃描捕獲Lv.12傑尼龜，升至Lv.16進化卡咪龜；亦可相容交換卡咪龜。",
+            "limits": "島嶼掃描不是通常野生遇敵；卡咪龜不冒稱掃描直接出現。",
+            "source_url": "https://www.serebii.net/ultrasunultramoon/islandscan.shtml",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G14",
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "availability": "evolve_squirtle_or_go_park_trade",
+            "method": "兩版於24／25號道路或雙子島找傑尼龜後養至Lv.16；枯葉市君莎在累計捕捉60隻後也贈送傑尼龜。GO中的卡咪龜可單向送至淺紅市GO Park再捕，或與相容Let's Go版本交換。",
+            "limits": "未核實Let's Go本地通常野生卡咪龜；GO Park須解鎖、連結並重捕。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G15",
+            "versions": [
+              "Sword",
+              "Shield",
+              "Isle of Armor DLC",
+              "Crown Tundra DLC"
+            ],
+            "availability": "armor_evolution_crown_max_lair_trade_home",
+            "method": "基礎劍／盾可相容交換或HOME轉入卡咪龜；《鎧之孤島》完成武館第一試煉後從傑尼龜／妙蛙種子二選一領前階並養至Lv.16；《冠之雪原》極巨大冒險 Max Lair 可直接遇卡咪龜。",
+            "limits": "基礎版、鎧島贈送及冠雪直接遭遇分開；Max Lair輪替／路線不保證每次遇到。",
+            "source_url": "https://www.serebii.net/pokedex-swsh/wartortle/",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G16",
+            "versions": [
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "availability": "underground_squirtle_then_evolve_or_trade",
+            "method": "取得全國圖鑑後，在地下大洞窟的泉源／河岸／靜水空洞捕傑尼龜並養至Lv.16；亦可相容交換卡咪龜。",
+            "limits": "兩版均可；沒有核實地下直接野生卡咪龜，精確刷新率未查。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G17",
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "availability": "unsupported",
+            "method": "《傳說 阿爾宙斯》不支援卡咪龜，也不能用HOME將其帶入。",
+            "limits": "捕捉、配招均不適用；與地點未知不同。",
+            "source_url": "https://pokemondb.net/pokedex/wartortle",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G18",
+            "versions": [
+              "Scarlet",
+              "Violet",
+              "The Indigo Disk DLC"
+            ],
+            "availability": "home_trade_or_indigo_squirtle_evolution",
+            "method": "朱／紫可相容HOME轉入或交換卡咪龜；持《藍之圓盤》進入藍莓學園聯盟社，花3,000 BP升級峽谷生態區生物多樣性，在峽谷區捕傑尼龜後養至Lv.16。",
+            "limits": "本篇與DLC野生分開；未核實DLC直接原生野生卡咪龜。",
+            "source_url": "https://www.serebii.net/scarletviolet/terariumstarters.shtml",
+            "source_status": "checked_2026-12-10"
+          },
+          {
+            "group": "G19",
+            "versions": [
+              "Legends: Z-A",
+              "Mega Dimension DLC"
+            ],
+            "availability": "base_squirtle_evolution_dlc_direct_water_zone",
+            "method": "《傳說 Z-A》本篇支線22〈A Call from Mable〉於主線8及圖鑑登錄30隻後三選一領Lv.5傑尼龜；主線39解鎖第20野生區也可捕前階，升至Lv.16成卡咪龜。《超次元爆湧》DLC水屬性3★／4★異次元野生區可直接遭遇卡咪龜。",
+            "limits": "本篇前階進化與DLC直接遭遇分列；DLC須通關主線並推進異次元劇情，星級區域非每次必刷。",
+            "source_url": "https://www.serebii.net/legendsz-a/hyperspacewildzone/water.shtml",
+            "source_status": "checked_2026-12-10"
+          }
+        ],
+        "transfer_note": "時光膠囊、帕爾公園、寶可傳送、Bank、HOME及GO Park為不同世代機制；舊硬體服務／Bank當前可用性未實測。",
+        "direct_encounter_note": "本輪確認《劍／盾》冠之雪原極巨大冒險Max Lair可直接遇卡咪龜；《傳說 Z-A》超次元爆湧DLC水3★／4★異次元區可直接遇卡咪龜。其他組主要依前階進化或交換轉入，不把傑尼龜遭遇點冒稱卡咪龜直接遭遇。"
+      },
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle",
+          "title": "Pokémon Database Wartortle location overview",
+          "type": "community_game_database",
+          "version": "G01-G19",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle",
+          "title": "Pokémon Database Squirtle acquisition overview",
+          "type": "community_game_database",
+          "version": "G01-G19",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-swsh/wartortle/",
+          "title": "Serebii Sword/Shield Wartortle Crown Tundra Max Lair",
+          "type": "community_game_database",
+          "version": "G15",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.serebii.net/legendsz-a/hyperspacewildzone/water.shtml",
+          "title": "Serebii Z-A Mega Dimension Water hyperspace",
+          "type": "community_game_database",
+          "version": "G19",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.serebii.net/ultrasunultramoon/islandscan.shtml",
+          "title": "Serebii USUM Island Scan Monday Squirtle",
+          "type": "community_game_database",
+          "version": "G13",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.serebii.net/scarletviolet/terariumstarters.shtml",
+          "title": "Serebii Indigo Disk starter habitats",
+          "type": "community_game_database",
+          "version": "G18",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://www.serebii.net/letsgopikachueevee/gift.shtml",
+          "title": "Serebii Let's Go Squirtle gift",
+          "type": "community_game_database",
+          "version": "G14",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "national_id": 8,
+      "checked_at": "2026-12-10",
+      "status": "needs_review",
+      "key": "8:pokemon-go:capture",
+      "game": "pokemon-go",
+      "topic": "capture",
+      "content": {
+        "display_name": "卡咪龜 Wartortle",
+        "region": "Taiwan",
+        "current_availability": "截至2026-12-10，若已持有傑尼龜，可用25顆傑尼龜糖果進化卡咪龜；已有卡咪龜可用100顆同系糖果進化水箭龜。台灣當日卡咪龜野生、蛋、團體戰、調查、極巨及火箭隊輪替未取得逐項官方或帳戶實證，均標unknown，不以歷史活動當今日來源。",
+        "channels": {
+          "evolution": "持有傑尼龜並有25顆同系糖果可進化；最穩定可說明的路線，以已持有前階為前提。",
+          "wild": "Serebii物種資料記載卡咪龜曾野生出現；2026-12-10台灣即時野生池未知。",
+          "eggs": "未核實卡咪龜本體現行蛋池；一般孵蛋渠道不可推定。",
+          "raids": "歷史物種資料有團體戰記錄；今日台灣輪替未知。",
+          "research": "歷史傑尼龜經典社群日特殊調查曾有卡咪龜；已結束，不可當今日可領。已持有任務另依帳戶狀況。",
+          "max_battles": "極巨資格個體可由極巨傑尼龜進化保留資格；普通卡咪龜不因進化自動有資格。當日卡咪龜直接極巨戰輪替未知。",
+          "rocket_shadow": "歷史暗影卡咪龜見物種資料；今日火箭隊輪替未知。"
+        },
+        "historical_confirmed": [
+          {
+            "route": "2023傑尼龜經典社群日",
+            "status": "ended",
+            "detail": "官方曾開放傑尼龜野生與特殊調查；社群物種資料列卡咪龜研究取得。活動已結束，進化後加農水炮是水箭龜招式。",
+            "source": "https://pokemongo.com/news/community-day-classic-squirtle-july-2023"
+          }
+        ],
+        "variants_note": "派對帽、太陽眼鏡、皮卡丘帽等服裝版本，以及暗影／淨化或極巨資格個體須依個別活動與招式資格，不推定全部現行可得、可進化或可極巨。",
+        "verification_required": [
+          "台灣2026-12-10當期野生、蛋、團體戰、調查、極巨及火箭隊池須官方活動或實際遊戲內資料；本輪未核實。",
+          "服裝個體能否進化、極巨資格與暗影招式需逐個確認。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/008.shtml",
+          "title": "Serebii Pokémon GO Wartortle availability and variants",
+          "type": "community_game_database",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemongo.com/news/community-day-classic-squirtle-july-2023",
+          "title": "GO官方傑尼龜經典社群日公告",
+          "type": "official_announcement",
+          "version": "2023 historical",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        }
+      ]
+    }
+  ],
+  "artworks": [
+    {
+      "national_id": 72,
+      "kind": "official_reference",
+      "asset": "assets/reference/072-tentacool-official.png",
+      "blob_sha": "cb4a923dc76b6b1bd09fe6f62f1080bc97939a01",
+      "metadata_blob_sha": "49f2dcc6e05a470a91b5957e98971b5234fafa18",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/72.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    },
+    {
+      "national_id": 73,
+      "kind": "official_reference",
+      "asset": "assets/reference/073-tentacruel-official.png",
+      "blob_sha": "df4d060e2aef1e469b14191ea79f0c549d871934",
+      "metadata_blob_sha": "ea8f3fac7ceeb1ec56342f971707447c04bf7348",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/73.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    },
+    {
+      "national_id": 74,
+      "kind": "official_reference",
+      "asset": "assets/reference/074-geodude-official.png",
+      "blob_sha": "eb2b09b1ea161f1bf8b7d263700671b6f2f580e0",
+      "metadata_blob_sha": "6396d5ddb5fc26ab0478a09e032636ad8a6314d8",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/74.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    },
+    {
+      "national_id": 75,
+      "kind": "official_reference",
+      "asset": "assets/reference/075-graveler-official.png",
+      "blob_sha": "2cca0d38e2cd5e1047d1adc1ee426c0bacbcd9c0",
+      "metadata_blob_sha": "858d6ee9035a3e7047a099121a110fdf309dee68",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/75.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    },
+    {
+      "national_id": 76,
+      "kind": "official_reference",
+      "asset": "assets/reference/076-golem-official.png",
+      "blob_sha": "cb2d769a96cb49ce9b57958bcca208ac1028c15a",
+      "metadata_blob_sha": "5d92e53f002c7f1bb31d6d37e12ef2e47a41747a",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/76.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    },
+    {
+      "national_id": 77,
+      "kind": "official_reference",
+      "asset": "assets/reference/077-ponyta-official.png",
+      "blob_sha": "b409750b0477f7b7768034c478f9bb7f4fea94ec",
+      "metadata_blob_sha": "6a1e4b8d20229a66603533321c2cbedf834f929f",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/77.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    },
+    {
+      "national_id": 78,
+      "kind": "official_reference",
+      "asset": "assets/reference/078-rapidash-official.png",
+      "blob_sha": "6d4afc64d4c9edd3e67b7bc20692c7611273cd4d",
+      "metadata_blob_sha": "e96cbd612a09b2f5fb04e9f062524017bc4eda10",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/78.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    },
+    {
+      "national_id": 79,
+      "kind": "official_reference",
+      "asset": "assets/reference/079-slowpoke-official.png",
+      "blob_sha": "6c11b1ea42dbab455aa88047f80fb0cf5abc652c",
+      "metadata_blob_sha": "8b8b47db449eb152b778fc39b3ec1538ffa79a36",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/79.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    },
+    {
+      "national_id": 80,
+      "kind": "official_reference",
+      "asset": "assets/reference/080-slowbro-official.png",
+      "blob_sha": "ece52b79596d02eb575bccca2340c5903b7cb5ff",
+      "metadata_blob_sha": "444f16ebf774ed2040d35a27f46961cc0463feab",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/80.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    },
+    {
+      "national_id": 81,
+      "kind": "official_reference",
+      "asset": "assets/reference/081-magnemite-official.png",
+      "blob_sha": "d7df60f856eddb34cc13aff7e800467cae690d32",
+      "metadata_blob_sha": "a1a0956db4a7ddbd32a80384e0e1a3b9e8b55866",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/81.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-10 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-10",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/cf940b9/reviews/2026-12-10.md",
+        "quality_review_blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741"
+      }
+    }
+  ]
+}

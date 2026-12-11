@@ -1,0 +1,19 @@
+{
+  "national_id": 74,
+  "name": "小拳石",
+  "english_name": "geodude",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/074-geodude-official.png",
+  "format": "PNG",
+  "size_bytes": 76553,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/74.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "eb2b09b1ea161f1bf8b7d263700671b6f2f580e0",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-04",
+  "generated_by_ai": false
+}

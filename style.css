@@ -109,10 +109,15 @@ dialog{padding:0;width:min(760px,94vw);border-radius:22px;scrollbar-color:#5a759
 .save-status{margin:0 0 12px;min-height:0;color:#b0d6cb;font-size:12px}.save-status:empty{display:none}
 .search-key{color:#9db0c9;border:1px solid #465b77;border-radius:5px;font-size:12px;padding:2px 7px;margin-right:8px;flex:none}
 .dialog-tools{display:flex;align-items:center;gap:10px}.dialog-tools .quiet-button{padding:7px 2px;min-height:44px;white-space:nowrap}
+.entry-navigation{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0 22px}
+.entry-nav-button{display:flex;align-items:center;gap:10px;min-width:0;min-height:54px;border:1px solid #49647d;border-radius:12px;background:#1b3049;color:#e1eef7;padding:9px 12px;text-align:left;cursor:pointer}
+.entry-nav-button:last-child{flex-direction:row-reverse;text-align:right}.entry-nav-button:hover:not(:disabled){border-color:#8ce7cc;background:#24415a}.entry-nav-button:disabled{opacity:.46;cursor:default}
+.entry-nav-button>span:first-child{flex:none;color:#9de8d8;font-size:20px}.entry-nav-button>span:last-child{display:grid;min-width:0;font-size:13px;line-height:1.35;overflow-wrap:anywhere}.entry-nav-button small{color:#9fb5ca;font-size:10px;font-variant-numeric:tabular-nums}
 @media(max-width:680px){
  .favorite-button{top:19px;right:19px;width:34px;height:34px;font-size:21px}
  .results-toolbar{align-items:flex-start;flex-direction:column;gap:8px}.filter-actions{width:100%;justify-content:space-between;gap:8px}
  .search-key{display:none}.dialog-actions>span{font-size:9px;letter-spacing:1px}.dialog-tools{gap:10px}.dialog-tools .quiet-button{font-size:12px}
+ .entry-navigation{gap:8px;margin:16px 0 18px}.entry-nav-button{min-height:58px;padding:8px 10px}.entry-nav-button>span:last-child{font-size:12px}
 }
 
 /* All 18 standard types share the same readable label and color token. */
