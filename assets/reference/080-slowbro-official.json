@@ -1,0 +1,19 @@
+{
+  "national_id": 80,
+  "name": "呆殼獸",
+  "english_name": "slowbro",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/080-slowbro-official.png",
+  "format": "PNG",
+  "size_bytes": 185275,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/80.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "ece52b79596d02eb575bccca2340c5903b7cb5ff",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-04",
+  "generated_by_ai": false
+}

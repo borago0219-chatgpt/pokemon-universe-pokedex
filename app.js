@@ -248,6 +248,12 @@ function applyCatalogLabels(pokemon,labels){
 
 function details(p){
  if(!p)return;
+ const orderedEntries=[...records].filter(entry=>Number.isInteger(Number(entry.id))).sort((a,b)=>Number(a.id)-Number(b.id));
+ const currentEntryIndex=orderedEntries.findIndex(entry=>Number(entry.id)===Number(p.id));
+ const previousEntry=currentEntryIndex>0?orderedEntries[currentEntryIndex-1]:null;
+ const nextEntry=currentEntryIndex>=0&&currentEntryIndex<orderedEntries.length-1?orderedEntries[currentEntryIndex+1]:null;
+ const entryNavButton=(entry,direction)=>entry?'<button id="detail-'+direction+'" type="button" class="entry-nav-button" data-entry-id="'+Number(entry.id)+'" aria-label="查看'+(direction==='prev'?'上一隻':'下一隻')+'寶可夢 '+escapeHTML(entry.name_zh||entry.name_en)+'"><span aria-hidden="true">'+(direction==='prev'?'←':'→')+'</span><span><small>#'+String(entry.id).padStart(4,'0')+'</small>'+escapeHTML(entry.name_zh||entry.name_en)+'</span></button>':'<button id="detail-'+direction+'" type="button" class="entry-nav-button" disabled><span aria-hidden="true">'+(direction==='prev'?'←':'→')+'</span><span><small>'+escapeHTML(direction==='prev'?'起點':'終點')+'</small>'+escapeHTML(direction==='prev'?'已是第一隻':'已是最後一隻')+'</span></button>';
+ const entryNavigation='<nav class="entry-navigation" aria-label="圖鑑前後瀏覽">'+entryNavButton(previousEntry,'prev')+entryNavButton(nextEntry,'next')+'</nav>';
  const relevant=guideRecords.filter(g=>Number(g.national_id)===Number(p.id)&&g.topic!=='profile');
  const games=[...new Set(['pokemon-go','main-series',...relevant.map(g=>g.game)])];
  const tabs=games.map((game,i)=>'<button type="button" class="guide-tab" id="guide-tab-'+i+'" role="tab" aria-controls="guide-content" tabindex="'+(i===0?'0':'-1')+'" aria-selected="'+(i===0?'true':'false')+'" data-game="'+escapeHTML(game)+'">'+escapeHTML(gameNames[game]||game)+'</button>').join('');
@@ -260,7 +266,13 @@ function details(p){
  const image=artworks.has(Number(p.id))?'<img class="detail-artwork" src="'+escapeHTML(artworks.get(Number(p.id)))+'" width="1024" height="1024" decoding="async" alt="'+escapeHTML(p.name_zh||p.name_en)+'插畫">':'';
  const hold=artworkHold(p.id);
  const holdNote=!artworks.has(Number(p.id))&&hold?'<p class="detailnote artwork-hold">圖片品質待複核：'+escapeHTML(hold.reason)+'。已暫緩展示。 <a href="'+escapeHTML(hold.review_ref)+'" target="_blank" rel="noopener noreferrer">審核紀錄</a></p>':'';
- $('#detailbody').innerHTML='<div class="eyebrow">NATIONAL DEX #'+String(p.id).padStart(4,'0')+'</div><h2 id="detail-title">'+escapeHTML(p.name_zh||p.name_en)+' <small>'+escapeHTML(p.name_en)+'</small></h2><div class="tags">'+renderTypeTags(p.types)+'</div>'+identitySource+catalogNotice+image+holdNote+artworkCredit(p.id)+renderProfile(p)+'<section class="guide-section"><div class="section-title"><h3>遊戲版本與攻略</h3><span class="review-pill pending">逐篇審核結果</span></div><div class="version-picker"><label for="game-select">快速切換版本</label><select id="game-select">'+options+'</select></div><div class="guide-tabs" role="tablist" aria-label="遊戲版本">'+tabs+'</div><div id="guide-content" role="tabpanel" tabindex="0"></div></section>';
+ $('#detailbody').innerHTML='<div class="eyebrow">NATIONAL DEX #'+String(p.id).padStart(4,'0')+'</div><h2 id="detail-title">'+escapeHTML(p.name_zh||p.name_en)+' <small>'+escapeHTML(p.name_en)+'</small></h2><div class="tags">'+renderTypeTags(p.types)+'</div>'+entryNavigation+identitySource+catalogNotice+image+holdNote+artworkCredit(p.id)+renderProfile(p)+'<section class="guide-section"><div class="section-title"><h3>遊戲版本與攻略</h3><span class="review-pill pending">逐篇審核結果</span></div><div class="version-picker"><label for="game-select">快速切換版本</label><select id="game-select">'+options+'</select></div><div class="guide-tabs" role="tablist" aria-label="遊戲版本">'+tabs+'</div><div id="guide-content" role="tabpanel" tabindex="0"></div></section>';
+ document.querySelectorAll('.entry-nav-button[data-entry-id]').forEach(button=>button.addEventListener('click',()=>{
+  const direction=button.id==='detail-prev'?'prev':'next';
+  details(records.find(entry=>Number(entry.id)===Number(button.dataset.entryId)));
+  const nextControl=document.getElementById('detail-'+direction);
+  if(nextControl&&!nextControl.disabled)nextControl.focus();
+ }));
  const show=game=>{
   document.querySelectorAll('.guide-tab').forEach(b=>{const selected=b.dataset.game===game;b.setAttribute('aria-selected',String(selected));b.tabIndex=selected?0:-1;if(selected)$('#guide-content').setAttribute('aria-labelledby',b.id);});
   $('#game-select').value=game;
