@@ -1,0 +1,19 @@
+{
+  "national_id": 151,
+  "name": "夢幻",
+  "english_name": "mew",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/151-mew-official.png",
+  "format": "PNG",
+  "size_bytes": 133175,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/151.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "e99f365f4f4e8c48a554df218bef5e2562a51414",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-11",
+  "generated_by_ai": false
+}

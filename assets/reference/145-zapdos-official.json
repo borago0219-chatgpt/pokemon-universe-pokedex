@@ -1,0 +1,19 @@
+{
+  "national_id": 145,
+  "name": "閃電鳥",
+  "english_name": "zapdos",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/145-zapdos-official.png",
+  "format": "PNG",
+  "size_bytes": 110704,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/145.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "7325730d09484c8c5b4f68bdc54927e306fe5ded",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-11",
+  "generated_by_ai": false
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -982,8 +982,78 @@
       "file": "assets/reference/141-kabutops-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/141.png",
       "sha": "2b70b36ed78932b36a88ea33db6eebeb4b1d727f"
+    },
+    {
+      "national_id": 142,
+      "name": "化石翼龍",
+      "file": "assets/reference/142-aerodactyl-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/142.png",
+      "sha": "eaa41902cfacfe45fc3583756d02d2f246d61eb4"
+    },
+    {
+      "national_id": 143,
+      "name": "卡比獸",
+      "file": "assets/reference/143-snorlax-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/143.png",
+      "sha": "8fa23606cbd1c6efdb76ab102c417394bedfcf93"
+    },
+    {
+      "national_id": 144,
+      "name": "急凍鳥",
+      "file": "assets/reference/144-articuno-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/144.png",
+      "sha": "8332b67697d054eaa816623055c3a79f2768a6ca"
+    },
+    {
+      "national_id": 145,
+      "name": "閃電鳥",
+      "file": "assets/reference/145-zapdos-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/145.png",
+      "sha": "7325730d09484c8c5b4f68bdc54927e306fe5ded"
+    },
+    {
+      "national_id": 146,
+      "name": "火焰鳥",
+      "file": "assets/reference/146-moltres-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/146.png",
+      "sha": "b85ed5841a03e816081829b19d8f1f2d4e111ef8"
+    },
+    {
+      "national_id": 147,
+      "name": "迷你龍",
+      "file": "assets/reference/147-dratini-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/147.png",
+      "sha": "60b06dc7d0c74654b30ffe5ce81e80daec4dcc43"
+    },
+    {
+      "national_id": 148,
+      "name": "哈克龍",
+      "file": "assets/reference/148-dragonair-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/148.png",
+      "sha": "426feb851225b8ace39ff77e86f7de3487eefb90"
+    },
+    {
+      "national_id": 149,
+      "name": "快龍",
+      "file": "assets/reference/149-dragonite-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/149.png",
+      "sha": "ed9b580e6cc050fcc0b562dd705fbbaa2d39f5f0"
+    },
+    {
+      "national_id": 150,
+      "name": "超夢",
+      "file": "assets/reference/150-mewtwo-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/150.png",
+      "sha": "6cc7469a9208ff12be7a62117f9530ba3d7bfaec"
+    },
+    {
+      "national_id": 151,
+      "name": "夢幻",
+      "file": "assets/reference/151-mew-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/151.png",
+      "sha": "e99f365f4f4e8c48a554df218bef5e2562a51414"
     }
   ],
-  "next_national_id": 142,
+  "next_national_id": 152,
   "per_run": 10
 }
