@@ -688,7 +688,8 @@
           "sources": "2026-12-12_urls_saved_needs_independent_review",
           "website_private_preview": "not_verified_visualization_technical",
           "independent_review": "awaiting_2026-12-12_009_report"
-        }
+        },
+        "technical_display_note": "目前Actions管理的data/pokemon.json中#0009 name_zh=Blastoise（非繁中）；建設者不可改該檔。網站現讀data/display-index.json，分支索引尚無#0009 entry/facts/reviewed_guides；待獨立審核內容通過後由視覺化端依固定key/SHA建立水箭龜名稱與已審展示索引，對應桌機/手機/Access驗收。這屬C8接線/展示待辦，不能把本研究草稿直接當公開內容。"
       },
       "previous_focus_technical_backlog": {
         "national_id": 8,
