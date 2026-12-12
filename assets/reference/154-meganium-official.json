@@ -1,0 +1,19 @@
+{
+  "national_id": 154,
+  "name": "大竺葵",
+  "english_name": "meganium",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/154-meganium-official.png",
+  "format": "PNG",
+  "size_bytes": 116836,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/154.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "5fb2fd78a66e6b825695f40704b06dfc29d6e04c",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-12",
+  "generated_by_ai": false
+}

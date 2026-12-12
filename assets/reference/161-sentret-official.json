@@ -1,0 +1,19 @@
+{
+  "national_id": 161,
+  "name": "尾立",
+  "english_name": "sentret",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/161-sentret-official.png",
+  "format": "PNG",
+  "size_bytes": 77798,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/161.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "2934962142056365ede762f2b1c2264e18d4386a",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-12",
+  "generated_by_ai": false
+}

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -1052,8 +1052,78 @@
       "file": "assets/reference/151-mew-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/151.png",
       "sha": "e99f365f4f4e8c48a554df218bef5e2562a51414"
+    },
+    {
+      "national_id": 152,
+      "name": "菊草葉",
+      "file": "assets/reference/152-chikorita-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/152.png",
+      "sha": "98b182af14bdcc7f10ea30080d06fec5be926399"
+    },
+    {
+      "national_id": 153,
+      "name": "月桂葉",
+      "file": "assets/reference/153-bayleef-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/153.png",
+      "sha": "18a1eddbd0d3b336f0d6501052aa606319e6bd18"
+    },
+    {
+      "national_id": 154,
+      "name": "大竺葵",
+      "file": "assets/reference/154-meganium-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/154.png",
+      "sha": "5fb2fd78a66e6b825695f40704b06dfc29d6e04c"
+    },
+    {
+      "national_id": 155,
+      "name": "火球鼠",
+      "file": "assets/reference/155-cyndaquil-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/155.png",
+      "sha": "5dacf4afb1362af7d944db5d3234196985648adb"
+    },
+    {
+      "national_id": 156,
+      "name": "火岩鼠",
+      "file": "assets/reference/156-quilava-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/156.png",
+      "sha": "61c629ec010a567effbb55d411fd1dabdd062e31"
+    },
+    {
+      "national_id": 157,
+      "name": "火暴獸",
+      "file": "assets/reference/157-typhlosion-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/157.png",
+      "sha": "2a99800f37828b66b028d761db12194ab4fbf392"
+    },
+    {
+      "national_id": 158,
+      "name": "小鋸鱷",
+      "file": "assets/reference/158-totodile-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/158.png",
+      "sha": "0818e317037559f7aac2599bcf4819d3c6281e25"
+    },
+    {
+      "national_id": 159,
+      "name": "藍鱷",
+      "file": "assets/reference/159-croconaw-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/159.png",
+      "sha": "2c1f24fccee22bf32f556f8488090faec9b46dd3"
+    },
+    {
+      "national_id": 160,
+      "name": "大力鱷",
+      "file": "assets/reference/160-feraligatr-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/160.png",
+      "sha": "439c62f1d2aa693ab6be2384db604f05474593cb"
+    },
+    {
+      "national_id": 161,
+      "name": "尾立",
+      "file": "assets/reference/161-sentret-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/161.png",
+      "sha": "2934962142056365ede762f2b1c2264e18d4386a"
     }
   ],
-  "next_national_id": 152,
+  "next_national_id": 162,
   "per_run": 10
 }
