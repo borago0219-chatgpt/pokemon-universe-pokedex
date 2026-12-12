@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "pokemon": [
     {
       "id": 1,
@@ -939,6 +939,53 @@
         "water"
       ],
       "updated_at": "2026-12-11"
+    },
+    {
+      "id": 100,
+      "name_zh": "Voltorb",
+      "name_en": "Voltorb",
+      "types": [
+        "electric"
+      ],
+      "updated_at": "2026-12-12"
+    },
+    {
+      "id": 101,
+      "name_zh": "Electrode",
+      "name_en": "Electrode",
+      "types": [
+        "electric"
+      ],
+      "updated_at": "2026-12-12"
+    },
+    {
+      "id": 102,
+      "name_zh": "Exeggcute",
+      "name_en": "Exeggcute",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "updated_at": "2026-12-12"
+    },
+    {
+      "id": 103,
+      "name_zh": "Exeggutor",
+      "name_en": "Exeggutor",
+      "types": [
+        "grass",
+        "psychic"
+      ],
+      "updated_at": "2026-12-12"
+    },
+    {
+      "id": 104,
+      "name_zh": "Cubone",
+      "name_en": "Cubone",
+      "types": [
+        "ground"
+      ],
+      "updated_at": "2026-12-12"
     },
     {
       "id": 133,
