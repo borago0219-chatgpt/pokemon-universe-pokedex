@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "project": "PokéVerse",
-  "last_research_run": "2026-12-11",
-  "last_successful_write": "2026-12-11",
+  "last_research_run": "2026-12-12",
+  "last_successful_write": "2026-12-12",
   "daily_limits": {
     "max_distinct_national_ids": 1,
     "image_prompts_per_focus": 1,
@@ -616,127 +616,96 @@
     }
   ],
   "daily_focus": {
-    "date": "2026-12-11",
-    "national_id": 8,
-    "name_zh": "卡咪龜",
-    "name_en": "Wartortle",
+    "date": "2026-12-12",
+    "national_id": 9,
+    "name_zh": "水箭龜",
+    "name_en": "Blastoise",
     "status": "incomplete",
     "completed": false,
-    "research_status": "M1_M2_patched_in_original_keys_awaiting_independent_recheck",
-    "image_status": "official_reference_quality_pass_2026-11-29_sha_88d620cea24eef7622b5a25106fbca94b88c4141_rights_separate",
+    "research_status": "fixed_scope_read_research_in_progress",
+    "image_status": "official_reference_quality_pass_2026-11-29_sha_7af9de8755f499e243869cba85eb3fdfbfeb6ee5_rights_separate",
     "preview_status": "not_verified_visualization_role",
-    "review_status": "2026-12-10_audit_3_pass_2_fail_M1_M2_patched_awaiting_2026-12-11_recheck",
+    "review_status": "awaiting_009_independent_review",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C4／M1：原key 8:main-series:moveset 已補第1代卡咪龜Lv.47水炮必須從Lv.36取消進化的條件；待獨立審核新blob後關閉。",
-      "C5／M2：原key 8:pokemon-go:moveset 已補2026/12賽季新增Waterfall（攀瀑）及官方公告；待獨立審核新blob後關閉。",
-      "C8：#0008同內容版本私人網站驗收未驗證，由視覺化端處理；不能冒稱通過或發布，若其餘C1–C7及獨立審核通過，C8單獨不鎖號。",
-      "圖片展示／發布：#0008既有官方參考圖品質已過；權利依據、存取與接線各自留視覺化端判定。"
+      "C1–C5與C7：#0009固定表v1已讀，依G01–G19及GO逐項研究，未經獨立審核不得報通過。",
+      "C8：#0009同內容版本私人網站驗收未驗證，視覺化端技術待辦；C8單獨不鎖號。",
+      "圖片展示／發布：#0009官方參考圖品質已有同SHA批准，權利依據、存取與接線分列，視覺化端處理。"
     ],
-    "source_checked_at": "2026-12-11",
-    "selected_reason": "2026-12-10獨立審核#0008五篇過3、沒過2，C4與C5有M1/M2具體核心缺口；12/11沿用#0008，不研究#0009。C8未驗證單列技術待辦。",
+    "source_checked_at": "2026-12-12",
+    "selected_reason": "12/11獨立審核#0008五篇全過、C1–C7通過且重大缺口0；12/12跨台灣日依序設定#0009，#0008 C8未驗證另交視覺化端。",
     "handoff": {
       "construction": {
-        "status": "M1_M2_patched_in_original_keys_awaiting_independent_recheck",
-        "last_updated_at": "2026-12-11",
+        "status": "fixed_scope_read_research_in_progress",
+        "last_updated_at": "2026-12-12",
         "fixed_scope": {
-          "path": "reviews/008-fixed-scope-2026-12-09.md",
-          "blob_sha": "2c103ea7703d0b77b68aedaabca9e7cd34e992e4",
+          "path": "reviews/009-fixed-scope-2026-12-11.md",
+          "blob_sha": "212312b211e3b07d8105be6dc7f04f7b884eba5f",
           "version": "v1",
-          "focus_id": 8,
+          "focus_id": 9,
           "branch": "work/builder-main-rescue-20261126"
         },
         "prior_review": {
-          "path": "reviews/2026-12-09.md",
-          "blob_sha": "479f46e3e4aeed92e5c76e035f50a3bbee078036",
-          "evening_path": "reviews/2026-12-09-evening-007.md",
-          "evening_blob_sha": "9b7e080ddb69bd2eb6a00f20739af9523ab0e63f",
-          "adjudicated_guide_blob_sha": "25de95110376e3128e17039995ec57cb0cc3460f",
-          "prior_focus_id": 7,
+          "path": "reviews/2026-12-11.md",
+          "blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb",
+          "adjudicated_guide_blob_sha": "51d52f3d6f659c23ea7f7f582410e4fd59a06906",
+          "prior_focus_id": 8,
           "c1_c7": "passed",
           "major_gaps": 0
         },
         "guide_keys": [
-          "8:main:profile",
-          "8:main-series:availability",
-          "8:main-series:moveset",
-          "8:pokemon-go:capture",
-          "8:pokemon-go:moveset"
+          "9:main:profile",
+          "9:main-series:availability",
+          "9:main-series:moveset",
+          "9:pokemon-go:capture",
+          "9:pokemon-go:moveset"
         ],
-        "review_gap_keys_pending": [
-          "8:main-series:moveset",
-          "8:pokemon-go:moveset"
-        ],
-        "notes": "依12/10固定表審核只修M1/M2：G01/G02水炮Lv47延後Lv36進化；GO一般普通招加入2026/12官方新增攀瀑及公告。其他已過key不重研，XY Friend Safari等可選細節不列阻礙。",
-        "preview_test": "建設者不操作Visit、部署或網站驗收。",
         "image_evidence": {
-          "file": "assets/reference/008-wartortle-official.png",
-          "metadata": "assets/reference/008-wartortle-official.json",
-          "metadata_blob_sha": "50bb1a81f5e1741b59947cf696058347dff49015",
-          "image_blob_sha": "88d620cea24eef7622b5a25106fbca94b88c4141",
+          "file": "assets/reference/009-blastoise-official.png",
+          "metadata": "assets/reference/009-blastoise-official.json",
+          "metadata_blob_sha": "9d8469f156ef55c9dd14b97c1091dbea0e73c286",
+          "image_blob_sha": "7af9de8755f499e243869cba85eb3fdfbfeb6ee5",
           "quality_review": "reviews/2026-11-29.md",
           "quality": "passed",
           "generated_by_ai": false,
           "publication": "not_verified_by_builder"
         },
-        "next_step": "審核員只針對新guides blob 51d52f3d6f659c23ea7f7f582410e4fd59a06906 的M1/M2與實質變更寫reviews/；其他三篇沿用12/10通過。若獨立審核確認C1–C7無重大缺口，僅下個台灣日可依序設#0009，且須先有審核員#0009事前固定表。C8另交視覺化端。",
-        "guide_commit_sha": "9004d08eeed4e6e5423858a392df3c5fee0850e6",
-        "guide_blob_sha": "51d52f3d6f659c23ea7f7f582410e4fd59a06906",
-        "version_groups": "G01-G19 (19 groups; generations 1-9 incl. remake/Let's Go/Legends/DLC)",
-        "guide_status": "3 prior keys passed; M1/M2 patched in original keys, awaiting independent recheck",
-        "source_checked_at": "2026-12-11",
-        "current_review": {
-          "path": "reviews/2026-12-10.md",
-          "blob_sha": "8bb17923a02bd4d6765b98413b69680edd7cd741",
-          "adjudicated_guide_blob_sha": "e4d02ac86ca02fed6fbd816b6f2a3e0a54dc6fb5",
-          "passed_keys": [
-            "8:main:profile",
-            "8:main-series:availability",
-            "8:pokemon-go:capture"
-          ],
-          "pending_fixes": [
-            "M1",
-            "M2"
-          ],
-          "result": "C1-C3,C6,C7 passed; C4,C5 failed in old blob; C8 unverified"
-        }
+        "preview_test": "建設者不操作Visit、部署或網站驗收。",
+        "next_step": "按#0009固定表G01–G19及GO研究，同號交審核；C8由視覺化端依每日一次上限驗證。"
       },
       "previous_focus_technical_backlog": {
-        "national_id": 7,
+        "national_id": 8,
         "section": "C8",
         "status": "unverified_authenticated_private_site",
         "owner": "visualization",
-        "review_path": "reviews/2026-12-09-evening-007.md",
-        "note": "#007內容C1–C7通過，登入後正式畫面仍未獨立核實。",
+        "review_path": "reviews/2026-12-11.md",
+        "note": "#0008內容C1–C7與五篇攻略全過；同五篇登入後完整畫面未驗證，未接線兩篇不得報已發布。",
         "prior_backlog": {
-          "national_id": 6,
+          "national_id": 7,
           "section": "C8",
-          "status": "unverified",
+          "status": "unverified_authenticated_private_site",
           "owner": "visualization",
-          "review_path": "reviews/2026-12-07.md",
-          "note": "#006內容C1–C7通過，網站接線及私人預覽待視覺化端驗證。",
+          "review_path": "reviews/2026-12-09-evening-007.md",
+          "note": "#007內容C1–C7通過，登入後正式畫面仍未獨立核實。",
           "prior_backlog": {
-            "national_id": 5,
+            "national_id": 6,
             "section": "C8",
             "status": "unverified",
             "owner": "visualization",
-            "review_path": "reviews/2026-12-05.md",
-            "note": "#005 五篇內容已審通過，網站接線、登入後畫面與直接素材保護待視覺化端驗證。"
+            "review_path": "reviews/2026-12-07.md",
+            "note": "#006內容C1–C7通過，網站接線及私人預覽待視覺化端驗證。",
+            "prior_backlog": {
+              "national_id": 5,
+              "section": "C8",
+              "status": "unverified",
+              "owner": "visualization",
+              "review_path": "reviews/2026-12-05.md",
+              "note": "#005 五篇內容已審通過，網站接線、登入後畫面與直接素材保護待視覺化端驗證。"
+            }
           }
         }
       },
-      "next_day_action": "12/11只處理#0008；等待審核員重核兩組修正。未有內容通過及#0009事前表前，不研究下一號。",
-      "completion_checks": {
-        "profile": "passed_2026-12-10_review",
-        "main_series_availability": "G01-G19_passed_2026-12-10_review",
-        "version_capture": "passed_2026-12-10_review",
-        "main_series_movesets": "M1_patched_awaiting_independent_recheck",
-        "pokemon_go": "capture_passed_M2_patched_awaiting_independent_recheck",
-        "generated_or_saved_candidate_image": "existing_official_reference_quality_pass_non_ai_rights_separate",
-        "sources": "passed_2026-12-10_review_official_M2_source_added_2026-12-11",
-        "website_private_preview": "not_verified_visualization_technical",
-        "independent_review": "2026-12-10_3_keys_passed_2_keys_pending_new_blob"
-      }
+      "next_day_action": "12/12只處理#0009，不研究#0010。"
     },
     "completion_checks": {
       "profile": "research_in_progress",
@@ -747,7 +716,7 @@
       "generated_or_saved_candidate_image": "existing_official_reference_quality_pass_non_ai_rights_separate",
       "sources": "research_in_progress",
       "website_private_preview": "not_verified_visualization_technical",
-      "independent_review": "awaiting_008_report"
+      "independent_review": "awaiting_009_report"
     }
   },
   "focus_policy": {
@@ -761,8 +730,8 @@
     "on_unfinished_next_day": "carry_same_national_id unless only C8 technical preview check remains after C1-C7 and independent content review pass",
     "on_finished_same_day": "stop_without_selecting_next",
     "backfill_rule": "舊寶可夢因版本更新而需修訂時，只記入 update_backfill 待辦，保留原始主流程編號；三個主流程排程不得因此跳號或同日處理第二隻。回補需另行安排不破壞主流程的處理時段。",
-    "last_content_completed_national_id": 7,
-    "last_advanced_national_id": 7,
+    "last_content_completed_national_id": 8,
+    "last_advanced_national_id": 8,
     "advance_condition": "C1-C7 and independent content review pass; C8 alone may remain a tracked technical backlog under fixed-scope v2"
   }
 }
