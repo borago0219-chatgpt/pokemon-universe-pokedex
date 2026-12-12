@@ -622,21 +622,21 @@
     "name_en": "Blastoise",
     "status": "incomplete",
     "completed": false,
-    "research_status": "fixed_scope_read_research_in_progress",
+    "research_status": "five_fixed_scope_keys_saved_awaiting_independent_review",
     "image_status": "official_reference_quality_pass_2026-11-29_sha_7af9de8755f499e243869cba85eb3fdfbfeb6ee5_rights_separate",
     "preview_status": "not_verified_visualization_role",
-    "review_status": "awaiting_009_independent_review",
+    "review_status": "awaiting_2026-12-12_009_report",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C1–C5與C7：#0009固定表v1已讀，依G01–G19及GO逐項研究，未經獨立審核不得報通過。",
-      "C8：#0009同內容版本私人網站驗收未驗證，視覺化端技術待辦；C8單獨不鎖號。",
-      "圖片展示／發布：#0009官方參考圖品質已有同SHA批准，權利依據、存取與接線分列，視覺化端處理。"
+      "C1–C5與C7：#0009五篇固定範圍攻略與G01–G19已存非main分支，status=needs_review；待獨立審核逐key核對，未判通過。",
+      "C8：#0009同版網站搜尋、詳情、版本、GO、圖片與Access登入後畫面未驗證；由視覺化端依每日一次上限處理。",
+      "圖片展示／發布：#0009官方參考圖固定SHA品質既有審核通過，權利依據、私人存取、接線與發布仍分列，建設者未操作。"
     ],
     "source_checked_at": "2026-12-12",
     "selected_reason": "12/11獨立審核#0008五篇全過、C1–C7通過且重大缺口0；12/12跨台灣日依序設定#0009，#0008 C8未驗證另交視覺化端。",
     "handoff": {
       "construction": {
-        "status": "fixed_scope_read_research_in_progress",
+        "status": "five_fixed_scope_keys_saved_awaiting_independent_review",
         "last_updated_at": "2026-12-12",
         "fixed_scope": {
           "path": "reviews/009-fixed-scope-2026-12-11.md",
@@ -671,7 +671,24 @@
           "publication": "not_verified_by_builder"
         },
         "preview_test": "建設者不操作Visit、部署或網站驗收。",
-        "next_step": "按#0009固定表G01–G19及GO研究，同號交審核；C8由視覺化端依每日一次上限驗證。"
+        "next_step": "審核員對guides blob 6739220ce3218b7acd0fa3356ea6557826a9f4ca 的#0009五篇依固定表C1–C7逐key獨立審核，只在reviews/寫判定；視覺化端處理C8與單項網站接線及存取驗證。未審稿不可當已批准展示資料。",
+        "guide_commit_sha": "0671c953fec9161164198f35d1a9e92b3c89e8fd",
+        "guide_blob_sha": "6739220ce3218b7acd0fa3356ea6557826a9f4ca",
+        "guide_status": "five_original_keys_needs_review_awaiting_independent_009_audit",
+        "version_groups": "G01-G19 (19 groups; 44 version/DLC entries; generations 1-9 incl remake/Let's Go/Legends)",
+        "source_checked_at": "2026-12-12",
+        "notes": "#0009固定表v1先讀；五篇涵蓋本體及Mega/超極巨適用差異、G01–G19主要取得路線、分作合法配招、GO三普通招/四一般特殊招與限定加農水炮、PvE/PvP用途。當期台灣輪替unknown；精確生成率、所有替代配招不列核心門檻。",
+        "completion_checks": {
+          "profile": "research_saved_needs_independent_review",
+          "main_series_availability": "G01-G19_research_saved_needs_independent_review",
+          "version_capture": "research_saved_needs_independent_review",
+          "main_series_movesets": "research_saved_needs_independent_review",
+          "pokemon_go": "research_saved_needs_independent_review",
+          "generated_or_saved_candidate_image": "official_reference_quality_pass_2026-11-29_rights_separate",
+          "sources": "2026-12-12_urls_saved_needs_independent_review",
+          "website_private_preview": "not_verified_visualization_technical",
+          "independent_review": "awaiting_2026-12-12_009_report"
+        }
       },
       "previous_focus_technical_backlog": {
         "national_id": 8,
@@ -705,18 +722,18 @@
           }
         }
       },
-      "next_day_action": "12/12只處理#0009，不研究#0010。"
+      "next_day_action": "只在12/13核實#0009獨立報告及固定表C1–C7後，決定同號修補或下一連續編號；不得因C8單獨鎖號。當日不研究#0010。"
     },
     "completion_checks": {
-      "profile": "research_in_progress",
-      "main_series_availability": "research_in_progress",
-      "version_capture": "research_in_progress",
-      "main_series_movesets": "research_in_progress",
-      "pokemon_go": "research_in_progress",
-      "generated_or_saved_candidate_image": "existing_official_reference_quality_pass_non_ai_rights_separate",
-      "sources": "research_in_progress",
+      "profile": "research_saved_needs_independent_review",
+      "main_series_availability": "G01-G19_research_saved_needs_independent_review",
+      "version_capture": "research_saved_needs_independent_review",
+      "main_series_movesets": "research_saved_needs_independent_review",
+      "pokemon_go": "research_saved_needs_independent_review",
+      "generated_or_saved_candidate_image": "official_reference_quality_pass_2026-11-29_rights_separate",
+      "sources": "2026-12-12_urls_saved_needs_independent_review",
       "website_private_preview": "not_verified_visualization_technical",
-      "independent_review": "awaiting_009_report"
+      "independent_review": "awaiting_2026-12-12_009_report"
     }
   },
   "focus_policy": {
