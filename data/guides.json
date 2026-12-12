@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "guides": [
     {
       "key": "25:pokemon-go:capture",
@@ -8581,6 +8581,889 @@
           "version": "2026-12-01 season attack availability update",
           "region": "global",
           "checked_at": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "national_id": 9,
+      "checked_at": "2026-12-12",
+      "status": "needs_review",
+      "key": "9:main:profile",
+      "game": "main",
+      "topic": "profile",
+      "content": {
+        "display_name": "水箭龜 Blastoise",
+        "national_id": 9,
+        "name_zh": "水箭龜",
+        "name_en": "Blastoise",
+        "name_ja": "カメックス",
+        "category": "甲殼寶可夢",
+        "types": [
+          "water"
+        ],
+        "height_m": 1.6,
+        "weight_kg": 85.5,
+        "abilities": {
+          "regular": [
+            "Torrent（激流）"
+          ],
+          "hidden": [
+            "Rain Dish（雨盤）"
+          ],
+          "mechanics_note": "第1／2代與Let's Go不套用現代特性；Mega水箭龜的特性是Mega Launcher（超級發射器），Pokémon GO另有系統。"
+        },
+        "base_stats_from_generation_2": {
+          "hp": 79,
+          "attack": 83,
+          "defense": 100,
+          "special_attack": 85,
+          "special_defense": 105,
+          "speed": 78,
+          "total": 530
+        },
+        "generation_1_stat_note": "第1代單一Special=85；不能把後世特攻85／特防105套回第1代。",
+        "evolution": "傑尼龜Lv.16→卡咪龜Lv.36→水箭龜；Pokémon GO則需25／100顆同系糖果。",
+        "forms": "本體水箭龜；Mega水箭龜只在支援Mega的作品及GO適用（1.6m／101.1kg、Mega Launcher、種族值總630），劍盾另有具資格個體的超極巨水箭龜與G-Max Cannonade。朱紫不支援Mega／超極巨；Z-A有Mega但沒有超極巨。",
+        "game_scope_note": "取得與特殊型態依各作機制分列，不把Mega或超極巨條件搬到其他版本。"
+      },
+      "sources": [
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0009/",
+          "title": "台灣官方圖鑑 #0009",
+          "type": "official_pokedex",
+          "version": "national",
+          "region": "Taiwan",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0009_1/",
+          "title": "台灣官方圖鑑 Mega 水箭龜",
+          "type": "official_pokedex",
+          "version": "Mega",
+          "region": "Taiwan",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://tw.portal-pokemon.com/pokedex/0009_2/",
+          "title": "台灣官方圖鑑超極巨水箭龜",
+          "type": "official_pokedex",
+          "version": "Gigantamax",
+          "region": "Taiwan",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise",
+          "title": "Pokémon Database Blastoise species and stats",
+          "type": "community_game_database",
+          "version": "G01-G19",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "national_id": 9,
+      "checked_at": "2026-12-12",
+      "status": "needs_review",
+      "key": "9:main-series:availability",
+      "game": "main-series",
+      "topic": "availability",
+      "content": {
+        "display_name": "水箭龜 Blastoise",
+        "coverage": "依#009固定表G01–G19逐組列主要路線；前階進化、直接團體戰／DLC捕捉、交換轉入、不支援分開，未知不當不存在。",
+        "version_groups": [
+          {
+            "group": "G01",
+            "versions": [
+              "Red",
+              "Green (Japan)",
+              "Blue (Japan)",
+              "Blue (International)"
+            ],
+            "availability": "evolve_starter_or_trade",
+            "method": "真新鎮大木博士三選一先領傑尼龜，養至Lv.36進化水箭龜；未選可與相容第1代版本直接交換水箭龜或傑尼龜後進化。",
+            "limits": "本地無已核實一般野生水箭龜；進化不是直接捕捉。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G02",
+            "versions": [
+              "Yellow"
+            ],
+            "availability": "evolve_gift_or_trade",
+            "method": "先擊敗枯葉市馬志士取得橘色徽章，再向君莎領傑尼龜，養至Lv.36進化；也可與相容第1代交換水箭龜。",
+            "limits": "黃版贈送條件與Let's Go累計捕捉60隻不同。",
+            "source_url": "https://www.serebii.net/yellow/Walkthrough/18-vermillion_city.shtml",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G03",
+            "versions": [
+              "Gold",
+              "Silver",
+              "Crystal"
+            ],
+            "availability": "trade_or_breed_then_evolve",
+            "method": "由相容第1代透過時光膠囊轉入水箭龜／傑尼龜，或同代交換；取得可生蛋親代後孵傑尼龜，再養至Lv.36。",
+            "limits": "無已核實本地野生；歷史連線今日可用性未實測。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G04",
+            "versions": [
+              "Ruby",
+              "Sapphire",
+              "Emerald"
+            ],
+            "availability": "cross_game_trade_or_breed_then_evolve",
+            "method": "從相容第3代（如火紅／葉綠）交換水箭龜，或交換傑尼龜後養至Lv.36；有相容親代可孵傑尼龜再進化。",
+            "limits": "紅寶石／藍寶石／綠寶石本篇無已核實一般原生野生水箭龜。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G05",
+            "versions": [
+              "FireRed",
+              "LeafGreen"
+            ],
+            "availability": "evolve_starter_or_trade",
+            "method": "真新鎮大木博士三選一領傑尼龜，養至Lv.36進化水箭龜；也可相容交換水箭龜／前階，或孵蛋後進化。",
+            "limits": "不是直接野生捕捉水箭龜。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G06",
+            "versions": [
+              "Diamond",
+              "Pearl",
+              "Platinum"
+            ],
+            "availability": "pal_park_transfer_trade_or_evolve",
+            "method": "取得全國圖鑑後，從相容GBA卡匣用221號道路帕爾公園單向移入水箭龜；亦可第4代交換，或孵傑尼龜養至Lv.36。",
+            "limits": "帕爾公園為跨代接收，非神奧原生野生。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G07",
+            "versions": [
+              "HeartGold",
+              "SoulSilver"
+            ],
+            "availability": "postgame_starter_then_evolve_or_trade",
+            "method": "打敗赤紅後在真新鎮大木博士處三選一領傑尼龜，養至Lv.36；也可相容交換水箭龜、孵蛋後進化。",
+            "limits": "大木贈送為後期取得，不是遊戲一開始的初始寶可夢。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G08",
+            "versions": [
+              "Black",
+              "White"
+            ],
+            "availability": "poke_transfer_trade_or_breed_then_evolve",
+            "method": "通關並取得全國圖鑑後，經寶可傳送由相容第4代移入水箭龜；或同代交換，或孵傑尼龜養至Lv.36。",
+            "limits": "沒有已核實本地野生水箭龜。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G09",
+            "versions": [
+              "Black 2",
+              "White 2"
+            ],
+            "availability": "poke_transfer_trade_or_breed_then_evolve",
+            "method": "可由相容第4代寶可傳送水箭龜，或第5代相容交換；孵傑尼龜後升到Lv.36也是路線。",
+            "limits": "歷史配信不冒稱現時可領。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G10",
+            "versions": [
+              "X",
+              "Y"
+            ],
+            "availability": "sycamore_gift_then_evolve_or_trade",
+            "method": "密阿雷市與布拉塔諾博士對戰後三選一領傑尼龜，養至Lv.36進化水箭龜；也可相容交換水箭龜。",
+            "limits": "博士直接贈送的是傑尼龜；水箭龜Mega石是進化條件，不是水箭龜的直接取得。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G11",
+            "versions": [
+              "Omega Ruby",
+              "Alpha Sapphire"
+            ],
+            "availability": "trade_bank_or_breed_then_evolve",
+            "method": "由相容第6代交換水箭龜／傑尼龜，或透過當年相容Bank路線轉入；傑尼龜養至Lv.36。",
+            "limits": "未核實豐緣本篇一般野生水箭龜；Bank當前服務可用性未實測。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G12",
+            "versions": [
+              "Sun",
+              "Moon"
+            ],
+            "availability": "trade_bank_or_breed_then_evolve",
+            "method": "由相容第7代交換水箭龜／傑尼龜，或由相容Bank轉入，將傑尼龜養至Lv.36。",
+            "limits": "原日／月不套用究極版星期一島嶼掃描；Bank現況未實測。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G13",
+            "versions": [
+              "Ultra Sun",
+              "Ultra Moon"
+            ],
+            "availability": "island_scan_squirtle_then_evolve",
+            "method": "在究極之日／究極之月累積100 QR點，星期一於美樂美樂島海繞洞窟（Seaward Cave）使用島嶼掃描捕獲Lv.12傑尼龜，升至Lv.36進化水箭龜；亦可相容交換水箭龜。",
+            "limits": "島嶼掃描不是通常野生遇敵；水箭龜不冒稱掃描直接出現。",
+            "source_url": "https://www.serebii.net/ultrasunultramoon/islandscan.shtml",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G14",
+            "versions": [
+              "Let's Go, Pikachu!",
+              "Let's Go, Eevee!"
+            ],
+            "availability": "evolve_squirtle_or_go_park_trade",
+            "method": "兩版於24／25號道路或雙子島找傑尼龜後養至Lv.36；枯葉市君莎在累計捕捉60隻後也贈送傑尼龜。GO中的水箭龜可單向送至淺紅市GO Park再捕，或與相容Let's Go版本交換。",
+            "limits": "未核實Let's Go本地通常野生水箭龜；GO Park須解鎖、連結並重捕。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G15",
+            "versions": [
+              "Sword",
+              "Shield",
+              "Isle of Armor DLC",
+              "Crown Tundra DLC"
+            ],
+            "availability": "armor_gift_evolution_armor_max_raid_trade_home",
+            "method": "基礎劍／盾可相容交換或HOME轉入水箭龜；《鎧之孤島》武館第一試煉後二選一領傑尼龜，升至Lv.36；鎧島 Workout Sea／Stepping-Stone Sea 的Max Raid可直接捕水箭龜。",
+            "limits": "基礎版、鎧島贈前階、鎧島Max Raid分開；冠雪沒有本輪已核實的另一本地路線，可沿用相容交換／HOME及鎧島取得個體。超極巨需對應資格或極巨湯。",
+            "source_url": "https://www.serebii.net/pokedex-swsh/blastoise/",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G16",
+            "versions": [
+              "Brilliant Diamond",
+              "Shining Pearl"
+            ],
+            "availability": "underground_squirtle_then_evolve_or_trade",
+            "method": "取得全國圖鑑後，在地下大洞窟的泉源／河岸／靜水空洞捕傑尼龜並養至Lv.36；亦可相容交換水箭龜。",
+            "limits": "兩版均可；沒有核實地下直接野生水箭龜，精確刷新率未查。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G17",
+            "versions": [
+              "Legends: Arceus"
+            ],
+            "availability": "unsupported",
+            "method": "《傳說 阿爾宙斯》不支援水箭龜，也不能用HOME將其帶入。",
+            "limits": "捕捉、配招均不適用；與地點未知不同。",
+            "source_url": "https://pokemondb.net/pokedex/blastoise",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G18",
+            "versions": [
+              "Scarlet",
+              "Violet",
+              "The Indigo Disk DLC"
+            ],
+            "availability": "home_trade_or_indigo_squirtle_evolution",
+            "method": "朱／紫可相容HOME轉入或交換水箭龜；持《藍之圓盤》進入藍莓學園聯盟社，花3,000 BP升級峽谷生態區生物多樣性，在峽谷區捕傑尼龜後養至Lv.36。",
+            "limits": "本篇與DLC前階野生分開；未核實DLC直接原生野生水箭龜；本作不支援Mega或超極巨。",
+            "source_url": "https://www.serebii.net/scarletviolet/terariumstarters.shtml",
+            "source_status": "checked_2026-12-12"
+          },
+          {
+            "group": "G19",
+            "versions": [
+              "Legends: Z-A",
+              "Mega Dimension DLC"
+            ],
+            "availability": "base_squirtle_evolution_dlc_direct_blastoise",
+            "method": "本篇支線22（主線8及登錄30隻後）三選一領Lv.5傑尼龜；主線39解鎖第20野生區亦可捕前階，升至Lv.36。超次元爆湧DLC水屬性4★／5★異次元野生區1可直接捕水箭龜。",
+            "limits": "本篇前階進化與DLC直接遭遇分開；DLC需解鎖異次元區，星級區域不保證每次必出。Mega需另取得水箭龜進化石。",
+            "source_url": "https://www.serebii.net/legendsz-a/hyperspacewildzone/water.shtml",
+            "source_status": "checked_2026-12-12"
+          }
+        ],
+        "transfer_note": "相容交換／轉入僅適用所述作品與當時服務條件；歷史連線現況未實測。",
+        "direct_encounter_note": "劍盾鎧島Max Raid與Z-A超次元爆湧4★／5★有直接水箭龜路線；其他前階進化不可寫成直接野生。"
+      },
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise",
+          "title": "Pokémon Database Blastoise game locations",
+          "type": "community_game_database",
+          "version": "G01-G19",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/squirtle",
+          "title": "Pokémon Database Squirtle game locations",
+          "type": "community_game_database",
+          "version": "G01-G19",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.serebii.net/ultrasunultramoon/islandscan.shtml",
+          "title": "Serebii USUM Island Scan",
+          "type": "community_game_database",
+          "version": "G13",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.serebii.net/pokedex-swsh/blastoise/",
+          "title": "Serebii Sword/Shield Blastoise Max Raid",
+          "type": "community_game_database",
+          "version": "G15",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.serebii.net/scarletviolet/terariumstarters.shtml",
+          "title": "Serebii Terarium starters",
+          "type": "community_game_database",
+          "version": "G18",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.serebii.net/legendsz-a/hyperspacewildzone/water.shtml",
+          "title": "Serebii Z-A water hyperspace zones",
+          "type": "community_game_database",
+          "version": "G19",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "national_id": 9,
+      "checked_at": "2026-12-12",
+      "status": "needs_review",
+      "key": "9:main-series:moveset",
+      "game": "main-series",
+      "topic": "moveset",
+      "content": {
+        "display_name": "水箭龜 Blastoise",
+        "scope": "G01–G19按各作本體招式池及機制分組；代表劇情／單打／雙打思路，非官方或當季競技最佳排名。",
+        "version_groups": [
+          {
+            "groups": [
+              "G01",
+              "G02"
+            ],
+            "games": "紅／綠／藍、皮卡丘版",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Body Slam（泰山壓頂；TM08）",
+              "Hydro Pump（水炮；水箭龜Lv.52）"
+            ],
+            "mode": "劇情／單打；傳統雙打不適用",
+            "use": "第1代水與冰按單一Special處理；衝浪穩定，水炮高威力但命中較低。",
+            "stage": "傑尼龜先升至16成卡咪龜、36成水箭龜；水箭龜本體52學水炮，HM／TM須另取得。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/1"
+          },
+          {
+            "groups": [
+              "G03"
+            ],
+            "games": "金／銀／水晶",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Icy Wind（冰凍之風；TM16）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；前階保留）"
+            ],
+            "mode": "劇情／單打；雙打不作本作通用模式",
+            "use": "第2代水／冰／惡按屬性判特殊；冰凍之風減速，守住擋回合。",
+            "stage": "須先交換／孵前階並升至36；咬住須由前階保留或合法招式回憶；冰凍光束只在水晶教學途徑，不列三版共通。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/2"
+          },
+          {
+            "groups": [
+              "G04",
+              "G05"
+            ],
+            "games": "紅寶石／藍寶石／綠寶石、火紅／葉綠",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；前階保留）"
+            ],
+            "mode": "劇情／單打／有條件雙打",
+            "use": "第3代水冰惡按屬性判特殊；衝浪雙打可能波及隊友。",
+            "stage": "豐緣先從相容作品交換；火紅葉綠初始前階升至36；咬住需前階保留。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/3"
+          },
+          {
+            "groups": [
+              "G06",
+              "G07"
+            ],
+            "games": "鑽石／珍珠／白金、心金／魂銀",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；前階保留）"
+            ],
+            "mode": "劇情／單打／有條件雙打",
+            "use": "第4代物特分家後衝浪冰光是特殊、咬住是物理；雙打衝浪注意隊友。",
+            "stage": "Pal Park接收或HGSS後期取得前階；升至36，再依版本取得TM／HM。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/4"
+          },
+          {
+            "groups": [
+              "G08",
+              "G09"
+            ],
+            "games": "黑／白、黑2／白2",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；前階保留）"
+            ],
+            "mode": "劇情／單打／有條件雙打",
+            "use": "特殊水冰打點與守住，咬住為物理補盲；不作當季排名。",
+            "stage": "先由寶可傳送或交換取得，再核實前階咬住與各TM／HM。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/5"
+          },
+          {
+            "groups": [
+              "G10",
+              "G11"
+            ],
+            "games": "X／Y、歐米加紅寶石／阿爾法藍寶石",
+            "moves": [
+              "Water Pulse（水之波動；升級招Lv.28／前階保留）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Dark Pulse（惡之波動；TM97）",
+              "Protect（守住；TM17）"
+            ],
+            "mode": "劇情／單打／有條件雙打；Mega可用作品才適用",
+            "use": "本體用水／冰／惡補盲；持水箭龜進化石Mega後，Mega Launcher強化符合條件的波動類招式，非所有水招都加成。",
+            "stage": "XY先領前階升至36；ORAS先相容交換；Mega需持進化石，TM按作品取得。",
+            "form": "regular_or_mega",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/6"
+          },
+          {
+            "groups": [
+              "G12",
+              "G13"
+            ],
+            "games": "日／月、究極之日／究極之月",
+            "moves": [
+              "Scald（熱水；TM55）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Dark Pulse（惡之波動；TM97）",
+              "Protect（守住；TM17）"
+            ],
+            "mode": "劇情／單打／有條件雙打",
+            "use": "熱水可灼傷、冰光補盲；日／月及究極版在取得Key Stone與水箭龜進化石後可Mega，不可當開局即有。",
+            "stage": "原日月外部轉入；究極版可掃描傑尼龜升至36。 Mega需後期取得相應石與進化鑰石。",
+            "form": "regular_or_mega",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/7"
+          },
+          {
+            "groups": [
+              "G14"
+            ],
+            "games": "Let's Go皮卡丘／伊布",
+            "moves": [
+              "Scald（熱水；TM29）",
+              "Ice Beam（冰凍光束；TM55）",
+              "Dark Pulse（惡之波動；TM20）",
+              "Protect（守住；TM07）"
+            ],
+            "mode": "劇情／單打／有條件雙打",
+            "use": "本作無一般特性或攜帶道具；Mega需使用本作水箭龜進化石且符合進度，不能套其他世代TM編號。",
+            "stage": "先將傑尼龜升至36或由GO Park取得水箭龜；所有TM另行取得。",
+            "form": "regular_or_mega",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/7"
+          },
+          {
+            "groups": [
+              "G15"
+            ],
+            "games": "劍／盾及鎧之孤島／冠之雪原",
+            "moves": [
+              "Shell Smash（破殼；Lv.35招式）",
+              "Surf（衝浪；TR04）",
+              "Ice Beam（冰凍光束；TR05）",
+              "Protect（守住；TM25）"
+            ],
+            "mode": "劇情／單打／有條件雙打",
+            "use": "破殼升攻擊、特攻、速度並降雙防；可搭白色香草抵銷一次下降，雙打守住視隊友。超極巨水招會變G-Max Cannonade，不是每隻水箭龜都有資格。",
+            "stage": "Lv.35前階可學破殼，水箭龜也列本體Lv.35招式／回憶；取得鎧島個體或Max Raid個體後核實招式、TR及超極巨資格。",
+            "form": "regular_or_gigantamax",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/8"
+          },
+          {
+            "groups": [
+              "G16"
+            ],
+            "games": "晶燦鑽石／明亮珍珠",
+            "moves": [
+              "Shell Smash（破殼；Lv.35）",
+              "Surf（衝浪；TM95）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）"
+            ],
+            "mode": "劇情／單打／有條件雙打",
+            "use": "破殼後使用水冰特殊輸出；雙打衝浪注意隊友，守住供回合管理。",
+            "stage": "取得全國圖鑑後捕前階升至36，或交換水箭龜；招式表與TM依本作，非劍盾TR。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/8"
+          },
+          {
+            "groups": [
+              "G18"
+            ],
+            "games": "朱／紫及藍之圓盤",
+            "moves": [
+              "Shell Smash（破殼；Lv.35）",
+              "Surf（衝浪；TM123）",
+              "Ice Beam（冰凍光束；TM135）",
+              "Protect（守住；TM07）"
+            ],
+            "mode": "劇情／單打／有條件雙打",
+            "use": "破殼搭配特殊水冰輸出，雙打衝浪留意隊友；太晶依個體太晶屬性，不套Mega。",
+            "stage": "DLC捕前階升至36或相容轉入；Lv.35破殼可由前階先學，既有水箭龜須核實招式回憶／合法習得。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/9"
+          },
+          {
+            "groups": [
+              "G19"
+            ],
+            "games": "傳說 Z-A及超次元爆湧",
+            "moves": [
+              "Bubble Beam（泡沫光線；升級）",
+              "Icy Wind（冰凍之風；升級）",
+              "Hydro Pump（水炮；進化時習得）",
+              "Flash Cannon（加農光炮；進化時習得）"
+            ],
+            "mode": "即時動作戰鬥；傳統回合單打／雙打不適用",
+            "use": "依冷卻、射程與走位搭水／冰／鋼打點；Mega需水箭龜進化石，本作沒有超極巨。",
+            "stage": "本篇傑尼龜升至36或DLC直接個體；若DLC直接捕獲需核實招式回憶，不能假設一捕獲即有進化招。",
+            "form": "regular_or_mega",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise/moves/9"
+          },
+          {
+            "groups": [
+              "G17"
+            ],
+            "games": "傳說 阿爾宙斯",
+            "moves": [],
+            "mode": "不適用",
+            "use": "本作不支援水箭龜，無合法本作配招。",
+            "stage": "不可從HOME帶入。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/blastoise"
+          }
+        ],
+        "mechanics": "第1代單一Special；第2–3代按屬性物特；第4代起物特分家。Let's Go無特性與攜帶道具，Z-A即時制，PLA不支援。Mega與超極巨僅適用明列作品。",
+        "ability_item_nature_ev_note": "有現代特性與道具的作品，劇情可選激流水招；單打破殼範例可用內斂／膽小、特攻與速度努力值，白色香草抵一次雙防下降。雙打可選耐久與守住依隊伍調整；雨盤需確實取得隱藏特性且有雨天。Mega的Mega Launcher與劍盾超極巨資格各有個別條件。"
+      },
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise/moves/1",
+          "title": "Pokémon Database Blastoise Gen 1 move list",
+          "type": "community_move_database",
+          "version": "Gen 1",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise/moves/2",
+          "title": "Pokémon Database Blastoise Gen 2 move list",
+          "type": "community_move_database",
+          "version": "Gen 2",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise/moves/3",
+          "title": "Pokémon Database Blastoise Gen 3 move list",
+          "type": "community_move_database",
+          "version": "Gen 3",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise/moves/4",
+          "title": "Pokémon Database Blastoise Gen 4 move list",
+          "type": "community_move_database",
+          "version": "Gen 4",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise/moves/5",
+          "title": "Pokémon Database Blastoise Gen 5 move list",
+          "type": "community_move_database",
+          "version": "Gen 5",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise/moves/6",
+          "title": "Pokémon Database Blastoise Gen 6 move list",
+          "type": "community_move_database",
+          "version": "Gen 6",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise/moves/7",
+          "title": "Pokémon Database Blastoise Gen 7 move list",
+          "type": "community_move_database",
+          "version": "Gen 7",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise/moves/8",
+          "title": "Pokémon Database Blastoise Gen 8 move list",
+          "type": "community_move_database",
+          "version": "Gen 8",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/blastoise/moves/9",
+          "title": "Pokémon Database Blastoise Gen 9 move list",
+          "type": "community_move_database",
+          "version": "Gen 9",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.serebii.net/swordshield/maxsoup.shtml",
+          "title": "Serebii Isle of Armor Max Soup",
+          "type": "community_game_database",
+          "version": "G15",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.serebii.net/legendsz-a/megastones.shtml",
+          "title": "Serebii Z-A Mega Stones",
+          "type": "community_game_database",
+          "version": "G19",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://www.serebii.net/sunmoon/megaevolutions.shtml",
+          "title": "Serebii Sun/Moon Mega Blastoise and Battle Tree",
+          "type": "community_game_database",
+          "version": "G12-G13",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "national_id": 9,
+      "checked_at": "2026-12-12",
+      "status": "needs_review",
+      "key": "9:pokemon-go:capture",
+      "game": "pokemon-go",
+      "topic": "capture",
+      "content": {
+        "display_name": "水箭龜 Blastoise",
+        "region": "Taiwan",
+        "current_availability": "截至2026-12-12，已持有卡咪龜可用100顆傑尼龜糖果進化為水箭龜；已持有傑尼龜須先25顆成卡咪龜、再100顆成水箭龜。台灣當日野生、蛋、一般團體戰、超級團體戰、調查、極巨／超極巨及火箭隊輪替未取得逐項官方或帳戶實證，均為unknown，不把歷史渠道當今日現況。",
+        "channels": {
+          "evolution": "持有卡咪龜加100顆同系糖果；若從傑尼龜開始則需25+100顆，非一次直接進化。",
+          "wild": "Serebii物種資料列曾野生出現；今日台灣即時野生池unknown。",
+          "eggs": "水箭龜本體非已核實當期蛋池，不把傑尼龜孵化寫成水箭龜本體孵化。",
+          "raids": "歷史一般／超級水箭龜團體戰存在，超級團體戰勝利後取得普通水箭龜及Mega能量；今日台灣輪替unknown。",
+          "research": "歷史特殊／限時調查有本體遭遇；活動已結束，已持有未領任務依帳戶判定。",
+          "max_battles": "有極巨資格的進化鏈可得極巨水箭龜；超極巨水箭龜曾於專屬Max Battle登場，普通水箭龜不會因進化自動成超極巨。今日輪替unknown。",
+          "rocket_shadow": "暗影／淨化水箭龜需由相容暗影前階進化或歷史渠道；今日火箭隊輪替unknown。",
+          "mega": "持普通水箭龜且有足夠水箭龜Mega能量可暫時Mega進化；首次成本和其後冷卻／費用依遊戲當前個體畫面，Mega不是可永久捕捉的獨立物種。"
+        },
+        "historical_confirmed": [
+          {
+            "route": "2018傑尼龜社群日與2023經典社群日",
+            "status": "ended",
+            "detail": "指定時段將卡咪龜進化可獲得加農水炮水箭龜；活動已結束，不能當今日必得。",
+            "source": "https://pokemongo.com/news/community-day-classic-squirtle-july-2023"
+          },
+          {
+            "route": "超級水箭龜團體戰與超極巨Max Battle",
+            "status": "historical_or_rotation_unknown",
+            "detail": "兩種戰鬥／特殊型態系統不同；具體台灣當日輪替unknown。",
+            "source": "https://www.serebii.net/pokemongo/pokemon/009.shtml"
+          }
+        ],
+        "variants_note": "太陽眼鏡、派對帽、複製體、暗影／淨化、極巨／超極巨與Mega條件各異；服裝個體能否進化與可學招須按個別活動確認。",
+        "verification_required": [
+          "台灣當日遭遇、蛋、團體戰、Max Battle與火箭隊輪替未有現況證據，保留unknown。",
+          "實際服裝進化資格、暗影招式、Mega能量與Max資格以該個體遊戲內畫面核實。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/009.shtml",
+          "title": "Serebii Pokémon GO Blastoise forms, availability and attacks",
+          "type": "community_game_database",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemongo.com/news/community-day-classic-squirtle-july-2023",
+          "title": "GO官方2023傑尼龜經典社群日加農水炮條件",
+          "type": "official_announcement",
+          "version": "2023 historical",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemongo.com/post/megaevolution-launch",
+          "title": "GO官方Mega初登場與水箭龜",
+          "type": "official_announcement",
+          "version": "2020 historical",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemongo.com/news/mega-evolution-2026-update",
+          "title": "GO官方2026 Mega機制更新",
+          "type": "official_announcement",
+          "version": "2026",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "national_id": 9,
+      "checked_at": "2026-12-12",
+      "status": "needs_review",
+      "key": "9:pokemon-go:moveset",
+      "game": "pokemon-go",
+      "topic": "moveset",
+      "content": {
+        "display_name": "水箭龜 Blastoise",
+        "scope": "普通水箭龜招式池截至2026-12-12查核；暗影／淨化、極巨／超極巨、Mega及服裝資格分開，平衡變更須更新。",
+        "fast_attacks_regular": [
+          "Bite（咬住）",
+          "Water Gun（水槍）",
+          "Rollout（滾動）"
+        ],
+        "charged_attacks_regular": [
+          "Ice Beam（冰凍光束）",
+          "Hydro Pump（水炮）",
+          "Flash Cannon（加農光炮）",
+          "Skull Bash（火箭頭錘）"
+        ],
+        "charged_attacks_limited_or_legacy": "Hydro Cannon（加農水炮）為限定／特殊招，歷史社群日時段進化可得，通常需等適用活動或使用厲害特殊招式學習器；不是普通特殊招池。暗影Frustration（遷怒）與淨化Return（報恩）屬狀態招，改招受活動與個體限制。",
+        "pve": {
+          "regular_example": [
+            "Water Gun（水槍）",
+            "Hydro Cannon（加農水炮；需限定取得）"
+          ],
+          "available_without_legacy_example": [
+            "Water Gun（水槍）",
+            "Hydro Pump（水炮）"
+          ],
+          "use": "水系團體戰／道館攻擊；有Mega能量的Mega水箭龜可作水系輸出與同系隊伍加成，普通水箭龜不能直接宣稱同等輸出。超極巨Max Battle是另一玩法，需超極巨資格。"
+        },
+        "pvp": {
+          "little_cup": "若規則只准未進化／可進化寶可夢，水箭龜不適用；其他特殊盃按當季規則。",
+          "great": "符合CP與盃規時，可用Rollout（滾動）＋Hydro Cannon（加農水炮；限定）／Ice Beam（冰凍光束）作能量與補盲示例；無限定招時用Hydro Pump等須另評估節奏，不冒稱同等。",
+          "ultra": "符合CP與賽季規則時可試相同招式組；所需個體與強化資源高，不報未核實名次。",
+          "master": "本體CP上限與環境差距，未核實本季強度排名；Mega是否進GBL依當季特別規則，不當永久開放。"
+        },
+        "variant_moves_note": "暗影／淨化額外遷怒／報恩需看個體；極巨水箭龜的Max招與普通招屬性關聯，超極巨水箭龜有G-Max Cannonade，不能把主系列G-Max招式名稱當一般GO特殊招。",
+        "other_use": "圖鑑、閃光／服裝收藏、Mega水系隊伍支援、具資格個體Max Battle；普通水箭龜不能自動轉成超極巨。",
+        "verification_required": [
+          "GO Hub或PvP資料為社群模型，不是官方本季排名；若要實時隊伍推薦須核賽季及盃規。",
+          "實際個體的限定招、Elite TM、Max與Mega資格需遊戲內確認；當日輪替維持unknown。"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/009.shtml",
+          "title": "Serebii GO Blastoise attacks, forms, event move",
+          "type": "community_move_database",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/9/moves",
+          "title": "GO Hub Blastoise current move list",
+          "type": "community_move_database",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemongo.com/news/community-day-classic-squirtle-july-2023",
+          "title": "GO官方傑尼龜經典社群日加農水炮條件",
+          "type": "official_announcement",
+          "version": "2023 historical",
+          "region": "global",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "url": "https://pokemongo.com/news/mega-evolution-2026-update",
+          "title": "GO官方2026 Mega機制變更",
+          "type": "official_announcement",
+          "version": "2026",
+          "region": "global",
+          "checked_at": "2026-12-12"
         }
       ]
     }
