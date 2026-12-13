@@ -1,0 +1,673 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-12",
+  "entries": [],
+  "facts": [],
+  "reviewed_guides": [
+    {
+      "national_id": 8,
+      "key": "8:main-series:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-12-11",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+      "review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb",
+      "guide_blob_sha": "51d52f3d6f659c23ea7f7f582410e4fd59a06906",
+      "fingerprint": "28c54329:7747"
+    },
+    {
+      "national_id": 8,
+      "key": "8:pokemon-go:moveset",
+      "decision": "passed",
+      "reviewed_at": "2026-12-11",
+      "review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+      "review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb",
+      "guide_blob_sha": "51d52f3d6f659c23ea7f7f582410e4fd59a06906",
+      "fingerprint": "1228789c:2137"
+    }
+  ],
+  "guide_snapshots": [
+    {
+      "national_id": 8,
+      "checked_at": "2026-12-11",
+      "status": "needs_review",
+      "key": "8:main-series:moveset",
+      "game": "main-series",
+      "topic": "moveset",
+      "content": {
+        "display_name": "卡咪龜 Wartortle",
+        "scope": "G01–G19按可用本體招式池和作品機制分組；為有來源的劇情／一般單打／雙打策略示例，不宣稱官方或當季競技最優。",
+        "version_groups": [
+          {
+            "groups": [
+              "G01",
+              "G02"
+            ],
+            "games": "紅／綠／藍、皮卡丘版",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Body Slam（泰山壓頂；TM08）",
+              "Hydro Pump（水炮；卡咪龜Lv.47）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "第1代水／冰使用單一Special；衝浪穩定，水炮高威力但命中較低。",
+            "stage": "初始／黃版贈送傑尼龜先升至Lv.16進化為卡咪龜；若要由卡咪龜自身在Lv.47學水炮，須從Lv.36起取消進化、保留卡咪龜至Lv.47。TM/HM另行取得。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/1"
+          },
+          {
+            "groups": [
+              "G03"
+            ],
+            "games": "金／銀／水晶",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Icy Wind（冰凍之風；TM16）",
+              "Protect（守住；TM17或卡咪龜Lv.31）",
+              "Bite（咬住；卡咪龜Lv.19）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "第2代水／冰／惡依屬性判特殊；冰凍之風可減速，守住作回合管理。",
+            "stage": "須先交換／孵前階；Ice Beam僅水晶版教學途徑，不通稱金銀均可。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/2"
+          },
+          {
+            "groups": [
+              "G04",
+              "G05"
+            ],
+            "games": "紅寶石／藍寶石／綠寶石、火紅／葉綠",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；卡咪龜升級招）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "第3代水／冰／惡仍依屬性判特殊；可供劇情補盲。",
+            "stage": "豐緣先經相容交換；TM/HM取得與進化時點分開。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/3"
+          },
+          {
+            "groups": [
+              "G06",
+              "G07"
+            ],
+            "games": "鑽石／珍珠／白金、心金／魂銀",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；升級招）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "第4代物特分家後衝浪／冰光特殊、咬住物理；雙打衝浪可能波及隊友。",
+            "stage": "Pal Park接收或HGSS後期取得前階；先確認個體與TM/HM來源。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/4"
+          },
+          {
+            "groups": [
+              "G08",
+              "G09"
+            ],
+            "games": "黑／白、黑2／白2",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；升級招）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "水／冰特殊打點、守住供雙打節奏；以劇情與一般玩法示例。",
+            "stage": "先經寶可傳送或交換取得；各招按第5代招式表。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/5"
+          },
+          {
+            "groups": [
+              "G10",
+              "G11"
+            ],
+            "games": "X／Y、歐米加紅寶石／阿爾法藍寶石",
+            "moves": [
+              "Surf（衝浪；HM03）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；升級招）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "特殊水／冰劇情打點；若雙打用衝浪須考量隊友。",
+            "stage": "XY先從博士領傑尼龜升級，ORAS先相容交換；道具／TM依作品取得。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/6"
+          },
+          {
+            "groups": [
+              "G12",
+              "G13"
+            ],
+            "games": "日／月、究極之日／究極之月",
+            "moves": [
+              "Scald（熱水；TM55）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Bite（咬住；升級招）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "熱水輸出並有灼傷機會，冰光補盲，守住適合雙打回合節奏。",
+            "stage": "原日月外部取得；究極版可由星期一島嶼掃描的傑尼龜進化，TM按第7代。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/7"
+          },
+          {
+            "groups": [
+              "G14"
+            ],
+            "games": "Let's Go皮卡丘／伊布",
+            "moves": [
+              "Scald（熱水；TM29）",
+              "Bubble Beam（泡沫光線；卡咪龜Lv.33）",
+              "Protect（守住；TM07或卡咪龜Lv.40）",
+              "Dig（挖洞；TM10）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "故事水系輸出與地面補盲；本作沒有一般特性與攜帶道具。",
+            "stage": "先由傑尼龜進化或從GO Park移入卡咪龜；不要沿用日月TM編號。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/7"
+          },
+          {
+            "groups": [
+              "G15"
+            ],
+            "games": "劍／盾、鎧之孤島、冠之雪原",
+            "moves": [
+              "Surf（衝浪；TR04）",
+              "Ice Beam（冰凍光束；TR05）",
+              "Protect（守住；TM25）",
+              "Shell Smash（破殼；卡咪龜Lv.35）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "破殼提高攻擊、特攻與速度，但降低防禦與特防；可用特殊水／冰招作劇情與單打示例。",
+            "stage": "鎧島前階進化或冠雪Max Lair直接個體都須核實Lv.35習得／回憶與TR取得；無卡咪龜自身超極巨。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/8"
+          },
+          {
+            "groups": [
+              "G16"
+            ],
+            "games": "晶燦鑽石／明亮珍珠",
+            "moves": [
+              "Surf（衝浪；TM95）",
+              "Ice Beam（冰凍光束；TM13）",
+              "Protect（守住；TM17）",
+              "Shell Smash（破殼；卡咪龜Lv.35）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "特殊水／冰輸出與破殼高風險強化；守住可供雙打。",
+            "stage": "取得全國圖鑑後捕前階並進化，或交換卡咪龜；各TM另行取得。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/8"
+          },
+          {
+            "groups": [
+              "G18"
+            ],
+            "games": "朱／紫及藍之圓盤",
+            "moves": [
+              "Water Pulse（水之波動；Lv.15或TM11）",
+              "Chilling Water（冷水；TM22）",
+              "Protect（守住；TM07或Lv.20）",
+              "Shell Smash（破殼；卡咪龜Lv.35）"
+            ],
+            "mode": "劇情／單打示例；雙打依該作玩法與隊友調整",
+            "use": "冷水降低目標攻擊，守住可供雙打，破殼供單打攻擊路線；太晶化須依個體太晶屬性。",
+            "stage": "DLC峽谷前階取得並進化，或HOME／交換；不把水箭龜招式搬到卡咪龜。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/9"
+          },
+          {
+            "groups": [
+              "G19"
+            ],
+            "games": "傳說 Z-A及超次元爆湧",
+            "moves": [
+              "Bubble Beam（泡沫光線；Lv.15）",
+              "Icy Wind（冰凍之風；Lv.20）",
+              "Flip Turn（快速折返；TM09）",
+              "Ice Beam（冰凍光束；TM13）"
+            ],
+            "mode": "即時動作戰鬥；傳統回合單打／雙打不適用",
+            "use": "即時動作戰鬥按招式冷卻與走位配置水／冰打點；傳統回合制雙打不適用。",
+            "stage": "本篇傑尼龜進化或DLC水3★／4★直接個體；本作不繁殖，TM取得另查。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle/moves/9"
+          },
+          {
+            "groups": [
+              "G17"
+            ],
+            "games": "傳說 阿爾宙斯",
+            "moves": [],
+            "mode": "不適用",
+            "use": "不適用：本作不支援卡咪龜。",
+            "stage": "無合法本作配招。",
+            "form": "regular",
+            "recommendation_type": "community_move_data_builder_story_example_not_seasonal_ranking",
+            "source_url": "https://pokemondb.net/pokedex/wartortle"
+          }
+        ],
+        "mechanics": "第1–3代按屬性判物特，第4代起依招式分類；第1代單一Special。Let's Go無一般特性／道具；劍盾極巨與朱紫太晶分屬各自作品，Z-A採即時戰鬥。卡咪龜本體沒有Mega或超極巨。",
+        "ability_item_nature_ev_note": "第1代無現代特性／性格／EV；第2代亦無現代特性和性格。第3代後依作品可用激流或合法雨盤，劇情可用偏特攻性格並裝可取得的水／冰增益道具；正式小盃或單打可在合法規則下考慮耐久HP／防禦或破殼特攻／速度努力值，須按實際聯盟與版本調整，不冒充已驗證排名。"
+      },
+      "sources": [
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle/moves/1",
+          "title": "Pokémon Database Wartortle generation 1 learnset",
+          "type": "community_move_database",
+          "version": "generation_1",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle/moves/2",
+          "title": "Pokémon Database Wartortle generation 2 learnset",
+          "type": "community_move_database",
+          "version": "generation_2",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle/moves/3",
+          "title": "Pokémon Database Wartortle generation 3 learnset",
+          "type": "community_move_database",
+          "version": "generation_3",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle/moves/4",
+          "title": "Pokémon Database Wartortle generation 4 learnset",
+          "type": "community_move_database",
+          "version": "generation_4",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle/moves/5",
+          "title": "Pokémon Database Wartortle generation 5 learnset",
+          "type": "community_move_database",
+          "version": "generation_5",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle/moves/6",
+          "title": "Pokémon Database Wartortle generation 6 learnset",
+          "type": "community_move_database",
+          "version": "generation_6",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle/moves/7",
+          "title": "Pokémon Database Wartortle generation 7 learnset",
+          "type": "community_move_database",
+          "version": "generation_7",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle/moves/8",
+          "title": "Pokémon Database Wartortle generation 8 learnset",
+          "type": "community_move_database",
+          "version": "generation_8",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemondb.net/pokedex/wartortle/moves/9",
+          "title": "Pokémon Database Wartortle generation 9 learnset",
+          "type": "community_move_database",
+          "version": "generation_9",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "national_id": 8,
+      "checked_at": "2026-12-11",
+      "status": "needs_review",
+      "key": "8:pokemon-go:moveset",
+      "game": "pokemon-go",
+      "topic": "moveset",
+      "content": {
+        "display_name": "卡咪龜 Wartortle",
+        "scope": "一般卡咪龜；暗影／淨化／極巨資格、活動服裝及進化後水箭龜分開。2026-12-11修正普通招池並查核；GO招式和平衡可能變動。",
+        "fast_attacks_regular": [
+          "Bite（咬住）",
+          "Water Gun（水槍）",
+          "Waterfall（攀瀑；2026-12-01賽季更新新增）"
+        ],
+        "charged_attacks_regular": [
+          "Aqua Jet（水流噴射）",
+          "Hydro Pump（水炮）",
+          "Ice Beam（冰凍光束）"
+        ],
+        "charged_attacks_limited_or_legacy": "本輪未核實一般卡咪龜有自身活動限定招；暗影遷怒與淨化報恩屬狀態招。2023社群日加農水炮是進化成水箭龜後的招式，不是卡咪龜普通招式。",
+        "pve": {
+          "example": [
+            "Water Gun（水槍）",
+            "Hydro Pump（水炮）"
+          ],
+          "use": "水系團體戰／道館攻擊的已知合法搭配；未進化卡咪龜輸出受能力值限制，不宣稱頂級攻擊手。可作進化水箭龜前的培育素材。"
+        },
+        "pvp": {
+          "little_cup": "卡咪龜已進化，若當期小小盃規則限定未進化寶可夢則不適用；其他特殊盃須逐期核規。",
+          "great": "若CP與當季規則允許，可用Water Gun＋Aqua Jet／Ice Beam作節奏與補盲示例；不宣稱當季最佳或排名。",
+          "ultra_master": "CP與本體定位限制大，未核實當季高階聯盟適用排名，不作強度保證。"
+        },
+        "variant_moves_note": "暗影可能有Frustration（遷怒）、淨化有Return（報恩），改招限制依當期活動。具Max資格的卡咪龜於Max Battle才可用Max Geyser／Max Darkness等依普通招式屬性對應的極巨招；普通個體不可自動參加。",
+        "other_use": "圖鑑、服裝／閃光收藏、進化水箭龜與具極巨資格的進化鏈培育；個別服裝進化能力按活動限制。",
+        "verification_required": [
+          "GO Hub的傷害模型是社群模擬，不等於本季PvP排名；若要本季隊伍推薦需核查季別與盃規。",
+          "實際個體的暗影／淨化招式、Elite TM或Max資格需由遊戲內確認。"
+        ],
+        "fast_attack_update_note": "Pokémon GO官方〈GO Battle League: Daydream Destinations Update〉明列卡咪龜新增普通招Waterfall；賽季於2026-12-01 13:00 PST（台灣12-02 05:00）開始。一般普通招池現列咬住、水槍、攀瀑；既有水槍配招仍為合法示例。"
+      },
+      "sources": [
+        {
+          "url": "https://www.serebii.net/pokemongo/pokemon/008.shtml",
+          "title": "Serebii GO Wartortle moves and forms",
+          "type": "community_move_database",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://db.pokemongohub.net/pokemon/8/moves",
+          "title": "GO Hub Wartortle current move list / model",
+          "type": "community_move_database",
+          "version": "Pokemon GO",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemongo.com/news/community-day-classic-squirtle-july-2023",
+          "title": "GO官方2023傑尼龜社群日加農水炮條件",
+          "type": "official_announcement",
+          "version": "2023 historical",
+          "region": "global",
+          "checked_at": "2026-12-10"
+        },
+        {
+          "url": "https://pokemongo.com/news/go-battle-league-daydream-destinations",
+          "title": "Pokémon GO官方 Daydream Destinations 招式更新：卡咪龜新增攀瀑",
+          "type": "official_announcement",
+          "version": "2026-12-01 season attack availability update",
+          "region": "global",
+          "checked_at": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "artworks": [
+    {
+      "national_id": 82,
+      "kind": "official_reference",
+      "asset": "assets/reference/082-magneton-official.png",
+      "blob_sha": "2be21151c7dd4be43e421b4d08079b70db4d642c",
+      "metadata_blob_sha": "5be61849be475cf9b5f89805c7205b13b64b24ef",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/82.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    },
+    {
+      "national_id": 83,
+      "kind": "official_reference",
+      "asset": "assets/reference/083-farfetchd-official.png",
+      "blob_sha": "5b5401131ef9a0e14a99720088143c7503a8cf42",
+      "metadata_blob_sha": "5317e2a450193d4df7d33323b99bd1fdeab5c32c",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/83.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    },
+    {
+      "national_id": 84,
+      "kind": "official_reference",
+      "asset": "assets/reference/084-doduo-official.png",
+      "blob_sha": "bc59ae7f05f5d91d5fbe97ac4a2c74bb75f4a2e3",
+      "metadata_blob_sha": "ec55953226ecdbfc7a755a134ee84c1cd96c96c1",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/84.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    },
+    {
+      "national_id": 85,
+      "kind": "official_reference",
+      "asset": "assets/reference/085-dodrio-official.png",
+      "blob_sha": "01e979af5b4f6c319ffef769e8e1aff065b21c8a",
+      "metadata_blob_sha": "f0373824db6df27a0526e5e48c40fe301989eb3d",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/85.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    },
+    {
+      "national_id": 86,
+      "kind": "official_reference",
+      "asset": "assets/reference/086-seel-official.png",
+      "blob_sha": "f95fa6fc5312fb210cc19a45cf6e25d73304fa61",
+      "metadata_blob_sha": "8fe178ca3bc691b53e8c52eeb64472783116db43",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/86.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    },
+    {
+      "national_id": 87,
+      "kind": "official_reference",
+      "asset": "assets/reference/087-dewgong-official.png",
+      "blob_sha": "fde985f4d157c2e4da3c400d842b5074cfa6beb0",
+      "metadata_blob_sha": "918b206598d1688c1476862074db286e309bcc9e",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/87.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    },
+    {
+      "national_id": 88,
+      "kind": "official_reference",
+      "asset": "assets/reference/088-grimer-official.png",
+      "blob_sha": "5d7bba092700ed6d43277cd53c58bfc633ba368b",
+      "metadata_blob_sha": "8dd0fa417b03e3b150be0a33bb5ed19613278a7b",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/88.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    },
+    {
+      "national_id": 89,
+      "kind": "official_reference",
+      "asset": "assets/reference/089-muk-official.png",
+      "blob_sha": "55a2ea46beac4fe134a53b491abe0c0fa7cc4823",
+      "metadata_blob_sha": "a96d1d047ef78816868d4e18a42f9b0937d9a2ba",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/89.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    },
+    {
+      "national_id": 90,
+      "kind": "official_reference",
+      "asset": "assets/reference/090-shellder-official.png",
+      "blob_sha": "8e654e0c47dded4d795adbb341f979420dcea84a",
+      "metadata_blob_sha": "90d3ff38cb7374d0da81e3e16dc20c6da4253399",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/90.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    },
+    {
+      "national_id": 91,
+      "kind": "official_reference",
+      "asset": "assets/reference/091-cloyster-official.png",
+      "blob_sha": "cdec88c061e4eedb43efa30ff0a4628337051dcc",
+      "metadata_blob_sha": "de30c6a97418201b0d64c301a39d32020c9062a7",
+      "source_url": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/91.png",
+      "copyright": "©Pokémon. ©Nintendo/Creatures Inc./GAME FREAK inc.",
+      "width": 475,
+      "height": 475,
+      "display_decision": "approved_reference_context",
+      "rights_assessment_id": "official-reference-20261128",
+      "project_approval": {
+        "quality": "approved",
+        "private_pokedex_use": "approved",
+        "private_use_approved_by": "project_owner",
+        "private_use_approved_on": "2026-11-28",
+        "evidence": "2026-12-11 獨立圖片審核按固定 SHA 通過；私人專案用途沿用專案管理者 2026-11-28 決定。第三方權利僅按共通條件式評估，不宣稱個別授權。",
+        "quality_approved_by": "independent_quality_review_ai",
+        "quality_approved_on": "2026-12-11",
+        "quality_review_ref": "https://github.com/borago0219-chatgpt/pokemon-universe-pokedex/blob/e6472a9/reviews/2026-12-11.md",
+        "quality_review_blob_sha": "d3c71849b6811bb5e5a11f57944a03a784f912eb"
+      }
+    }
+  ]
+}

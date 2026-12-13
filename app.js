@@ -138,7 +138,8 @@ function valueHtml(v,depth=0){
 }
 function versionHeading(row){
  const versions=Array.isArray(row.versions)?row.versions:[];
- return versions.map(displayText).join('／')||'版本未列出';
+ const groups=Array.isArray(row.groups)?row.groups:[];
+ return versions.map(displayText).join('／')||displayText(row.games||'')||groups.map(displayText).join('／')||'版本未列出';
 }
 function renderAvailability(rows){
  if(!Array.isArray(rows))return '';
@@ -149,9 +150,11 @@ function renderMovesetGroups(rows){
  return '<div class="moveset-groups">'+rows.filter(r=>r&&typeof r==='object').map(row=>{
   const moves=Array.isArray(row.moves)?row.moves:[];
   const unsupported=row.mode==='not_applicable';
-  const list=moves.length?'<ul class="move-list">'+moves.map(move=>'<li><span>'+escapeHTML(displayText(move.name))+'</span><span class="move-level">'+(move.level!=null?'Lv. '+escapeHTML(move.level):'習得方式未列出')+'</span></li>').join('')+'</ul>':'';
+  const list=moves.length?'<ul class="move-list">'+moves.map(move=>typeof move==='string'?'<li><span>'+escapeHTML(displayText(move))+'</span></li>':'<li><span>'+escapeHTML(displayText(move?.name||'招式未列出'))+'</span><span class="move-level">'+(move?.level!=null?'Lv. '+escapeHTML(move.level):'習得方式未列出')+'</span></li>').join('')+'</ul>':'';
   const ability=!unsupported&&row.ability&&row.ability!=='not_applicable'?'<p class="small">特性：'+escapeHTML(displayText(row.ability))+'</p>':'';
-  return '<section class="moveset-group"><div class="version-heading"><span class="generation-label">第 '+escapeHTML(row.generation)+' 代</span><h5>'+escapeHTML(versionHeading(row))+'</h5></div>'+(unsupported?'<p class="not-applicable">'+escapeHTML(row.use||'此版本不支援，配招不適用。')+'</p>':list+'<p>'+escapeHTML(row.use||'用途未列出')+'</p>'+ability+'<span class="mode-label">'+escapeHTML(displayText(row.mode||'適用玩法未列出'))+'</span>')+'</section>';
+  const groupLabel=Array.isArray(row.groups)&&row.groups.length?row.groups.map(displayText).join('／'):(row.generation!=null?'第 '+displayText(row.generation)+' 代':'版本組');
+  const stage=!unsupported&&row.stage?'<p class="small">取得／進化提醒：'+escapeHTML(displayText(row.stage))+'</p>':'';
+  return '<section class="moveset-group"><div class="version-heading"><span class="generation-label">'+escapeHTML(groupLabel)+'</span><h5>'+escapeHTML(versionHeading(row))+'</h5></div>'+(unsupported?'<p class="not-applicable">'+escapeHTML(row.use||'此版本不支援，配招不適用。')+'</p>':list+'<p>'+escapeHTML(row.use||'用途未列出')+'</p>'+stage+ability+'<span class="mode-label">'+escapeHTML(displayText(row.mode||'適用玩法未列出'))+'</span>')+'</section>';
  }).join('')+'</div>';
 }
 function renderApprovedGuide(g){

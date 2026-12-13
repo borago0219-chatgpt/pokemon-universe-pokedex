@@ -1,9 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-13",
   "files": [
     "data/display-supplement-20261208.json",
     "data/display-supplement-20261209.json",
-    "data/display-supplement-20261211.json"
+    "data/display-supplement-20261211.json",
+    "data/display-supplement-20261212.json"
   ]
 }
