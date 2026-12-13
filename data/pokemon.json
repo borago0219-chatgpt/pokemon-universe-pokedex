@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "pokemon": [
     {
       "id": 1,
@@ -986,6 +986,51 @@
         "ground"
       ],
       "updated_at": "2026-12-12"
+    },
+    {
+      "id": 105,
+      "name_zh": "Marowak",
+      "name_en": "Marowak",
+      "types": [
+        "ground"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": 106,
+      "name_zh": "Hitmonlee",
+      "name_en": "Hitmonlee",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": 107,
+      "name_zh": "Hitmonchan",
+      "name_en": "Hitmonchan",
+      "types": [
+        "fighting"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": 108,
+      "name_zh": "Lickitung",
+      "name_en": "Lickitung",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "id": 109,
+      "name_zh": "Koffing",
+      "name_en": "Koffing",
+      "types": [
+        "poison"
+      ],
+      "updated_at": "2026-12-13"
     },
     {
       "id": 133,
