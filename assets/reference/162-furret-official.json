@@ -1,0 +1,19 @@
+{
+  "national_id": 162,
+  "name": "大尾立",
+  "english_name": "furret",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/162-furret-official.png",
+  "format": "PNG",
+  "size_bytes": 132091,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/162.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "4d6e5e50b7b405b1a2c2523e7d17f1a84523da99",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-13",
+  "generated_by_ai": false
+}

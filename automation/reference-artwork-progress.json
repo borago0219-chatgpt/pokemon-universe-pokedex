@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "timezone": "Asia/Taipei",
   "branch": "work/reference-artwork",
   "completed": [
@@ -1122,8 +1122,78 @@
       "file": "assets/reference/161-sentret-official.png",
       "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/161.png",
       "sha": "2934962142056365ede762f2b1c2264e18d4386a"
+    },
+    {
+      "national_id": 162,
+      "name": "大尾立",
+      "file": "assets/reference/162-furret-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/162.png",
+      "sha": "4d6e5e50b7b405b1a2c2523e7d17f1a84523da99"
+    },
+    {
+      "national_id": 163,
+      "name": "咕咕",
+      "file": "assets/reference/163-hoothoot-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/163.png",
+      "sha": "e003840771478317ec2bfb093aad2b44c91b98fd"
+    },
+    {
+      "national_id": 164,
+      "name": "貓頭夜鷹",
+      "file": "assets/reference/164-noctowl-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/164.png",
+      "sha": "7948da4b18ddffe4c2f2ef7d2a043c73f354f883"
+    },
+    {
+      "national_id": 165,
+      "name": "芭瓢蟲",
+      "file": "assets/reference/165-ledyba-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/165.png",
+      "sha": "523163fd1b10aa961c993084eed091de18d42d32"
+    },
+    {
+      "national_id": 166,
+      "name": "安瓢蟲",
+      "file": "assets/reference/166-ledian-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/166.png",
+      "sha": "f53237b51ae08cc06fc34d3f5002de0b37d28614"
+    },
+    {
+      "national_id": 167,
+      "name": "圓絲蛛",
+      "file": "assets/reference/167-spinarak-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/167.png",
+      "sha": "820569f21279bba9a8e9f7056d773d2f56afca58"
+    },
+    {
+      "national_id": 168,
+      "name": "阿利多斯",
+      "file": "assets/reference/168-ariados-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/168.png",
+      "sha": "8cdc992f9f53113e1d608ff518778c1a9e389e77"
+    },
+    {
+      "national_id": 169,
+      "name": "叉字蝠",
+      "file": "assets/reference/169-crobat-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/169.png",
+      "sha": "df0cc71cbadee47c43f1c6ea49a9438fc6dfe4f3"
+    },
+    {
+      "national_id": 170,
+      "name": "燈籠魚",
+      "file": "assets/reference/170-chinchou-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/170.png",
+      "sha": "b735988b109d10d96a62a897c2851d13667f9e6f"
+    },
+    {
+      "national_id": 171,
+      "name": "電燈怪",
+      "file": "assets/reference/171-lanturn-official.png",
+      "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/171.png",
+      "sha": "0267980a079d0d54087767e20aca09d3b4c64d6b"
     }
   ],
-  "next_national_id": 162,
+  "next_national_id": 172,
   "per_run": 10
 }
