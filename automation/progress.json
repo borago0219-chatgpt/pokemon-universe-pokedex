@@ -2,7 +2,7 @@
   "schema_version": 1,
   "project": "PokéVerse",
   "last_research_run": "2026-12-12",
-  "last_successful_write": "2026-12-12",
+  "last_successful_write": "2026-12-13",
   "daily_limits": {
     "max_distinct_national_ids": 1,
     "image_prompts_per_focus": 1,
@@ -580,6 +580,28 @@
       "review": "pending_bounded_M1_M2_recheck",
       "c8": "unverified_visualization_backlog",
       "notes": "No #0009 study; no main, Visit, deployment or reviewer file edits."
+    },
+    {
+      "run_id": "2026-12-13-work-build-009-review-check",
+      "date": "2026-12-13",
+      "action": "carry_same_focus_missing_independent_review",
+      "national_id": 9,
+      "branch": "work/builder-main-rescue-20261126",
+      "branch_base_sha": "fd660b9f94b6281f5f598fa50607bfc78a279221",
+      "progress_prior_blob_sha": "b3952f7fc5c02c1aafc9b32f2f132db5f6e54347",
+      "fixed_scope_path": "reviews/009-fixed-scope-2026-12-11.md",
+      "guide_blob_sha": "6739220ce3218b7acd0fa3356ea6557826a9f4ca",
+      "guide_keys": [
+        "9:main:profile",
+        "9:main-series:availability",
+        "9:main-series:moveset",
+        "9:pokemon-go:capture",
+        "9:pokemon-go:moveset"
+      ],
+      "review_expected": "reviews/2026-12-12.md",
+      "review_result": "not_found",
+      "c8": "unverified_visualization_backlog",
+      "notes": "No #0010 research, main write, Visit or deployment; source checked_at remains 2026-12-12."
     }
   ],
   "blockers": [
@@ -616,28 +638,28 @@
     }
   ],
   "daily_focus": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "national_id": 9,
     "name_zh": "水箭龜",
     "name_en": "Blastoise",
     "status": "incomplete",
     "completed": false,
-    "research_status": "five_fixed_scope_keys_saved_awaiting_independent_review",
+    "research_status": "existing_five_fixed_scope_keys_saved_needs_review_awaiting_independent_audit",
     "image_status": "official_reference_quality_pass_2026-11-29_sha_7af9de8755f499e243869cba85eb3fdfbfeb6ee5_rights_separate",
     "preview_status": "not_verified_visualization_role",
-    "review_status": "awaiting_2026-12-12_009_report",
+    "review_status": "2026-12-12_009_independent_report_not_found",
     "publication_status": "not_published_by_builder",
     "missing_sections": [
-      "C1–C5與C7：#0009五篇固定範圍攻略與G01–G19已存非main分支，status=needs_review；待獨立審核逐key核對，未判通過。",
-      "C8：#0009同版網站搜尋、詳情、版本、GO、圖片與Access登入後畫面未驗證；由視覺化端依每日一次上限處理。",
-      "圖片展示／發布：#0009官方參考圖固定SHA品質既有審核通過，權利依據、私人存取、接線與發布仍分列，建設者未操作。"
+      "C1–C5與C7：#0009五篇固定範圍攻略已存原key，checked_at=2026-12-12、status=needs_review；截至2026-12-13建設分支reviews/未見12/12的#0009獨立審核報告，故未取得C1–C7通過及換號證據。",
+      "C6：#0009官方參考圖固定SHA的既有品質決定可沿用；圖片展示權利、網站接線與發布各自獨立，不能據此報C8通過。",
+      "C8：#0009同版網站搜尋、詳情、版本、GO、圖片與Access登入後畫面未驗證；交視覺化端技術待辦，不要求建設端補遊戲資料。"
     ],
     "source_checked_at": "2026-12-12",
-    "selected_reason": "12/11獨立審核#0008五篇全過、C1–C7通過且重大缺口0；12/12跨台灣日依序設定#0009，#0008 C8未驗證另交視覺化端。",
+    "selected_reason": "2026-12-13核對建設分支reviews/未見#0009的12/12獨立審核報告，五篇原key仍needs_review，C1–C7不得自行判過；今日延續#0009，不開始#0010。",
     "handoff": {
       "construction": {
-        "status": "five_fixed_scope_keys_saved_awaiting_independent_review",
-        "last_updated_at": "2026-12-12",
+        "status": "existing_five_keys_waiting_for_2026-12-12_independent_review_report",
+        "last_updated_at": "2026-12-13",
         "fixed_scope": {
           "path": "reviews/009-fixed-scope-2026-12-11.md",
           "blob_sha": "212312b211e3b07d8105be6dc7f04f7b884eba5f",
@@ -671,7 +693,7 @@
           "publication": "not_verified_by_builder"
         },
         "preview_test": "建設者不操作Visit、部署或網站驗收。",
-        "next_step": "審核員對guides blob 6739220ce3218b7acd0fa3356ea6557826a9f4ca 的#0009五篇依固定表C1–C7逐key獨立審核，只在reviews/寫判定；視覺化端處理C8與單項網站接線及存取驗證。未審稿不可當已批准展示資料。",
+        "next_step": "審核員依#0009固定表v1對guides blob 6739220ce3218b7acd0fa3356ea6557826a9f4ca 的原五key作獨立C1–C7判定並只寫reviews/；次日建設者核實後才更新review_status與是否接#0010。視覺化端獨立保留#0009與#0008的C8待辦。",
         "guide_commit_sha": "0671c953fec9161164198f35d1a9e92b3c89e8fd",
         "guide_blob_sha": "6739220ce3218b7acd0fa3356ea6557826a9f4ca",
         "guide_status": "five_original_keys_needs_review_awaiting_independent_009_audit",
@@ -687,9 +709,20 @@
           "generated_or_saved_candidate_image": "official_reference_quality_pass_2026-11-29_rights_separate",
           "sources": "2026-12-12_urls_saved_needs_independent_review",
           "website_private_preview": "not_verified_visualization_technical",
-          "independent_review": "awaiting_2026-12-12_009_report"
+          "independent_review": "2026-12-12_009_report_missing_awaiting_independent_audit"
         },
-        "technical_display_note": "目前Actions管理的data/pokemon.json中#0009 name_zh=Blastoise（非繁中）；建設者不可改該檔。網站現讀data/display-index.json，分支索引尚無#0009 entry/facts/reviewed_guides；待獨立審核內容通過後由視覺化端依固定key/SHA建立水箭龜名稱與已審展示索引，對應桌機/手機/Access驗收。這屬C8接線/展示待辦，不能把本研究草稿直接當公開內容。"
+        "technical_display_note": "目前Actions管理的data/pokemon.json中#0009 name_zh=Blastoise（非繁中）；建設者不可改該檔。網站現讀data/display-index.json，分支索引尚無#0009 entry/facts/reviewed_guides；待獨立審核內容通過後由視覺化端依固定key/SHA建立水箭龜名稱與已審展示索引，對應桌機/手機/Access驗收。這屬C8接線/展示待辦，不能把本研究草稿直接當公開內容。",
+        "branch": "work/builder-main-rescue-20261126",
+        "branch_base_sha": "fd660b9f94b6281f5f598fa50607bfc78a279221",
+        "progress_prior_blob_sha": "b3952f7fc5c02c1aafc9b32f2f132db5f6e54347",
+        "review_delivery_check": {
+          "checked_at": "2026-12-13",
+          "branch": "work/builder-main-rescue-20261126",
+          "expected": "reviews/2026-12-12.md or equivalent #0009 independent audit",
+          "result": "not_found_in_reviews_directory",
+          "guide_blob_sha": "6739220ce3218b7acd0fa3356ea6557826a9f4ca",
+          "action": "carry_same_0009_until_independent_C1_C7_decision"
+        }
       },
       "previous_focus_technical_backlog": {
         "national_id": 8,
@@ -723,7 +756,7 @@
           }
         }
       },
-      "next_day_action": "只在12/13核實#0009獨立報告及固定表C1–C7後，決定同號修補或下一連續編號；不得因C8單獨鎖號。當日不研究#0010。"
+      "next_day_action": "只在12/14核實#0009獨立報告與固定表C1–C7後，決定同號修補或依序#0010；C8單獨不鎖號。12/13不研究#0010。"
     },
     "completion_checks": {
       "profile": "research_saved_needs_independent_review",
@@ -734,7 +767,7 @@
       "generated_or_saved_candidate_image": "official_reference_quality_pass_2026-11-29_rights_separate",
       "sources": "2026-12-12_urls_saved_needs_independent_review",
       "website_private_preview": "not_verified_visualization_technical",
-      "independent_review": "awaiting_2026-12-12_009_report"
+      "independent_review": "2026-12-12_009_report_missing_awaiting_independent_audit"
     }
   },
   "focus_policy": {
