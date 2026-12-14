@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "pokemon": [
     {
       "id": 1,
@@ -1031,6 +1031,53 @@
         "poison"
       ],
       "updated_at": "2026-12-13"
+    },
+    {
+      "id": 110,
+      "name_zh": "Weezing",
+      "name_en": "Weezing",
+      "types": [
+        "poison"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": 111,
+      "name_zh": "Rhyhorn",
+      "name_en": "Rhyhorn",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": 112,
+      "name_zh": "Rhydon",
+      "name_en": "Rhydon",
+      "types": [
+        "ground",
+        "rock"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": 113,
+      "name_zh": "Chansey",
+      "name_en": "Chansey",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "id": 114,
+      "name_zh": "Tangela",
+      "name_en": "Tangela",
+      "types": [
+        "grass"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "id": 133,
