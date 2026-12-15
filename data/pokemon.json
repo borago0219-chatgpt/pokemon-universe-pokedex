@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "pokemon": [
     {
       "id": 1,
@@ -1078,6 +1078,51 @@
         "grass"
       ],
       "updated_at": "2026-12-14"
+    },
+    {
+      "id": 115,
+      "name_zh": "Kangaskhan",
+      "name_en": "Kangaskhan",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": 116,
+      "name_zh": "Horsea",
+      "name_en": "Horsea",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": 117,
+      "name_zh": "Seadra",
+      "name_en": "Seadra",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": 118,
+      "name_zh": "Goldeen",
+      "name_en": "Goldeen",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-15"
+    },
+    {
+      "id": 119,
+      "name_zh": "Seaking",
+      "name_en": "Seaking",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-15"
     },
     {
       "id": 133,
