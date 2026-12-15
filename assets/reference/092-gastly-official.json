@@ -1,0 +1,19 @@
+{
+  "national_id": 92,
+  "name": "鬼斯",
+  "english_name": "gastly",
+  "category": "official_artwork_reference",
+  "file": "assets/reference/092-gastly-official.png",
+  "format": "PNG",
+  "size_bytes": 176993,
+  "source": "https://github.com/PokeAPI/sprites/blob/master/sprites/pokemon/other/official-artwork/92.png",
+  "source_repository": "https://github.com/PokeAPI/sprites",
+  "source_git_blob_sha": "4f94a649a01a404aadbe3a708b79b6c21f017954",
+  "rights_holder": "The Pokémon Company（依來源版權聲明）",
+  "license": "圖片版權受保護；未確認取得個別授權",
+  "rights_status": "合理使用須依具體情況判斷",
+  "visibility": "公開 GitHub 分支",
+  "status": "來源參考素材；未接入網站",
+  "retrieved_date": "2026-12-06",
+  "generated_by_ai": false
+}
