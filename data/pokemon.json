@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "pokemon": [
     {
       "id": 1,
@@ -1123,6 +1123,55 @@
         "water"
       ],
       "updated_at": "2026-12-15"
+    },
+    {
+      "id": 120,
+      "name_zh": "Staryu",
+      "name_en": "Staryu",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": 121,
+      "name_zh": "Starmie",
+      "name_en": "Starmie",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": 122,
+      "name_zh": "Mr. Mime",
+      "name_en": "Mr. Mime",
+      "types": [
+        "psychic",
+        "fairy"
+      ],
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": 123,
+      "name_zh": "Scyther",
+      "name_en": "Scyther",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "updated_at": "2026-12-16"
+    },
+    {
+      "id": 124,
+      "name_zh": "Jynx",
+      "name_en": "Jynx",
+      "types": [
+        "ice",
+        "psychic"
+      ],
+      "updated_at": "2026-12-16"
     },
     {
       "id": 133,
