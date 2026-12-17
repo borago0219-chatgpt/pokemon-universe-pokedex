@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "pokemon": [
     {
       "id": 1,
@@ -1172,6 +1172,51 @@
         "psychic"
       ],
       "updated_at": "2026-12-16"
+    },
+    {
+      "id": 125,
+      "name_zh": "Electabuzz",
+      "name_en": "Electabuzz",
+      "types": [
+        "electric"
+      ],
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": 126,
+      "name_zh": "Magmar",
+      "name_en": "Magmar",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": 127,
+      "name_zh": "Pinsir",
+      "name_en": "Pinsir",
+      "types": [
+        "bug"
+      ],
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": 128,
+      "name_zh": "Tauros",
+      "name_en": "Tauros",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-17"
+    },
+    {
+      "id": 129,
+      "name_zh": "Magikarp",
+      "name_en": "Magikarp",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-17"
     },
     {
       "id": 133,
