@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "pokemon": [
     {
       "id": 1,
@@ -1219,6 +1219,35 @@
       "updated_at": "2026-12-17"
     },
     {
+      "id": 130,
+      "name_zh": "Gyarados",
+      "name_en": "Gyarados",
+      "types": [
+        "water",
+        "flying"
+      ],
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": 131,
+      "name_zh": "Lapras",
+      "name_en": "Lapras",
+      "types": [
+        "water",
+        "ice"
+      ],
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": 132,
+      "name_zh": "Ditto",
+      "name_en": "Ditto",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-18"
+    },
+    {
       "id": 133,
       "name_zh": "伊布",
       "name_en": "Eevee",
@@ -1226,6 +1255,24 @@
         "normal"
       ],
       "updated_at": "2026-11-23"
+    },
+    {
+      "id": 134,
+      "name_zh": "Vaporeon",
+      "name_en": "Vaporeon",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-18"
+    },
+    {
+      "id": 135,
+      "name_zh": "Jolteon",
+      "name_en": "Jolteon",
+      "types": [
+        "electric"
+      ],
+      "updated_at": "2026-12-18"
     },
     {
       "id": 149,
