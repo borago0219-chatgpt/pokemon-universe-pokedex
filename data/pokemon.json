@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "pokemon": [
     {
       "id": 1,
@@ -1273,6 +1273,54 @@
         "electric"
       ],
       "updated_at": "2026-12-18"
+    },
+    {
+      "id": 136,
+      "name_zh": "Flareon",
+      "name_en": "Flareon",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": 137,
+      "name_zh": "Porygon",
+      "name_en": "Porygon",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": 138,
+      "name_zh": "Omanyte",
+      "name_en": "Omanyte",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": 139,
+      "name_zh": "Omastar",
+      "name_en": "Omastar",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "updated_at": "2026-12-19"
+    },
+    {
+      "id": 140,
+      "name_zh": "Kabuto",
+      "name_en": "Kabuto",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "updated_at": "2026-12-19"
     },
     {
       "id": 149,
