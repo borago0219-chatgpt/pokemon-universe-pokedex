@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "pokemon": [
     {
       "id": 1,
@@ -1321,6 +1321,55 @@
         "water"
       ],
       "updated_at": "2026-12-19"
+    },
+    {
+      "id": 141,
+      "name_zh": "Kabutops",
+      "name_en": "Kabutops",
+      "types": [
+        "rock",
+        "water"
+      ],
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": 142,
+      "name_zh": "Aerodactyl",
+      "name_en": "Aerodactyl",
+      "types": [
+        "rock",
+        "flying"
+      ],
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": 143,
+      "name_zh": "Snorlax",
+      "name_en": "Snorlax",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": 144,
+      "name_zh": "Articuno",
+      "name_en": "Articuno",
+      "types": [
+        "ice",
+        "flying"
+      ],
+      "updated_at": "2026-12-20"
+    },
+    {
+      "id": 145,
+      "name_zh": "Zapdos",
+      "name_en": "Zapdos",
+      "types": [
+        "electric",
+        "flying"
+      ],
+      "updated_at": "2026-12-20"
     },
     {
       "id": 149,
