@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "pokemon": [
     {
       "id": 1,
@@ -1372,6 +1372,34 @@
       "updated_at": "2026-12-20"
     },
     {
+      "id": 146,
+      "name_zh": "Moltres",
+      "name_en": "Moltres",
+      "types": [
+        "fire",
+        "flying"
+      ],
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": 147,
+      "name_zh": "Dratini",
+      "name_en": "Dratini",
+      "types": [
+        "dragon"
+      ],
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": 148,
+      "name_zh": "Dragonair",
+      "name_en": "Dragonair",
+      "types": [
+        "dragon"
+      ],
+      "updated_at": "2026-12-21"
+    },
+    {
       "id": 149,
       "name_zh": "快龍",
       "name_en": "Dragonite",
@@ -1389,6 +1417,24 @@
         "psychic"
       ],
       "updated_at": "2026-11-23"
+    },
+    {
+      "id": 151,
+      "name_zh": "Mew",
+      "name_en": "Mew",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": 152,
+      "name_zh": "Chikorita",
+      "name_en": "Chikorita",
+      "types": [
+        "grass"
+      ],
+      "updated_at": "2026-12-21"
     }
   ]
 }
