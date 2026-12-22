@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "pokemon": [
     {
       "id": 1,
@@ -1435,6 +1435,51 @@
         "grass"
       ],
       "updated_at": "2026-12-21"
+    },
+    {
+      "id": 153,
+      "name_zh": "Bayleef",
+      "name_en": "Bayleef",
+      "types": [
+        "grass"
+      ],
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": 154,
+      "name_zh": "Meganium",
+      "name_en": "Meganium",
+      "types": [
+        "grass"
+      ],
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": 155,
+      "name_zh": "Cyndaquil",
+      "name_en": "Cyndaquil",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": 156,
+      "name_zh": "Quilava",
+      "name_en": "Quilava",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-22"
+    },
+    {
+      "id": 157,
+      "name_zh": "Typhlosion",
+      "name_en": "Typhlosion",
+      "types": [
+        "fire"
+      ],
+      "updated_at": "2026-12-22"
     }
   ]
 }
