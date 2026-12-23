@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "pokemon": [
     {
       "id": 1,
@@ -1480,6 +1480,51 @@
         "fire"
       ],
       "updated_at": "2026-12-22"
+    },
+    {
+      "id": 158,
+      "name_zh": "Totodile",
+      "name_en": "Totodile",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": 159,
+      "name_zh": "Croconaw",
+      "name_en": "Croconaw",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": 160,
+      "name_zh": "Feraligatr",
+      "name_en": "Feraligatr",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": 161,
+      "name_zh": "Sentret",
+      "name_en": "Sentret",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-23"
+    },
+    {
+      "id": 162,
+      "name_zh": "Furret",
+      "name_en": "Furret",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-23"
     }
   ]
 }
