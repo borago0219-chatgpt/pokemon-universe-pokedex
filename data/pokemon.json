@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "pokemon": [
     {
       "id": 1,
@@ -1525,6 +1525,56 @@
         "normal"
       ],
       "updated_at": "2026-12-23"
+    },
+    {
+      "id": 163,
+      "name_zh": "Hoothoot",
+      "name_en": "Hoothoot",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "updated_at": "2026-12-24"
+    },
+    {
+      "id": 164,
+      "name_zh": "Noctowl",
+      "name_en": "Noctowl",
+      "types": [
+        "normal",
+        "flying"
+      ],
+      "updated_at": "2026-12-24"
+    },
+    {
+      "id": 165,
+      "name_zh": "Ledyba",
+      "name_en": "Ledyba",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "updated_at": "2026-12-24"
+    },
+    {
+      "id": 166,
+      "name_zh": "Ledian",
+      "name_en": "Ledian",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "updated_at": "2026-12-24"
+    },
+    {
+      "id": 167,
+      "name_zh": "Spinarak",
+      "name_en": "Spinarak",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "updated_at": "2026-12-24"
     }
   ]
 }
