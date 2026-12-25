@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "pokemon": [
     {
       "id": 1,
@@ -1575,6 +1575,55 @@
         "poison"
       ],
       "updated_at": "2026-12-24"
+    },
+    {
+      "id": 168,
+      "name_zh": "Ariados",
+      "name_en": "Ariados",
+      "types": [
+        "bug",
+        "poison"
+      ],
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": 169,
+      "name_zh": "Crobat",
+      "name_en": "Crobat",
+      "types": [
+        "poison",
+        "flying"
+      ],
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": 170,
+      "name_zh": "Chinchou",
+      "name_en": "Chinchou",
+      "types": [
+        "water",
+        "electric"
+      ],
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": 171,
+      "name_zh": "Lanturn",
+      "name_en": "Lanturn",
+      "types": [
+        "water",
+        "electric"
+      ],
+      "updated_at": "2026-12-25"
+    },
+    {
+      "id": 172,
+      "name_zh": "Pichu",
+      "name_en": "Pichu",
+      "types": [
+        "electric"
+      ],
+      "updated_at": "2026-12-25"
     }
   ]
 }
