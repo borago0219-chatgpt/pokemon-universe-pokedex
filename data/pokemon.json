@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "pokemon": [
     {
       "id": 1,
@@ -1624,6 +1624,54 @@
         "electric"
       ],
       "updated_at": "2026-12-25"
+    },
+    {
+      "id": 173,
+      "name_zh": "Cleffa",
+      "name_en": "Cleffa",
+      "types": [
+        "fairy"
+      ],
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": 174,
+      "name_zh": "Igglybuff",
+      "name_en": "Igglybuff",
+      "types": [
+        "normal",
+        "fairy"
+      ],
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": 175,
+      "name_zh": "Togepi",
+      "name_en": "Togepi",
+      "types": [
+        "fairy"
+      ],
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": 176,
+      "name_zh": "Togetic",
+      "name_en": "Togetic",
+      "types": [
+        "fairy",
+        "flying"
+      ],
+      "updated_at": "2026-12-26"
+    },
+    {
+      "id": 177,
+      "name_zh": "Natu",
+      "name_en": "Natu",
+      "types": [
+        "psychic",
+        "flying"
+      ],
+      "updated_at": "2026-12-26"
     }
   ]
 }
