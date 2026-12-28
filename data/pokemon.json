@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "pokemon": [
     {
       "id": 1,
@@ -1718,6 +1718,54 @@
         "grass"
       ],
       "updated_at": "2026-12-27"
+    },
+    {
+      "id": 183,
+      "name_zh": "Marill",
+      "name_en": "Marill",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": 184,
+      "name_zh": "Azumarill",
+      "name_en": "Azumarill",
+      "types": [
+        "water",
+        "fairy"
+      ],
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": 185,
+      "name_zh": "Sudowoodo",
+      "name_en": "Sudowoodo",
+      "types": [
+        "rock"
+      ],
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": 186,
+      "name_zh": "Politoed",
+      "name_en": "Politoed",
+      "types": [
+        "water"
+      ],
+      "updated_at": "2026-12-28"
+    },
+    {
+      "id": 187,
+      "name_zh": "Hoppip",
+      "name_en": "Hoppip",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "updated_at": "2026-12-28"
     }
   ]
 }
