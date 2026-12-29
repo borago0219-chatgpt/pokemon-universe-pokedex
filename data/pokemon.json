@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "pokemon": [
     {
       "id": 1,
@@ -1766,6 +1766,53 @@
         "flying"
       ],
       "updated_at": "2026-12-28"
+    },
+    {
+      "id": 188,
+      "name_zh": "Skiploom",
+      "name_en": "Skiploom",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": 189,
+      "name_zh": "Jumpluff",
+      "name_en": "Jumpluff",
+      "types": [
+        "grass",
+        "flying"
+      ],
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": 190,
+      "name_zh": "Aipom",
+      "name_en": "Aipom",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": 191,
+      "name_zh": "Sunkern",
+      "name_en": "Sunkern",
+      "types": [
+        "grass"
+      ],
+      "updated_at": "2026-12-29"
+    },
+    {
+      "id": 192,
+      "name_zh": "Sunflora",
+      "name_en": "Sunflora",
+      "types": [
+        "grass"
+      ],
+      "updated_at": "2026-12-29"
     }
   ]
 }
