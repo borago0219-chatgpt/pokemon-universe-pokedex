@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "pokemon": [
     {
       "id": 1,
@@ -1813,6 +1813,54 @@
         "grass"
       ],
       "updated_at": "2026-12-29"
+    },
+    {
+      "id": 193,
+      "name_zh": "Yanma",
+      "name_en": "Yanma",
+      "types": [
+        "bug",
+        "flying"
+      ],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": 194,
+      "name_zh": "Wooper",
+      "name_en": "Wooper",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": 195,
+      "name_zh": "Quagsire",
+      "name_en": "Quagsire",
+      "types": [
+        "water",
+        "ground"
+      ],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": 196,
+      "name_zh": "Espeon",
+      "name_en": "Espeon",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-30"
+    },
+    {
+      "id": 197,
+      "name_zh": "Umbreon",
+      "name_en": "Umbreon",
+      "types": [
+        "dark"
+      ],
+      "updated_at": "2026-12-30"
     }
   ]
 }
