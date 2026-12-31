@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "pokemon": [
     {
       "id": 1,
@@ -1861,6 +1861,53 @@
         "dark"
       ],
       "updated_at": "2026-12-30"
+    },
+    {
+      "id": 198,
+      "name_zh": "Murkrow",
+      "name_en": "Murkrow",
+      "types": [
+        "dark",
+        "flying"
+      ],
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": 199,
+      "name_zh": "Slowking",
+      "name_en": "Slowking",
+      "types": [
+        "water",
+        "psychic"
+      ],
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": 200,
+      "name_zh": "Misdreavus",
+      "name_en": "Misdreavus",
+      "types": [
+        "ghost"
+      ],
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": 201,
+      "name_zh": "Unown",
+      "name_en": "Unown",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-31"
+    },
+    {
+      "id": 202,
+      "name_zh": "Wobbuffet",
+      "name_en": "Wobbuffet",
+      "types": [
+        "psychic"
+      ],
+      "updated_at": "2026-12-31"
     }
   ]
 }
