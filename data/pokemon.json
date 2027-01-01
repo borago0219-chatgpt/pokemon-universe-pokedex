@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "pokemon": [
     {
       "id": 1,
@@ -1908,6 +1908,54 @@
         "psychic"
       ],
       "updated_at": "2026-12-31"
+    },
+    {
+      "id": 203,
+      "name_zh": "Girafarig",
+      "name_en": "Girafarig",
+      "types": [
+        "normal",
+        "psychic"
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": 204,
+      "name_zh": "Pineco",
+      "name_en": "Pineco",
+      "types": [
+        "bug"
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": 205,
+      "name_zh": "Forretress",
+      "name_en": "Forretress",
+      "types": [
+        "bug",
+        "steel"
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": 206,
+      "name_zh": "Dunsparce",
+      "name_en": "Dunsparce",
+      "types": [
+        "normal"
+      ],
+      "updated_at": "2027-01-01"
+    },
+    {
+      "id": 207,
+      "name_zh": "Gligar",
+      "name_en": "Gligar",
+      "types": [
+        "ground",
+        "flying"
+      ],
+      "updated_at": "2027-01-01"
     }
   ]
 }
